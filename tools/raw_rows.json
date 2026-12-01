@@ -1,0 +1,3068 @@
+[
+ {
+  "page": 3,
+  "n": 1,
+  "name": "Izuku Midoriya (Deku)",
+  "good": "Fuerza, Velocidad, Habilidades (One For All), Voluntad",
+  "req": "Req. Cuerpo Preparado: Sin alta Durabilidad o Rebobinado Temporal te rompes los huesos al atacar."
+ },
+ {
+  "page": 3,
+  "n": 2,
+  "name": "Katsuki Bakugo",
+  "good": "Velocidad, Habilidades (Explosión), Voluntad, IQ instintivo",
+  "req": "Req. Resistencia al retroceso: Cuerpos frágiles se dislocan los brazos; suda menos en frío."
+ },
+ {
+  "page": 3,
+  "n": 3,
+  "name": "Shoto Todoroki",
+  "good": "Habilidades (Medio Frío Medio Caliente), Durabilidad térmica",
+  "req": "Regulación Térmica: Usar solo un lado congela o sobrecalienta el cuerpo sin equilibrio elemental."
+ },
+ {
+  "page": 3,
+  "n": 4,
+  "name": "Ochaco Uraraka",
+  "good": "Habilidades (Zero Gravity), Voluntad",
+  "req": "Límite de peso: Náuseas si excede carga; potencia cualquier Velocidad al eliminar fricción."
+ },
+ {
+  "page": 3,
+  "n": 5,
+  "name": "Tenya Iida",
+  "good": "Velocidad (Engine / Recipro Burst), Fuerza (patadas)",
+  "req": "Sobrecalentamiento: Motores se apagan tras Recipro; mentalidad muy rígida."
+ },
+ {
+  "page": 3,
+  "n": 6,
+  "name": "Eijiro Kirishima",
+  "good": "Durabilidad, Fuerza (Hardening / Unbreakable), Voluntad",
+  "req": "Desgaste y alcance: El endurecimiento cede tras golpes continuos; cero ataques a distancia."
+ },
+ {
+  "page": 3,
+  "n": 7,
+  "name": "Momo Yaoyorozu",
+  "good": "IQ (Genio enciclopédico), Habilidades (Creation), Arma",
+  "req": "Req. Alto IQ + Lípidos: Creation queda inútil si el IQ de la ficha es bajo; consume grasa corporal."
+ },
+ {
+  "page": 3,
+  "n": 8,
+  "name": "Denki Kaminari",
+  "good": "Habilidades (Electrificación), Arma (Sharpshooting Gear)",
+  "req": "Cortocircuito: Descargar al máximo fríe el cerebro (IQ nulo); peligroso con agua o metal propio."
+ },
+ {
+  "page": 4,
+  "n": 9,
+  "name": "Fumikage Tokoyami",
+  "good": "Habilidades, Fuerza, Durabilidad (Dark Shadow)",
+  "req": "Luz vs Oscuridad: Fuego o luz brillante propia debilitan a Dark Shadow; sin Voluntad te posee."
+ },
+ {
+  "page": 4,
+  "n": 10,
+  "name": "Tsuyu Asui (Froppy)",
+  "good": "Velocidad, Habilidades (agilidad anfibia, camuflaje), IQ",
+  "req": "Hibernación: El frío o hielo propio la adormece al instante; el agua conduce electricidad propia."
+ },
+ {
+  "page": 4,
+  "n": 11,
+  "name": "Kyoka Jiro",
+  "good": "Habilidades (Earphone Jack), Arma (Amplificadores)",
+  "req": "Oídos sensibles: Su Arma duplica poderes sónicos (Present Mic/Lúcio), pero su físico sufre ruidos sin control."
+ },
+ {
+  "page": 4,
+  "n": 12,
+  "name": "Mina Ashido",
+  "good": "Velocidad, Habilidades (Ácido / patinaje ácido)",
+  "req": "Corrosión propia: Abusar de la acidez quema su propia piel y equipo."
+ },
+ {
+  "page": 4,
+  "n": 13,
+  "name": "Hanta Sero",
+  "good": "Velocidad (balanceo aéreo), Habilidades / Arma (Cinta)",
+  "req": "Fuego y resequedad: El fuego propio quema su cinta; se deshidrata si abusa."
+ },
+ {
+  "page": 4,
+  "n": 14,
+  "name": "Minoru Mineta",
+  "good": "Habilidades (Pop Off esferas súper adhesivas)",
+  "req": "Cuerpo frágil y cobardía: Sangra si arranca muchas esferas; pánico fácil y cae ante cualquier encanto."
+ },
+ {
+  "page": 4,
+  "n": 15,
+  "name": "Toru Hagakure",
+  "good": "Habilidades (Invisibilidad + Refracción de Luz), Sigilo",
+  "req": "Sin ropa común: Pelea sin ropa convencional para ser invisible (anula hilos de Jeanist)."
+ },
+ {
+  "page": 4,
+  "n": 16,
+  "name": "All Might",
+  "good": "Fuerza, Velocidad, Durabilidad, Voluntad (Símbolo de la Paz)",
+  "req": "Límite de tiempo: Herida mortal limita su forma musculosa antes de quedar debilitado."
+ },
+ {
+  "page": 4,
+  "n": 17,
+  "name": "Endeavor",
+  "good": "Fuerza, Habilidades (Hellflame), Durabilidad",
+  "req": "Sobrecalentamiento extremo: Se quema por dentro si no regula el calor (sinergia con hielo de Shoto)."
+ },
+ {
+  "page": 4,
+  "n": 18,
+  "name": "Hawks",
+  "good": "Velocidad (vuelo supersónico), Habilidades (Fierce Wings), IQ",
+  "req": "Debilidad al fuego: Cualquier habilidad de fuego propio (Endeavor, Dabi, Burnice) quema sus plumas."
+ },
+ {
+  "page": 4,
+  "n": 19,
+  "name": "Mirko",
+  "good": "Fuerza, Velocidad, Durabilidad, Voluntad (Instinto salvaje)",
+  "req": "Temeraria / Cero táctica: Se lanza sin planificar; baja IQ estratégico para habilidades complejas."
+ },
+ {
+  "page": 4,
+  "n": 20,
+  "name": "Eraser Head (Aizawa)",
+  "good": "IQ, Habilidades (Erasure borra poderes), Arma (Vendas)",
+  "req": "Ojo seco / Mutantes: Si parpadea vuelve el poder rival; no afecta mutaciones físicas puras."
+ },
+ {
+  "page": 4,
+  "n": 21,
+  "name": "Best Jeanist",
+  "good": "Habilidades (Fiber Master - control de hilos/ropa), IQ",
+  "req": "Req. Fibras cercanas: Inútil si vas sin ropa (Hagakure/Mirio) o en entornos sin tela/cables."
+ },
+ {
+  "page": 4,
+  "n": 22,
+  "name": "Edgeshot",
+  "good": "Velocidad, Habilidades (Foldabody cuerpo plano), IQ",
+  "req": "Cuerpo delgado: Poca fuerza física de choque; vulnerable a ataques de área."
+ },
+ {
+  "page": 4,
+  "n": 23,
+  "name": "Fat Gum",
+  "good": "Durabilidad (absorbe impactos), Fuerza (modo delgado)",
+  "req": "Quema de grasa: Su golpe máximo consume su escudo defensivo; gran reserva para Tamaki."
+ },
+ {
+  "page": 5,
+  "n": 24,
+  "name": "Mt. Lady",
+  "good": "Fuerza, Durabilidad (Gigantification)",
+  "req": "Espacios cerrados: Inútil en interiores; objetivo gigante imposible de fallar."
+ },
+ {
+  "page": 5,
+  "n": 25,
+  "name": "Kamui Woods",
+  "good": "Habilidades (Arbor - captura con madera), Velocidad",
+  "req": "Debilidad elemental: El fuego o hielo propio destruyen su madera al instante."
+ },
+ {
+  "page": 5,
+  "n": 26,
+  "name": "Present Mic",
+  "good": "Habilidades (Voice ondas sónicas), Arma (Bocina)",
+  "req": "Fuego amigo auditivo: Con el Arma de Jiro duplica potencia; ruidoso (sabotea sigilo)."
+ },
+ {
+  "page": 5,
+  "n": 27,
+  "name": "Midnight",
+  "good": "Habilidades (Somnambulist gas somnífero + Encanto), Arma (Látigo)",
+  "req": "Depende del viento y distancia: Requiere rasgar su traje y tiene corto alcance."
+ },
+ {
+  "page": 5,
+  "n": 28,
+  "name": "Gang Orca",
+  "good": "Fuerza, Durabilidad, Habilidades (ondas ultrasónicas)",
+  "req": "Resequedad: El calor extremo o fuego propio lo debilita rápido por falta de hidratación."
+ },
+ {
+  "page": 5,
+  "n": 29,
+  "name": "Ryukyu",
+  "good": "Fuerza, Durabilidad, Habilidades (transformación en dragón)",
+  "req": "Tamaño colosal: No cabe en espacios reducidos y es un blanco enorme."
+ },
+ {
+  "page": 5,
+  "n": 30,
+  "name": "Sir Nighteye",
+  "good": "IQ (Premonición), Habilidades (Foresight), Arma (Sellos)",
+  "req": "Condición estricta: Requiere contacto físico y visual; físico humano frágil."
+ },
+ {
+  "page": 5,
+  "n": 31,
+  "name": "Lady Nagant",
+  "good": "Arma / Habilidades (Rifle en brazo + Air Walk), IQ (balística)",
+  "req": "Cuerpo a cuerpo: Pierde ventaja a corta distancia; counter de puntos débiles (Mydei)."
+ },
+ {
+  "page": 5,
+  "n": 32,
+  "name": "Star and Stripe",
+  "good": "Habilidades (New Order altera reglas físicas), Fuerza, Durabilidad",
+  "req": "Req. Alto IQ + Nombre real: Solo 2 reglas activas; exige tocar al rival y saber su nombre real."
+ },
+ {
+  "page": 5,
+  "n": 33,
+  "name": "Mirio Togata (Lemillion)",
+  "good": "Velocidad, Habilidades (Permeation), Voluntad",
+  "req": "Req. IQ extremo: Al ser intangible pierde los 5 sentidos; con IQ bajo queda ciego y atascado."
+ },
+ {
+  "page": 5,
+  "n": 34,
+  "name": "Tamaki Amajiki",
+  "good": "Habilidades (Manifest - transforma cuerpo en lo que come), Fuerza",
+  "req": "Dieta + Ansiedad: Depende de lo ingerido (combo con Momo/Fat Gum/Charmy); baja Voluntad."
+ },
+ {
+  "page": 5,
+  "n": 35,
+  "name": "Nejire Hado",
+  "good": "Habilidades (Wave Motion ondas espirales y vuelo), Durabilidad",
+  "req": "Consume vitalidad: Agota su propia estamina rápidamente si abusa."
+ },
+ {
+  "page": 5,
+  "n": 1,
+  "name": "Hasuichi Nishizono (Japón — Generation of Vegetation)",
+  "good": "Habilidades (Control botánico, raíces, flora agresiva y esporas), Voluntad, Durabilidad",
+  "req": "Debilidad Elemental: El fuego o hielo extremo propio/rival (FIRE / ICE) quema o congela su vegetación al instante; destaca en Bosque Abierto."
+ },
+ {
+  "page": 5,
+  "n": 2,
+  "name": "Albie Hiddleston (Reino Unido — Generation of Fog)",
+  "good": "Habilidades (Niebla densa, ocultamiento e ilusión visual), IQ táctico",
+  "req": "Dependencia Ambiental: Vientos fuertes, fuego intenso o sensores cognitivos/térmicos dispersan su niebla; destaca en Costa con Niebla Marina."
+ },
+ {
+  "page": 6,
+  "n": 3,
+  "name": "Aiden D. Adams (USA — Generation of Sky)",
+  "good": "Velocidad (Vuelo y dominio aéreo), Habilidades (Descargas atmosféricas y ataque a distancia)",
+  "req": "Autodaño / Desgaste (OVERCLOCK): Liberar su potencia aérea y energética al máximo desgasta su cuerpo sin curación o rebobinado."
+ },
+ {
+  "page": 6,
+  "n": 4,
+  "name": "Hui Xiyi (China — Generation of Fangs)",
+  "good": "Fuerza, Velocidad, Voluntad (Fauces, mordida y agresividad depredadora cuerpo a cuerpo)",
+  "req": "Alcance Corto / Instinto Salvaje: Necesita acortar distancia para morder o desgarrar; sufre contra ataques a distancia o trampas tácticas."
+ },
+ {
+  "page": 6,
+  "n": 5,
+  "name": "Luca Akehurst (Australia — Generation of Insects)",
+  "good": "Velocidad (Agilidad, movilidad errática y reflejos de insecto), Habilidades (Enjambres y mutación insectoide)",
+  "req": "Fragilidad / Fuego: Sufre contra ataques de área incendiarios (FIRE) o control ambiental que limite su movilidad."
+ },
+ {
+  "page": 6,
+  "n": 6,
+  "name": "Namir Shaaban (Egipto — Generation of Bones)",
+  "good": "Fuerza, Durabilidad, Arma / Habilidades (Estructuras, armas y blindaje óseo)",
+  "req": "Desgaste Biológico: Crear y regenerar hueso exige alta resistencia física; impactos sónicos o vibratorios fracturan su defensa."
+ },
+ {
+  "page": 6,
+  "n": 7,
+  "name": "Diana Kissinger (Canadá — Generation of Land)",
+  "good": "Durabilidad, Fuerza, Habilidades (Manipulación telúrica, muros y control de terreno)",
+  "req": "Dependencia de Contacto Terrestre: Pierde control si la elevan del suelo (Zero Gravity / vuelo) o pelean en arenas acuáticas/aéreas."
+ },
+ {
+  "page": 6,
+  "n": 8,
+  "name": "Luong Tho (Vietnam — Generation of Minerals)",
+  "good": "Durabilidad (Cristalización, minerales y refracción), Habilidades (Proyección mineral y haces), Estética",
+  "req": "Fragilidad ante Impacto Sónico / Fuerza Pura: Sus estructuras minerales refractan energía y luz, pero golpes contundentes masivos o vibraciones las quiebran."
+ },
+ {
+  "page": 6,
+  "n": 9,
+  "name": "Mikhail Asimov (Rusia — Generation of Beasts)",
+  "good": "Fuerza, Velocidad, Habilidades (Instinto bestial, rastreo y ferocidad física)",
+  "req": "Instinto Depredador (PREDATOR_HUNT): Presiona con brutalidad física y rastrea presas, pero puede caer en trampas psicológicas o ataques indirectos si no cierra distancia."
+ },
+ {
+  "page": 6,
+  "n": 10,
+  "name": "Narshidurghu (Mongolia — Generation of Wings)",
+  "good": "IQ (Ojos de predicción y lectura de movimientos rivales), Habilidades (Economía de energía / ENERGY_EFFICIENT), Velocidad de reacción",
+  "req": "Predicción Visual Condicionada: No posee alas físicas vulnerables al fuego, pero depende de lectura visual y patrones; sufre si el rival satura su vista o rompe todo patrón lógico."
+ },
+ {
+  "page": 7,
+  "n": 1,
+  "name": "Satoru Gojo",
+  "good": "Habilidades (Ilimitado + Seis Ojos + Vacío Inconmensurable), Velocidad, IQ",
+  "req": "Req. IQ de Genio: Sin los Seis Ojos / IQ absoluto, el Ilimitado fríe el cerebro. Arrogancia."
+ },
+ {
+  "page": 7,
+  "n": 2,
+  "name": "Yuji Itadori",
+  "good": "Fuerza, Velocidad, Durabilidad, Voluntad (Black Flash + golpe al alma)",
+  "req": "Culpa interna: Activa sinergia de culpa con Asa/Yoru; vulnerable a ataques mentales basados en trauma."
+ },
+ {
+  "page": 7,
+  "n": 3,
+  "name": "Megumi Fushiguro",
+  "good": "Habilidades (Diez Sombras Mahoraga, Nue), IQ",
+  "req": "Invocación suicida: Con Voluntad débil o pánico invoca a Mahoraga sin domarlo y muere primero."
+ },
+ {
+  "page": 7,
+  "n": 4,
+  "name": "Nobara Kugisaki",
+  "good": "Habilidades (Resonancia daño directo al alma), Arma (Martillo/clavos), Voluntad",
+  "req": "Req. Vínculo físico: Necesita un trozo o sangre del rival; counter letal contra almas/inmortales."
+ },
+ {
+  "page": 7,
+  "n": 5,
+  "name": "Yuta Okkotsu",
+  "good": "Habilidades (Copia + Rika + Energía Maldita inmensa), Arma (Katana), IQ",
+  "req": "Límite de 5 minutos: Conexión total con Rika dura solo 5 minutos al ponerse el anillo."
+ },
+ {
+  "page": 7,
+  "n": 6,
+  "name": "Maki Zenin",
+  "good": "Fuerza, Velocidad, Durabilidad (Restricción Celestial), Arma (Split Soul Katana)",
+  "req": "CERO Energía Maldita: Anula por completo cualquier Técnica Maldita de JJK en tu ficha."
+ },
+ {
+  "page": 7,
+  "n": 7,
+  "name": "Toge Inumaki",
+  "good": "Habilidades (Discurso Maldito órdenes absolutas)",
+  "req": "Req. Cuerpo Preparado: Sin alta Durabilidad, curación o Rebobinado Temporal le revienta la garganta."
+ },
+ {
+  "page": 7,
+  "n": 8,
+  "name": "Panda",
+  "good": "Fuerza, Durabilidad (3 núcleos: Panda, Gorila, Triceratops)",
+  "req": "Núcleos destructibles: No usa técnicas malditas convencionales; cae si destruyen sus 3 núcleos."
+ },
+ {
+  "page": 7,
+  "n": 9,
+  "name": "Aoi Todo",
+  "good": "Fuerza, IQ (530,000 IQ táctico), Habilidades (Boogie Woogie)",
+  "req": "Req. Ambas manos / Vibraslap: Si pierde una mano sin instrumento, Boogie Woogie queda inutilizado."
+ },
+ {
+  "page": 7,
+  "n": 10,
+  "name": "Kinji Hakari",
+  "good": "Habilidades (Idle Death Gamble Jackpot inmortal 4m11s), Voluntad",
+  "req": "Depende del azar (RNG): Sin Jackpot es peleador normal; sinergia rota con Aventurine/Kazuma/Silver Wolf."
+ },
+ {
+  "page": 7,
+  "n": 11,
+  "name": "Kento Nanami",
+  "good": "Fuerza, IQ, Arma (Cuchillo - Proporción 7:3)",
+  "req": "Seriedad / Tiempo Extra: Anula poderes de humor (Takaba); inmune a encantos por mentalidad estoica."
+ },
+ {
+  "page": 7,
+  "n": 12,
+  "name": "Mei Mei",
+  "good": "IQ (codiciosa y fría), Arma (Hacha), Habilidades (Bird Strike)",
+  "req": "Motivación económica: Solo arriesga su vida por dinero; cuervos frágiles salvo en ataque suicida."
+ },
+ {
+  "page": 7,
+  "n": 13,
+  "name": "Ui Ui",
+  "good": "Habilidades (Teletransporte e intercambio de almas)",
+  "req": "Cuerpo infantil débil: Baja Fuerza y Durabilidad; depende de recibir órdenes."
+ },
+ {
+  "page": 7,
+  "n": 14,
+  "name": "Kokichi Muta (Mechamaru)",
+  "good": "Habilidades (Marionetas y cañones de energía a gran escala)",
+  "req": "Cuerpo frágil + Tecnología: Físico original enfermo; vulnerable a PEM de Sombra/Silver Wolf."
+ },
+ {
+  "page": 7,
+  "n": 15,
+  "name": "Noritoshi Kamo",
+  "good": "Habilidades (Manipulación de Sangre - Piercing Blood), Arma (Arco)",
+  "req": "Anemia y Agua: Pierde sangre si abusa; el agua dispersa su sangre externa."
+ },
+ {
+  "page": 8,
+  "n": 16,
+  "name": "Mai Zenin",
+  "good": "Arma (Revólver), Habilidades (Construcción)",
+  "req": "Consumo extremo: Solo crea una bala al día antes de colapsar; baja Durabilidad."
+ },
+ {
+  "page": 8,
+  "n": 17,
+  "name": "Kasumi Miwa",
+  "good": "Arma (Katana - Simple Domain)",
+  "req": "Voto Vinculante: Si la equipas con cualquier espada/katana en Arma, rompe su voto y queda bloqueada."
+ },
+ {
+  "page": 8,
+  "n": 18,
+  "name": "Master Tengen",
+  "good": "IQ (Inmortalidad y conocimiento de barreras de 1,000 años)",
+  "req": "Cero combate físico: Inútil en Fuerza/Velocidad; vulnerable a manipulación de maldiciones."
+ },
+ {
+  "page": 8,
+  "n": 19,
+  "name": "Ryomen Sukuna",
+  "good": "Fuerza, Velocidad, Habilidades (Santuario Corte que parte el mundo + Fuga), IQ, Durabilidad",
+  "req": "Arrogancia / Sin culpa: Atraviesa el Infinito de Gojo; arruina armas de Asa/Yoru por no sentir culpa."
+ },
+ {
+  "page": 8,
+  "n": 20,
+  "name": "Kenjaku",
+  "good": "IQ (1,000 años), Habilidades (Manipulación de Maldiciones + Antigravedad)",
+  "req": "Depende de reservas: Vulnerable a situaciones absurdas o humorísticas (Takaba)."
+ },
+ {
+  "page": 8,
+  "n": 21,
+  "name": "Suguru Geto",
+  "good": "Habilidades (Espíritus Malditos Uzumaki), Fuerza, Arma (Nube Playful)",
+  "req": "División de fuerzas: Debe tragar maldiciones; pierde potencia máxima si divide su ejército."
+ },
+ {
+  "page": 8,
+  "n": 22,
+  "name": "Toji Fushiguro",
+  "good": "Fuerza, Velocidad, Durabilidad (Restricción Celestial), Arma (Lanza Invertida del Cielo)",
+  "req": "CERO Energía Maldita: Anula Técnicas Malditas propias, pero su Lanza Invertida atraviesa barreras absolutas."
+ },
+ {
+  "page": 8,
+  "n": 23,
+  "name": "Mahito",
+  "good": "Habilidades (Mutación Pasiva - toca el alma, inmune a daño físico normal), IQ",
+  "req": "Ataques al alma: Vulnerable contra Yuji, Sukuna, Nobara, Aqua o ataques espirituales."
+ },
+ {
+  "page": 8,
+  "n": 24,
+  "name": "Jogo",
+  "good": "Habilidades (Llamas Volcánicas + Meteorito Máximo), Velocidad",
+  "req": "Cañón de cristal: Poder destructivo masivo pero baja Durabilidad frente a golpes directos."
+ },
+ {
+  "page": 8,
+  "n": 25,
+  "name": "Hanami",
+  "good": "Durabilidad (tanque absurdo), Habilidades (plantas que drenan energía)",
+  "req": "Fuego y velocidad: Vulnerable a fuego propio (Endeavor, Burnice) y enemigos ultra rápidos."
+ },
+ {
+  "page": 8,
+  "n": 26,
+  "name": "Dagon",
+  "good": "Durabilidad, Habilidades (Horizonte del Skandha agua y shikigamis)",
+  "req": "Agua saboteadora: Su agua apaga rayos/sangre/pólvora si los llevas en tu propia ficha; debilita Frutas del Diablo."
+ },
+ {
+  "page": 8,
+  "n": 27,
+  "name": "Choso",
+  "good": "Habilidades (Manipulación de Sangre - Supernova), Durabilidad, Voluntad",
+  "req": "Agua vs Híbridos: El agua dispersa su sangre; combo infinito con híbridos de Chainsaw Man."
+ },
+ {
+  "page": 8,
+  "n": 28,
+  "name": "Hiromi Higuruma",
+  "good": "IQ (Genio legal), Habilidades (Sentencia Mortal Confiscación + Espada del Verdugo)",
+  "req": "Juicio imparcial: La Espada de muerte instantánea solo se activa si el rival es culpable de crímenes graves."
+ },
+ {
+  "page": 8,
+  "n": 29,
+  "name": "Hajime Kashimo",
+  "good": "Velocidad, Fuerza, Habilidades (Energía eléctrica + Bestia Mítica Ámbar)",
+  "req": "Técnica suicida + Agua: Bestia Mítica Ámbar destruye el cuerpo sin regeneración o Rebobinado Temporal."
+ },
+ {
+  "page": 9,
+  "n": 30,
+  "name": "Fumihiko Takaba",
+  "good": "Habilidades (Comediante vuelve realidad lo que le da risa)",
+  "req": "Req. Humor y Confianza: Si la Mentalidad de tu ficha es seria (Nanami, Megumi, Aizawa), el poder nunca se activa."
+ },
+ {
+  "page": 9,
+  "n": 1,
+  "name": "Denji (Chainsaw Man)",
+  "good": "Fuerza, Durabilidad (Regenera con sangre), Voluntad caótica",
+  "req": "Req. Sangre + Simp extremo: Combo roto con Choso/Power; cae al instante ante cualquier Encanto."
+ },
+ {
+  "page": 9,
+  "n": 2,
+  "name": "Power",
+  "good": "Habilidades (Manipulación de Sangre), Arma (Martillos/lanzas de sangre)",
+  "req": "Anemia y cobardía: Baja Voluntad (huye ante rivales fuertes); pierde fuerza si abusa de su sangre."
+ },
+ {
+  "page": 9,
+  "n": 3,
+  "name": "Aki Hayakawa",
+  "good": "IQ (Táctico), Arma (Katana / Clavo), Habilidades (Demonio del Futuro/Zorro)",
+  "req": "Contratos mortales: Usar sus habilidades consume años de vida o cuerpo sin regeneración/Rebobinado."
+ },
+ {
+  "page": 9,
+  "n": 4,
+  "name": "Makima",
+  "good": "Habilidades (Control Mental + Cadenas + Vidas de Japón), IQ",
+  "req": "Req. Superioridad: Si tu Mentalidad/Voluntad es insegura (Kobeni, Mineta) te sientes inferior y se anula."
+ },
+ {
+  "page": 9,
+  "n": 5,
+  "name": "Kishibe",
+  "good": "Fuerza, Velocidad, IQ (Cazador maestro), Arma (Cuchillo)",
+  "req": "Sin poderes mágicos + Estoico: Inmune a encantos; puro combate físico letal."
+ },
+ {
+  "page": 9,
+  "n": 6,
+  "name": "Himeno",
+  "good": "Habilidades (Demonio Fantasma manos invisibles), Voluntad",
+  "req": "Tributo físico: Sacrifica partes de su cuerpo; físico humano normal."
+ },
+ {
+  "page": 9,
+  "n": 7,
+  "name": "Kobeni Higashiyama",
+  "good": "Velocidad (Agilidad absurda bajo pánico), Arma (Cuchillo)",
+  "req": "Voluntad nula: Ansiedad extrema; sabotea poderes que exigen confianza (Makima, Takaba, Subaru)."
+ },
+ {
+  "page": 9,
+  "n": 8,
+  "name": "Angel Devil",
+  "good": "Habilidades / Arma (Espadas hechas robando años de vida)",
+  "req": "Toque mortal involuntario: Roba vida al contacto físico; perezoso."
+ },
+ {
+  "page": 9,
+  "n": 9,
+  "name": "Beam (Demonio Tiburón)",
+  "good": "Velocidad, Habilidades (Nada a través de paredes y suelo)",
+  "req": "Cero IQ: Fanático sin cerebro propio; arruina habilidades que exigen cálculo."
+ },
+ {
+  "page": 9,
+  "n": 10,
+  "name": "Galgali (Violencia)",
+  "good": "Fuerza, Velocidad, Durabilidad (Combate físico brutal)",
+  "req": "Máscara venenosa: Sin máscara desata fuerza monstruosa pero pierde control mental."
+ },
+ {
+  "page": 9,
+  "n": 11,
+  "name": "Quanxi",
+  "good": "Velocidad (La más rápida), Fuerza, Arma (Ballestas híbridas), IQ",
+  "req": "Req. Sangre: Necesita beber sangre para regenerarse tras daño grave."
+ },
+ {
+  "page": 9,
+  "n": 12,
+  "name": "Yoshida Hirofumi",
+  "good": "Velocidad, IQ (Guardaespaldas prodigio), Habilidades (Demonio Pulpo)",
+  "req": "Humano sin curación: No tiene regeneración híbrida ni resistencia sobrehumana."
+ },
+ {
+  "page": 10,
+  "n": 13,
+  "name": "Reze (Bomb Girl)",
+  "good": "Velocidad, Habilidades (Explosiones corporales), Durabilidad",
+  "req": "Agua: Si se moja por completo (Dagon, Froppy, Noelle) no puede encender chispas ni detonar."
+ },
+ {
+  "page": 10,
+  "n": 14,
+  "name": "Katana Man",
+  "good": "Velocidad (Desenvaine relámpago), Arma (Katanas en brazos/cabeza)",
+  "req": "Ataque lineal: Embiste en línea recta y queda expuesto por la espalda."
+ },
+ {
+  "page": 10,
+  "n": 15,
+  "name": "Santa Claus",
+  "good": "Habilidades (Marionetas al tacto + forma de Oscuridad), IQ",
+  "req": "Luz / Fuego: La luz brillante o fuego propio debilita su forma de Oscuridad."
+ },
+ {
+  "page": 10,
+  "n": 16,
+  "name": "Asa Mitaka / Yoru",
+  "good": "Arma / Habilidades (Convierte en armas todo lo que sienta suyo)",
+  "req": "Req. Culpa real: Con Mentalidad/Voluntad culposa (Yuji, Deku, Aki) crea armas rotas; con psicópatas son papel."
+ },
+ {
+  "page": 10,
+  "n": 17,
+  "name": "Fami (Hambre)",
+  "good": "Habilidades (Controla a seres hambrientos/vacíos), IQ",
+  "req": "Cero combate directo: No pelea cuerpo a cuerpo; manipula peones."
+ },
+ {
+  "page": 10,
+  "n": 18,
+  "name": "Pochita (Hero of Hell)",
+  "good": "Fuerza, Velocidad, Durabilidad, Habilidades (Borrado conceptual)",
+  "req": "Destrucción ciega: No habla y destruye todo sin distinguir aliados de enemigos."
+ },
+ {
+  "page": 10,
+  "n": 19,
+  "name": "Demonio de la Oscuridad",
+  "good": "Habilidades (Desmembramiento telequinético + barrera), Durabilidad",
+  "req": "Luz / Fuego intenso: Destellos o llamas propias reducen su ventaja primigenia."
+ },
+ {
+  "page": 10,
+  "n": 20,
+  "name": "Demonio de la Caída",
+  "good": "Habilidades (Gravedad inversa + trauma mental), Durabilidad",
+  "req": "Trauma propio: Si tienes Voluntad llena de culpa, sus recuerdos te afectan a ti también."
+ },
+ {
+  "page": 10,
+  "n": 21,
+  "name": "Demonio Pistola",
+  "good": "Velocidad, Fuerza, Arma (Lluvia de balas supersónicas a km)",
+  "req": "Blanco gigante: Pierde masa corporal con cada disparo masivo."
+ },
+ {
+  "page": 10,
+  "n": 22,
+  "name": "Demonio Eternidad",
+  "good": "Habilidades (Bucle espacial infinito y regeneración interna)",
+  "req": "Dolor continuo: Si encuentran su núcleo y le causan dolor extremo, se rinde."
+ },
+ {
+  "page": 10,
+  "n": 23,
+  "name": "Demonio Zorro (Kon)",
+  "good": "Habilidades (Fauces gigantes que devoran al instante)",
+  "req": "Tributos y rechazo: Pide partes del cuerpo y rechaza tragarse híbridos/demonios."
+ },
+ {
+  "page": 10,
+  "n": 24,
+  "name": "Demonio del Futuro",
+  "good": "IQ / Habilidades (Visión exacta del futuro inmediato)",
+  "req": "Solo observa: No tiene ataques propios; requiere buena Velocidad o Arma para aprovecharlo."
+ },
+ {
+  "page": 10,
+  "n": 25,
+  "name": "Barem Bridge",
+  "good": "Habilidades (Lanzallamas híbrido), IQ manipulador",
+  "req": "Fuego propio: Quema alas, plantas y sombras si los llevas en la ficha."
+ },
+ {
+  "page": 11,
+  "n": 1,
+  "name": "Trazacaminos (Caelus/Stelle)",
+  "good": "Arma (Bate / Lanza / Sombrero), Durabilidad (Estelaron), Voluntad",
+  "req": "Inestabilidad del Estelaron: Se distrae con basureros; requiere Voluntad estable."
+ },
+ {
+  "page": 11,
+  "n": 2,
+  "name": "Acheron",
+  "good": "Habilidades (Corte de la Nihilidad), Velocidad, Arma (Naught)",
+  "req": "Amnesia absoluta: Si la pones en IQ, olvidas qué hacías y te pierdes camino al duelo. Atraviesa el Infinito."
+ },
+ {
+  "page": 11,
+  "n": 3,
+  "name": "Firefly / SAM",
+  "good": "Fuerza, Velocidad, Durabilidad (Armadura SAM), Voluntad",
+  "req": "Síndrome de Entropía + Tech: Vulnerable a PEM/hackeos (Sombra/Silver Wolf) y desarmado por Grace."
+ },
+ {
+  "page": 11,
+  "n": 4,
+  "name": "Kafka",
+  "good": "Habilidades (Susurro Espiritual - control mental y Encanto), IQ, Arma",
+  "req": "Sin miedo: Nunca mide el peligro real; depende del guion estratégico."
+ },
+ {
+  "page": 11,
+  "n": 5,
+  "name": "Silver Wolf",
+  "good": "Habilidades (Edición de Éter - hackea la realidad), IQ (Hacker genio)",
+  "req": "Físico frágil: Baja Fuerza/Durabilidad; combo roto con Sombra, Futaba, Belle & Wise o Aventurine."
+ },
+ {
+  "page": 11,
+  "n": 6,
+  "name": "Blade",
+  "good": "Durabilidad (Inmortalidad absoluta), Fuerza, Arma (Espada)",
+  "req": "Deseo de morir + Mara: Recipiente perfecto para poderes suicidas; counter: Ana/daño al alma."
+ },
+ {
+  "page": 11,
+  "n": 7,
+  "name": "The Herta (Herta Real)",
+  "good": "IQ (Genio Emanadora), Habilidades (Magia/Ciencia), Arma (Cetro)",
+  "req": "Aburrimiento instantáneo: Si la combinas con personajes tontos en la ficha, abandona el combate."
+ },
+ {
+  "page": 11,
+  "n": 8,
+  "name": "Sparkle (Hanabi)",
+  "good": "Habilidades (Ilusiones y cambio de identidad), IQ caótico",
+  "req": "Puro caos: Sabotea planes rígidos; sinergia absoluta con Takaba, Yuzuha, Natsumi y Aha."
+ },
+ {
+  "page": 11,
+  "n": 9,
+  "name": "Dan Heng (Imbibitor Lunae)",
+  "good": "Habilidades (Dragón de la Permanencia agua/rayos), Velocidad, IQ",
+  "req": "Trauma de Dan Feng: Tiende a contenerse; agua sabotea rayos/pólvora si no hay control."
+ },
+ {
+  "page": 11,
+  "n": 10,
+  "name": "Welt Yang",
+  "good": "Habilidades (Estrella del Edén agujeros negros), IQ, Arma (Bastón)",
+  "req": "Cuerpo humano envejecido: Usar gravedad máxima agota su físico sin buena Durabilidad."
+ },
+ {
+  "page": 11,
+  "n": 11,
+  "name": "Himeko",
+  "good": "IQ (Ingeniera), Arma (Maletín sierra + Láser orbital)",
+  "req": "Dependiente de tecnología: Combate cuerpo a cuerpo limitado sin soporte orbital."
+ },
+ {
+  "page": 11,
+  "n": 12,
+  "name": "Siete de Marzo",
+  "good": "Habilidades (Hielo de Seis Fases / Espadas), Arma (Arco/Espadas)",
+  "req": "Impulsividad y amnesia: IQ táctico bajo; su hielo adormece a Froppy."
+ },
+ {
+  "page": 11,
+  "n": 13,
+  "name": "Jing Yuan",
+  "good": "Habilidades (Lightning-Lord), IQ (General estratega), Arma (Alabarda)",
+  "req": "Cero prisa: Tarda en desplegar al Lightning-Lord si no se lo toma en serio al inicio."
+ },
+ {
+  "page": 11,
+  "n": 14,
+  "name": "Feixiao",
+  "good": "Velocidad, Fuerza, Habilidades (Aureus viento supersónico), Arma",
+  "req": "Fiebre Lunar: Maldición sanguínea que puede llevarla al frenesí sin control mental."
+ },
+ {
+  "page": 11,
+  "n": 15,
+  "name": "Jingliu",
+  "good": "Velocidad, Arma (Espada de hielo lunar), Habilidades (Cero absoluto)",
+  "req": "Ataques de Mara: Sin su venda o Voluntad firme pierde la cordura y ataca a todos."
+ },
+ {
+  "page": 12,
+  "n": 16,
+  "name": "Aventurine",
+  "good": "Durabilidad (Escudos Conservación), IQ (Apostador), Voluntad (Suerte)",
+  "req": "Todo o nada: Arriesga su vida como carnada; multiplica habilidades de azar (Hakari/Kazuma)."
+ },
+ {
+  "page": 12,
+  "n": 17,
+  "name": "Sunday",
+  "good": "Habilidades (Orden/Armonía control de sueños), IQ",
+  "req": "Rigidez absoluta: Entra en crisis si el caos (Sparkle/Aha) rompe su plan perfecto."
+ },
+ {
+  "page": 12,
+  "n": 18,
+  "name": "Robin",
+  "good": "Habilidades (Canto de la Armonía buffs sónicos), Voluntad, Estética Idol",
+  "req": "Soporte puro: Poca ofensiva directa; delata sigilo si llevas sombras."
+ },
+ {
+  "page": 12,
+  "n": 19,
+  "name": "Boothill",
+  "good": "Velocidad, Arma (Revólveres cyborg), Voluntad implacable",
+  "req": "Cyborg temerario: Se lanza 1v1 sin cobertura; vulnerable a PEM/hackeos."
+ },
+ {
+  "page": 12,
+  "n": 20,
+  "name": "Dr. Ratio",
+  "good": "IQ (Genio académico), Arma (Tiza y pilares de yeso)",
+  "req": "Alergia a tontos: Pierde eficiencia si lo combinas con personajes de IQ bajo (Aqua, Nomu, Beam)."
+ },
+ {
+  "page": 12,
+  "n": 21,
+  "name": "Ruan Mei",
+  "good": "IQ (Genio bióloga), Habilidades (Manipulación genética y ruptura)",
+  "req": "Cero empatía: Ve todo como experimento sin importar daño colateral."
+ },
+ {
+  "page": 12,
+  "n": 22,
+  "name": "Black Swan",
+  "good": "Habilidades (Guardiana de la Memoria memocuerpo intangible), IQ",
+  "req": "Mentes caóticas: Leer recuerdos de Acheron, Aha o Subaru (Tabú) le provoca colapso mental."
+ },
+ {
+  "page": 12,
+  "n": 23,
+  "name": "Argenti",
+  "good": "Fuerza, Arma (Lanza de la Belleza), Voluntad caballeresca",
+  "req": "Obsesión con la Belleza: Pierde tiempo elogiando al rival antes de atacar."
+ },
+ {
+  "page": 12,
+  "n": 24,
+  "name": "Fu Xuan",
+  "good": "IQ / Habilidades (Matriz de Presciencia predice y revierte daño), Durabilidad",
+  "req": "Dolor del Omniscia: El tercer ojo le causa dolor crónico y tiene límites de cálculo."
+ },
+ {
+  "page": 12,
+  "n": 25,
+  "name": "Bronya Rand",
+  "good": "IQ (Líder táctica), Arma (Rifle con bayoneta), Voluntad",
+  "req": "Humana normal: Sin poderes sobrenaturales; depende de estrategia y liderazgo."
+ },
+ {
+  "page": 12,
+  "n": 26,
+  "name": "Seele",
+  "good": "Velocidad (Teletransporte corto y corte rápido), Arma (Guadaña)",
+  "req": "Impaciencia: Se lanza de cabeza sin revisar trampas."
+ },
+ {
+  "page": 12,
+  "n": 27,
+  "name": "Gepard Landau",
+  "good": "Durabilidad (Muro de hielo blindado), Fuerza, Arma (Estuche)",
+  "req": "Lento: Tanque frontal predecible ante enemigos muy rápidos."
+ },
+ {
+  "page": 12,
+  "n": 28,
+  "name": "Huohuo",
+  "good": "Habilidades (Curación y exorcismo con Sr. Cola), Velocidad (huyendo)",
+  "req": "Cobardía extrema: Voluntad mínima; entra en pánico y sabotea poderes de confianza."
+ },
+ {
+  "page": 12,
+  "n": 29,
+  "name": "Gallagher",
+  "good": "Durabilidad, Habilidades (Curación / Garras de fuego), IQ detective",
+  "req": "Existencia ficticia: Se desvanece tras cumplir su propósito."
+ },
+ {
+  "page": 12,
+  "n": 30,
+  "name": "Aha (Exultación)",
+  "good": "Habilidades (Caos cósmico impredecible), Voluntad",
+  "req": "Cero seriedad: Puede sabotear su propia victoria solo porque le parece gracioso."
+ },
+ {
+  "page": 12,
+  "n": 31,
+  "name": "Phainon (Amphoreus)",
+  "good": "Fuerza, Velocidad, Arma (Espada solar), Voluntad heroica",
+  "req": "Peso del destino: Absorber la carga de los Titanes consume su cuerpo sin buen soporte."
+ },
+ {
+  "page": 13,
+  "n": 32,
+  "name": "Cyrene (Amphoreus)",
+  "good": "Habilidades (Manipulación de tiempo y recuerdos), IQ",
+  "req": "Atada al ciclo: Activa Rebobinado Temporal para curar retroceso físico propio."
+ },
+ {
+  "page": 13,
+  "n": 33,
+  "name": "Castorice (Amphoreus)",
+  "good": "Habilidades (Toque de la Muerte + Dragón Esquelético), Durabilidad",
+  "req": "Maldición mortal involuntaria: Mata con el roce de su piel incluso sin querer."
+ },
+ {
+  "page": 13,
+  "n": 34,
+  "name": "Mydei (Amphoreus)",
+  "good": "Fuerza, Durabilidad (Inmortalidad en batalla), Voluntad",
+  "req": "Talón de Aquiles: Invulnerable salvo si golpean su espalda (vulnerable a francotiradores/sigilo)."
+ },
+ {
+  "page": 13,
+  "n": 35,
+  "name": "Aglaea (Amphoreus)",
+  "good": "Habilidades (Hilos dorados de control), IQ estratégica",
+  "req": "Pérdida de sentidos humanos: Usar sus hilos divinos va borrando sus emociones."
+ },
+ {
+  "page": 13,
+  "n": 36,
+  "name": "Tribbie (Amphoreus)",
+  "good": "Habilidades (Portales dimensionales), IQ",
+  "req": "Alma fragmentada: Cuerpos pequeños con baja fuerza física bruta."
+ },
+ {
+  "page": 13,
+  "n": 37,
+  "name": "Anaxa (Amphoreus)",
+  "good": "IQ (Erudito hereje), Habilidades (Alquimia del alma), Arma (Rifle)",
+  "req": "Autosacrificio experimental: Arriesga su propia vida para activar su alquimia."
+ },
+ {
+  "page": 13,
+  "n": 38,
+  "name": "Hyacine (Amphoreus)",
+  "good": "Habilidades (Curación celestial + Pegaso Ica), Voluntad",
+  "req": "Soporte médico: Baja ofensiva directa sin Arma o Fuerza en otra casilla."
+ },
+ {
+  "page": 13,
+  "n": 39,
+  "name": "Cipher (Amphoreus)",
+  "good": "Velocidad (Robo conceptual), IQ (Astucia de ladrona)",
+  "req": "Req. Engaño creíble: Pierde ventaja si el rival descubre su mentira."
+ },
+ {
+  "page": 13,
+  "n": 40,
+  "name": "Lygus (Amphoreus)",
+  "good": "IQ (Manipulador detrás de Amphoreus), Habilidades (Control de sistemas)",
+  "req": "Opera en las sombras: No es peleador frontal cuerpo a cuerpo."
+ },
+ {
+  "page": 13,
+  "n": 41,
+  "name": "Luocha",
+  "good": "Habilidades (Curación de Abundancia), IQ, Arma (Estoque)",
+  "req": "Carga del ataúd: Lleva un ataúd sellado que limita movilidad y oculta secretos."
+ },
+ {
+  "page": 13,
+  "n": 42,
+  "name": "Topaz & Numby",
+  "good": "IQ (Estratega financiera IPC), Arma (Pistola + Numby)",
+  "req": "Humana normal: Depende de tecnología de la IPC y de Numby."
+ },
+ {
+  "page": 13,
+  "n": 1,
+  "name": "Hoshimi Miyabi (Void Hunter)",
+  "good": "Velocidad, Arma (Tailless katana maldita), Habilidades (Cortes dimensionales)",
+  "req": "Req. Voluntad firme: Con Voluntad débil, Tailless te posee. Atraviesa el Infinito; sinergia Void Hunter."
+ },
+ {
+  "page": 13,
+  "n": 2,
+  "name": "Ye Shunguang (Void Hunter)",
+  "good": "Habilidades (Dominio supremo de Éter), Velocidad, Arma",
+  "req": "Req. Control técnico / IQ: Pierde precisión en manos impulsivas; sinergia Void Hunter."
+ },
+ {
+  "page": 13,
+  "n": 3,
+  "name": "Lady Sunbringer (Void Hunter)",
+  "good": "IQ (Genio inventora), Habilidades (Armamento etéreo masivo)",
+  "req": "Dependiente de arsenal: Poca fuerza muscular pura; sinergia Void Hunter."
+ },
+ {
+  "page": 13,
+  "n": 4,
+  "name": "Joyous (Void Hunter)",
+  "good": "IQ (Primer Proxy legendario), Velocidad",
+  "req": "Explorador táctico: No es tanque frontal; sinergia perfecta con Belle & Wise."
+ },
+ {
+  "page": 14,
+  "n": 5,
+  "name": "Profesor Arche (Void Hunter)",
+  "good": "IQ (Conocimiento absoluto de Cavidades), Habilidades (Éter misterioso)",
+  "req": "Obsesión mortal: Cruza límites de la Cavidad Cero sin medir riesgos; sinergia Void Hunter."
+ },
+ {
+  "page": 14,
+  "n": 6,
+  "name": "Coronela Vike (Void Hunter)",
+  "good": "Fuerza, Arma (Alabarda colosal), Voluntad",
+  "req": "Ataque frontal puro: Expuesta por la espalda; sinergia Void Hunter."
+ },
+ {
+  "page": 14,
+  "n": 7,
+  "name": "Tte. Coronel Dan (Void Hunter)",
+  "good": "Durabilidad, Fuerza (Armadura pesada impenetrable), Voluntad",
+  "req": "Movilidad baja: Bastión lento frente a enemigos súper rápidos; sinergia Void Hunter."
+ },
+ {
+  "page": 14,
+  "n": 8,
+  "name": "Belle & Wise (Phaethon)",
+  "good": "IQ (Navegación de Cavidades + Fairy), Habilidades (Soporte Proxy)",
+  "req": "Cero aptitud etérea física: Si caen en Fuerza o Durabilidad colapsan al instante."
+ },
+ {
+  "page": 14,
+  "n": 9,
+  "name": "Billy Kid",
+  "good": "Velocidad, Arma (Revólveres gemelos + cuerpo androide), Habilidades",
+  "req": "Payaso / Androide: Baja IQ táctica por hacer poses; vulnerable a PEM y Grace."
+ },
+ {
+  "page": 14,
+  "n": 10,
+  "name": "Anby Demara",
+  "good": "Velocidad, Arma (Espada eléctrica), IQ táctico",
+  "req": "Literal y distraída: Le cuesta improvisar fuera de manual; inmune a encantos."
+ },
+ {
+  "page": 14,
+  "n": 11,
+  "name": "Nicole Demara",
+  "good": "Arma (Maletín de agujeros negros de Éter), IQ (Astucia callejera)",
+  "req": "Endeudada y humana normal: Baja Durabilidad; toma riesgos por dinero."
+ },
+ {
+  "page": 14,
+  "n": 12,
+  "name": "Nekomiya Mana (Nekomata)",
+  "good": "Velocidad (Agilidad felina), Arma (Cuchillas gemelas)",
+  "req": "Baja durabilidad: Cae rápido ante golpes directos de tanques."
+ },
+ {
+  "page": 14,
+  "n": 13,
+  "name": "Von Lycaon",
+  "good": "Fuerza, Velocidad (Patadas de hielo mecánicas), Voluntad",
+  "req": "Código estricto y prótesis: Se niega a trucos sucios; piernas mecánicas vulnerables a PEM."
+ },
+ {
+  "page": 14,
+  "n": 14,
+  "name": "Ellen Joe",
+  "good": "Velocidad, Arma (Tijeras gigantes de hielo), Fuerza",
+  "req": "Somnolencia constante: Pierde ritmo en combates largos si no hay dulces o motivación."
+ },
+ {
+  "page": 14,
+  "n": 15,
+  "name": "Corin Wickes",
+  "good": "Arma (Motosierra gigante), Fuerza",
+  "req": "Ansiedad extrema: Voluntad muy baja; entra en pánico si lidera sola."
+ },
+ {
+  "page": 14,
+  "n": 16,
+  "name": "Alexandrina Sebastiane (Rina)",
+  "good": "Habilidades (Electromagnetismo + marionetas), IQ",
+  "req": "Pésima cocinera: Noquea al instante a glotones (Tohka, Kishirika, Luffy) si prueban su comida."
+ },
+ {
+  "page": 14,
+  "n": 17,
+  "name": "Koleda Belobog",
+  "good": "Fuerza, Arma (Martillo explosivo), Voluntad",
+  "req": "Alcance corto e impulsiva: Se lanza de cabeza sin medir distancias."
+ },
+ {
+  "page": 14,
+  "n": 18,
+  "name": "Ben Bigger",
+  "good": "Durabilidad (Muro impenetrable), Fuerza, IQ (Contador)",
+  "req": "Lento: Le cuesta perseguir enemigos muy ágiles."
+ },
+ {
+  "page": 14,
+  "n": 19,
+  "name": "Grace Howard",
+  "good": "IQ (Genio mecánica), Habilidades / Arma (Granadas eléctricas)",
+  "req": "Fetiche con máquinas: Si llevas robots/armaduras/Mon3tr abandona el duelo para desarmarte."
+ },
+ {
+  "page": 14,
+  "n": 20,
+  "name": "Soldado 11",
+  "good": "Arma (Espada térmica de fuego), Velocidad, Voluntad",
+  "req": "Rigidez y amnesia: Sigue órdenes sin cuestionar aunque sean trampa."
+ },
+ {
+  "page": 15,
+  "n": 21,
+  "name": "Tsukishiro Yanagi",
+  "good": "IQ (Subcomandante táctica), Velocidad (flujo temporal), Arma (Naginata eléctrica)",
+  "req": "Agotamiento laboral: Depende de gotas para estabilizar su vista y sangre Oni."
+ },
+ {
+  "page": 15,
+  "n": 22,
+  "name": "Asaba Harumasa",
+  "good": "Arma (Arco / Espadas dobles eléctricas), Velocidad, IQ",
+  "req": "Enfermedad crónica: Baja Durabilidad física; se agota rápido."
+ },
+ {
+  "page": 15,
+  "n": 23,
+  "name": "Zhu Yuan",
+  "good": "Arma (Pistola modular de Éter), IQ, Velocidad",
+  "req": "Protocolo estricto: Le cuesta improvisar en caos absoluto."
+ },
+ {
+  "page": 15,
+  "n": 24,
+  "name": "Qingyi",
+  "good": "Velocidad, Arma (Bastón eléctrico), IQ (Autómata sabia)",
+  "req": "Cuerpo sintético: Vulnerable a PEM/hackeos y necesita té caliente para regularse."
+ },
+ {
+  "page": 15,
+  "n": 25,
+  "name": "Jane Doe",
+  "good": "Velocidad, Habilidades (Sigilo, manipulación y Encanto), IQ",
+  "req": "Ágil pero no tanque: Sufre en choques de fuerza bruta frontal."
+ },
+ {
+  "page": 15,
+  "n": 26,
+  "name": "Caesar King",
+  "good": "Durabilidad (Escudo de la Paridad), Fuerza, Voluntad",
+  "req": "IQ académico bajo: Actúa por corazón e instinto más que por planes complejos."
+ },
+ {
+  "page": 15,
+  "n": 27,
+  "name": "Burnice White",
+  "good": "Habilidades / Arma (Lanzallamas dobles + Nitro-Fuel), Velocidad",
+  "req": "Piromanía sin freno: Quema tus propias alas, plantas o sombras; inutilizada por agua."
+ },
+ {
+  "page": 15,
+  "n": 28,
+  "name": "Lighter",
+  "good": "Fuerza, Velocidad (Guantelete incendiario), Voluntad",
+  "req": "Cuerpo a cuerpo puro: Sin ataques a distancia; absorbe daño por proteger aliados."
+ },
+ {
+  "page": 15,
+  "n": 29,
+  "name": "Ukinami Yuzuha",
+  "good": "Habilidades (Ilusiones y engaños etéreos), IQ pícara",
+  "req": "Físico frágil: Depende de engañar y sabotear; combo caótico con Sparkle/Takaba/Natsumi."
+ },
+ {
+  "page": 15,
+  "n": 30,
+  "name": "Astra Yao",
+  "good": "Habilidades (Canto etéreo que amplifica frecuencias), Voluntad, Estética Idol",
+  "req": "Físico de cantante: Baja Durabilidad; duplica poderes sónicos (Present Mic/Lúcio/Miku)."
+ },
+ {
+  "page": 15,
+  "n": 31,
+  "name": "Evelyn Chevalier",
+  "good": "Velocidad, Arma (Hilos incendiarios), IQ",
+  "req": "Sobreprotectora: Se interpone ante ataques sin medir su propia seguridad."
+ },
+ {
+  "page": 15,
+  "n": 32,
+  "name": "Trigger",
+  "good": "Arma (Rifle francotirador etéreo), IQ sensorial",
+  "req": "Ceguera parcial / Corta distancia: Sufre si el rival acorta distancia; counter de puntos débiles (Mydei)."
+ },
+ {
+  "page": 15,
+  "n": 33,
+  "name": "Hugo Vlad",
+  "good": "Arma (Guadaña mecánica), Velocidad, IQ",
+  "req": "Rencor personal: Sus deseos de venganza pueden nublar su juicio táctico."
+ },
+ {
+  "page": 15,
+  "n": 34,
+  "name": "Vivian Banshee",
+  "good": "Habilidades (Presagios de desgracia + vuelo), IQ",
+  "req": "Obsesión fanática: Pierde compostura ante encantos/Phaethon; físico delicado."
+ },
+ {
+  "page": 15,
+  "n": 35,
+  "name": "Yixuan",
+  "good": "Habilidades (Artes místicas etéreas y talismanes), IQ, Velocidad",
+  "req": "Estilo relajado: Puede parecer pasiva hasta que contraataca."
+ },
+ {
+  "page": 15,
+  "n": 36,
+  "name": "Ju Fufu",
+  "good": "Fuerza, Velocidad (Artes marciales de tigre), Voluntad",
+  "req": "Impulsiva y pequeña: Se lanza contra rivales gigantes sin medir tamaño."
+ },
+ {
+  "page": 15,
+  "n": 37,
+  "name": "Nineveh",
+  "good": "Habilidades (Enjambres y láseres de Cavidad), Durabilidad",
+  "req": "Bestia sin razón: Baja IQ; objetivo gigante imposible de ocultar."
+ },
+ {
+  "page": 16,
+  "n": 38,
+  "name": "Bringer / Sacrificio",
+  "good": "Fuerza, Durabilidad, Habilidades (Mutación etérea)",
+  "req": "Inestabilidad mutante: Pierde la razón humana y se vuelve predecible."
+ },
+ {
+  "page": 16,
+  "n": 1,
+  "name": "Genji",
+  "good": "Velocidad, Arma (Hoja del Dragón), Habilidades (Deflect + doble salto)",
+  "req": "Cuerpo cibernético: Vulnerable a PEM/hackeos (Sombra); desvía proyectiles en 1v1."
+ },
+ {
+  "page": 16,
+  "n": 2,
+  "name": "Tracer",
+  "good": "Velocidad (Traslación / Regresión temporal), Arma (Pistolas de pulsos)",
+  "req": "Rebobinado Temporal + Baja Durabilidad: Cura retroceso físico propio (Deku/Megumin); vulnerable a PEM."
+ },
+ {
+  "page": 16,
+  "n": 3,
+  "name": "Sojourn",
+  "good": "Velocidad, Arma (Cañón de riel), IQ táctica",
+  "req": "Implantes mecánicos: Vulnerable a pulsos electromagnéticos extremos."
+ },
+ {
+  "page": 16,
+  "n": 4,
+  "name": "Cassidy",
+  "good": "Arma (Revólver Pacificador - Sin Perdón), Voluntad",
+  "req": "Alcance medio: Humano con brazo biónico; sin movilidad vertical rápida."
+ },
+ {
+  "page": 16,
+  "n": 5,
+  "name": "Sombra",
+  "good": "Habilidades (Invisibilidad, Translocalizador y PEM/Hackeo), IQ",
+  "req": "Físico frágil + Self-EMP: Apaga mechas/cyborgs rivales, pero si llevas implantes en tu ficha te apagas solo."
+ },
+ {
+  "page": 16,
+  "n": 6,
+  "name": "Reaper",
+  "good": "Habilidades (Forma Espectral intocable + robo de vida), Arma (Escopetas)",
+  "req": "Inestabilidad celular: Vulnerable a ataques espirituales o de purificación (Kiriko/Aqua)."
+ },
+ {
+  "page": 16,
+  "n": 7,
+  "name": "Widowmaker",
+  "good": "Arma (Francotirador letal), IQ (Sangre fría)",
+  "req": "Cuerpo a cuerpo: Físico humano normal; perdida si acortan distancia."
+ },
+ {
+  "page": 16,
+  "n": 8,
+  "name": "Hanzo",
+  "good": "Arma (Arco de Tormenta + Golpe del Dragón), IQ",
+  "req": "Sin escape rápido: Baja movilidad vertical frente a flanqueadores."
+ },
+ {
+  "page": 16,
+  "n": 9,
+  "name": "Pharah",
+  "good": "Velocidad (Vuelo continuo), Arma (Lanzacohetes)",
+  "req": "Blanco aéreo expuesto: Presa fácil para francotiradores sin cobertura."
+ },
+ {
+  "page": 16,
+  "n": 10,
+  "name": "Echo",
+  "good": "Habilidades (Duplicación total del rival), Velocidad (Vuelo)",
+  "req": "Cuerpo robótico: Copia dura pocos segundos; vulnerable a PEM y Grace."
+ },
+ {
+  "page": 16,
+  "n": 11,
+  "name": "Ashe",
+  "good": "Arma (Víbora + Dinamita + B.O.B.), IQ líder",
+  "req": "Humana normal: Depende de puntería y de llamar a B.O.B."
+ },
+ {
+  "page": 16,
+  "n": 12,
+  "name": "Junkrat",
+  "good": "Arma (Lanzagranadas y Rueda Explosiva), IQ caótico",
+  "req": "Cero autopreservación: Se vuela a sí mismo; quema alas/sombras propias."
+ },
+ {
+  "page": 16,
+  "n": 13,
+  "name": "Mei",
+  "good": "Habilidades / Arma (Hielo + Criogenización invulnerable + Muro), IQ",
+  "req": "Baja movilidad: Científica sin atletismo; congela a Froppy."
+ },
+ {
+  "page": 17,
+  "n": 14,
+  "name": "Symmetra",
+  "good": "Habilidades / Arma (Luz Sólida torretas, portal y muro gigante), IQ",
+  "req": "Físico frágil: Vulnerable cuerpo a cuerpo si rompen sus estructuras."
+ },
+ {
+  "page": 17,
+  "n": 15,
+  "name": "Soldier: 76",
+  "good": "Fuerza, Velocidad (Supersoldado), Arma (Visor Táctico), IQ",
+  "req": "Cuerpo desgastado: Predecible frente a poderes mágicos o dimensionales."
+ },
+ {
+  "page": 17,
+  "n": 16,
+  "name": "Venture",
+  "good": "Habilidades (Excavación subterránea invulnerable), Arma (Taladro)",
+  "req": "Alcance corto: Debe salir a superficie para atacar."
+ },
+ {
+  "page": 17,
+  "n": 17,
+  "name": "Wrecking Ball",
+  "good": "Velocidad, Durabilidad (Mecha blindado + minas), IQ (Hámster genio)",
+  "req": "Sin mecha es un hámster: Vulnerable a PEM/hackeos que lo saquen de modo bola."
+ },
+ {
+  "page": 17,
+  "n": 18,
+  "name": "D.Va",
+  "good": "Durabilidad (Mecha + Matriz de Defensa borra proyectiles), Velocidad, IQ",
+  "req": "Modo Piloto frágil: Si pierde el mecha queda con poca vida; borra balas/cohetes rivales."
+ },
+ {
+  "page": 17,
+  "n": 19,
+  "name": "Doomfist",
+  "good": "Fuerza (Guantelete destructor), Velocidad (Golpe cohete), IQ",
+  "req": "Depende del guantelete: Pierde potencia y movilidad si hackean su brazo."
+ },
+ {
+  "page": 17,
+  "n": 20,
+  "name": "Reinhardt",
+  "good": "Fuerza, Durabilidad (Armadura + Escudo gigante), Arma (Martillo), Voluntad",
+  "req": "Imprudente: Carga sin mirar dejando atrás planes tácticos."
+ },
+ {
+  "page": 17,
+  "n": 21,
+  "name": "Winston",
+  "good": "IQ (Científico), Durabilidad, Fuerza (Rabia Primigenia + Barrera)",
+  "req": "Furia berserker: Pierde compostura científica en Rabia Primigenia."
+ },
+ {
+  "page": 17,
+  "n": 22,
+  "name": "Sigma",
+  "good": "Habilidades (Gravedad y agujeros negros), IQ astrofísico",
+  "req": "Mente fracturada: Con Mentalidad caótica pierde la cordura; con genios domina agujeros negros."
+ },
+ {
+  "page": 17,
+  "n": 23,
+  "name": "Ramattra",
+  "good": "Fuerza, Durabilidad (Forma Némesis), IQ revolucionario",
+  "req": "Cuerpo ómnico: Vulnerable a PEM/hackeos; desprecio ciego por humanos."
+ },
+ {
+  "page": 17,
+  "n": 24,
+  "name": "Zarya",
+  "good": "Fuerza, Durabilidad (Burbujas absorben daño), Arma (Cañón)",
+  "req": "Baja movilidad: Depende de que ataquen sus barreras para cargar energía."
+ },
+ {
+  "page": 17,
+  "n": 25,
+  "name": "Orisa",
+  "good": "Durabilidad (Fortificación imparable), Arma (Jabalina y cañón)",
+  "req": "Chasis pesado: Lenta ante enemigos voladores; ómnica vulnerable a PEM."
+ },
+ {
+  "page": 17,
+  "n": 26,
+  "name": "Junker Queen",
+  "good": "Fuerza, Arma (Hacha Carnage + Cuchillo magnético), Voluntad",
+  "req": "Sin escudos tecnológicos: Tanquea a base de sangrado; sufre a larga distancia."
+ },
+ {
+  "page": 17,
+  "n": 27,
+  "name": "Hazard",
+  "good": "Fuerza, Durabilidad (Mutaciones de vanadio), Velocidad",
+  "req": "Implantes inestables: Vulnerable a sobrecargas tecnológicas."
+ },
+ {
+  "page": 17,
+  "n": 28,
+  "name": "Ana",
+  "good": "IQ, Arma (Rifle biótico + Dardo + Granada anticuración)",
+  "req": "Cero movilidad: Counter letal contra inmortales (Blade, Denji, Hakari) al anular curación."
+ },
+ {
+  "page": 18,
+  "n": 29,
+  "name": "Kiriko",
+  "good": "Habilidades (Suzu de invulnerabilidad y purificación + Paso veloz), Velocidad",
+  "req": "Kunais de precisión: Purifica venenos, quemaduras y efectos negativos propios."
+ },
+ {
+  "page": 18,
+  "n": 30,
+  "name": "Illari",
+  "good": "Habilidades / Arma (Sol Cautivo + Rifle solar + Pilón), Voluntad",
+  "req": "Luz solar + Culpa: Su luz debilita sombras propias; sinergia de culpa con Asa/Yoru."
+ },
+ {
+  "page": 18,
+  "n": 31,
+  "name": "Mercy",
+  "good": "Habilidades (Resurrección + Valkiria), IQ médica",
+  "req": "Pacifista: Cero ofensiva directa sin Arma o Fuerza en otra casilla."
+ },
+ {
+  "page": 18,
+  "n": 32,
+  "name": "Moira",
+  "good": "IQ (Genetista), Habilidades (Evaporación intocable + Coalescencia)",
+  "req": "Cero moral: Brazo corroído por experimentos; pura supervivencia egoísta."
+ },
+ {
+  "page": 18,
+  "n": 33,
+  "name": "Zenyatta",
+  "good": "Habilidades (Trascendencia invulnerable + Orbe de Discordia), Voluntad",
+  "req": "Cuerpo ómnico frágil: Muy baja Durabilidad fuera de Trascendencia; vulnerable a PEM."
+ },
+ {
+  "page": 18,
+  "n": 34,
+  "name": "Lúcio",
+  "good": "Velocidad (Patinaje en muros + aura), Voluntad",
+  "req": "Poco daño bruto: Amplifica poderes sónicos (Present Mic/Jiro/Miku); puro soporte de movilidad."
+ },
+ {
+  "page": 18,
+  "n": 35,
+  "name": "Baptiste",
+  "good": "Habilidades (Campo de Inmortalidad + Matriz), Arma (Rifle biótico)",
+  "req": "Dron destructible: Si rompen el disco pierde su inmortalidad."
+ },
+ {
+  "page": 18,
+  "n": 36,
+  "name": "Brigitte",
+  "good": "Durabilidad (Escudo + armadura), Arma (Mayal), Voluntad",
+  "req": "Cuerpo a cuerpo: Necesita golpear de cerca para curar; sufre contra francotiradores."
+ },
+ {
+  "page": 18,
+  "n": 1,
+  "name": "Makoto Yuki (Protagonista P3)",
+  "good": "Habilidades (Comodín + El Universo / Armageddon), Voluntad absoluta",
+  "req": "Sacrificio vital: Su poder máximo consume su alma para sellar al rival; requiere alta Voluntad."
+ },
+ {
+  "page": 18,
+  "n": 2,
+  "name": "Aigis",
+  "good": "Arma (Armamento pesado + Modo Orgía), Durabilidad, Habilidades (Comodín)",
+  "req": "Sobrecarga y PEM: Queda inmóvil tras Modo Orgía; vulnerable a hackeos/PEM (Sombra/Silver Wolf)."
+ },
+ {
+  "page": 18,
+  "n": 3,
+  "name": "Mitsuru Kirijo",
+  "good": "IQ (Estratega), Habilidades (Artemisia Hielo y Marin Karin), Arma (Estoque)",
+  "req": "Débil al Fuego: Sufre \"¡1 MORE!\" ante fuego; con bajo IQ spamea estados alterados inútiles."
+ },
+ {
+  "page": 18,
+  "n": 4,
+  "name": "Akihiko Sanada",
+  "good": "Fuerza, Velocidad (Boxeo + Caesar Rayo), Voluntad",
+  "req": "Imprudente y débil al Hielo: Se lanza sin cubrirse; sufre crítico elemental ante hielo."
+ },
+ {
+  "page": 19,
+  "n": 5,
+  "name": "Yukari Takeba",
+  "good": "Habilidades (Isis Viento y curación), Arma (Arco largo)",
+  "req": "Baja Durabilidad y débil al Rayo: Arquera ágil frágil de cerca; sufre crítico ante electricidad."
+ },
+ {
+  "page": 19,
+  "n": 6,
+  "name": "Junpei Iori",
+  "good": "Arma (Espada a dos manos), Voluntad noble, Habilidades (Trismegistus Fuego)",
+  "req": "IQ táctico bajo y débil al Viento: Impulsivo y cae fácil en encantos."
+ },
+ {
+  "page": 19,
+  "n": 7,
+  "name": "Koromaru",
+  "good": "Velocidad extrema, Arma (Kunai), Habilidades (Cerberus Fuego/Oscuridad)",
+  "req": "Cuerpo canino normal: Baja Durabilidad física ante golpes masivos."
+ },
+ {
+  "page": 19,
+  "n": 8,
+  "name": "Ken Amada",
+  "good": "Arma (Lanza larga), Habilidades (Kala-Nemi - Luz/Hama y Rayo)",
+  "req": "Cuerpo infantil: Baja Fuerza y Durabilidad física; depende de su Persona y alcance."
+ },
+ {
+  "page": 19,
+  "n": 9,
+  "name": "Shinjiro Aragaki",
+  "good": "Fuerza bruta (Hacha/martillo), Durabilidad",
+  "req": "Supresores mortales: Sus pastillas destruyen su cuerpo sin curación/regeneración en la ficha."
+ },
+ {
+  "page": 19,
+  "n": 10,
+  "name": "Takaya Sakaki (Strega)",
+  "good": "Arma (Revólver letal), Habilidades (Hypnos - Magia Todopoderosa)",
+  "req": "Persona artificial inestable: Requiere supresores constantes; baja Durabilidad física."
+ },
+ {
+  "page": 19,
+  "n": 11,
+  "name": "Chidori Yoshino (Strega)",
+  "good": "Habilidades (Medea - Curación y transferencia vital)",
+  "req": "Sobrecarga emocional: Su Persona la ataca si pierde control; nula ofensiva física."
+ },
+ {
+  "page": 19,
+  "n": 12,
+  "name": "Ren Amamiya / Joker (P5)",
+  "good": "Habilidades (Comodín + Satanael Sinful Shell), Velocidad, Arma, Estética",
+  "req": "Req. Voluntad y Cognición: Sin lazos/Voluntad el Comodín queda vacío; potencia estilo Ladrones Fantasma."
+ },
+ {
+  "page": 19,
+  "n": 13,
+  "name": "Ryuji Sakamoto (Skull)",
+  "good": "Fuerza (God's Hand), Durabilidad, Habilidades (Rayo), Voluntad",
+  "req": "Sabotaje de Sigilo y débil al Viento: Grita a todo pulmón y anula cualquier habilidad de sigilo propia."
+ },
+ {
+  "page": 19,
+  "n": 14,
+  "name": "Ann Takamaki (Panther)",
+  "good": "Habilidades (Fuego + Encanto/Dormina), Arma (Látigo), Estética Glamour",
+  "req": "Encanto y débil al Hielo: Hipnotiza rivales con baja Voluntad/Mentalidad; frágil frente a hielo."
+ },
+ {
+  "page": 19,
+  "n": 15,
+  "name": "Morgana (Mona)",
+  "good": "Velocidad (Bus + agilidad felina), Habilidades (Viento y curación)",
+  "req": "Ego frágil y débil al Rayo: Pierde concentración si lo llaman gato; vulnerable a electricidad."
+ },
+ {
+  "page": 19,
+  "n": 16,
+  "name": "Yusuke Kitagawa (Fox)",
+  "good": "Velocidad, Arma (Katana), Habilidades (Hielo), Estética Artística",
+  "req": "Hambre constante y débil al Fuego: Baja resistencia por falta de dinero/comida."
+ },
+ {
+  "page": 19,
+  "n": 17,
+  "name": "Makoto Niijima (Queen)",
+  "good": "IQ (Estratega), Velocidad (Motocicleta Johanna), Fuerza, Habilidades (Nuclear)",
+  "req": "Rigidez y débil a Psíquico: Se presiona por ser perfecta; sufre ante ataques mentales."
+ },
+ {
+  "page": 19,
+  "n": 18,
+  "name": "Futaba Sakura (Oracle)",
+  "good": "IQ (Hacker genio), Habilidades (Escaneo de debilidades y hackeo cognitivo)",
+  "req": "Agorafobia y físico nulo: Cae al instante si la pones en Fuerza/Durabilidad; combo con Silver Wolf/Sombra."
+ },
+ {
+  "page": 20,
+  "n": 19,
+  "name": "Haru Okumura (Noir)",
+  "good": "Arma (Hacha gigante y lanzagranadas), Habilidades (Psíquico y reflejo), Mentalidad sádica",
+  "req": "Baja velocidad y débil a Nuclear: Lenta en desplazamiento; sádica en combate."
+ },
+ {
+  "page": 20,
+  "n": 20,
+  "name": "Goro Akechi (Crow)",
+  "good": "IQ (Detective), Habilidades (Loki - Psicosis + Todopoderoso), Arma (Espada láser)",
+  "req": "Inestabilidad mental: Su rencor y obsesión pueden llevarlo a autodestruirse."
+ },
+ {
+  "page": 20,
+  "n": 21,
+  "name": "Sumire Yoshizawa (Violet)",
+  "good": "Velocidad (Gimnasta), Arma (Estoque/rifle), Habilidades (Bendición/Luz)",
+  "req": "Crisis de identidad y débil a Oscuridad: Pierde fuerza si quiebran su confianza mental."
+ },
+ {
+  "page": 20,
+  "n": 22,
+  "name": "Takuto Maruki",
+  "good": "Habilidades (Actualización de la Realidad Adam Kadmon), IQ",
+  "req": "Vulnerable a Voluntad pura: Su ilusión perfecta se rompe ante voluntades inquebrantables."
+ },
+ {
+  "page": 20,
+  "n": 23,
+  "name": "Lavenza",
+  "good": "Habilidades (Fusión de Personas + Megidolaon), IQ",
+  "req": "Leyes de Habitación Terciopelo: Requiere un Comodín o Voluntad firme para desatar su poder."
+ },
+ {
+  "page": 20,
+  "n": 1,
+  "name": "Kurumi Tokisaki (Nightmare)",
+  "good": "Habilidades (Zafkiel - tiempo, clones y balas temporales), IQ, Arma, Estética Gótica",
+  "req": "Consumo de tiempo vital: Cura retroceso físico propio (Deku/Megumin), pero sin Durabilidad/regeneración se queda sin tiempo."
+ },
+ {
+  "page": 20,
+  "n": 2,
+  "name": "Tohka Yatogami (Princess / Tenka)",
+  "good": "Fuerza, Durabilidad, Arma (Sandalphon / Halvanhelev), Voluntad",
+  "req": "Gula extrema + Forma Inversa: Se distrae con comida (kinako bread); si cae en desesperación entra en modo Inverso."
+ },
+ {
+  "page": 20,
+  "n": 3,
+  "name": "Origami Tobiichi (Angel / Devil)",
+  "good": "Velocidad (Propulsión AST / Metatron rayos de luz y teletransporte), IQ, Arma",
+  "req": "Trauma con Espíritus: Si lleva habilidades de monstruo/Espíritu entra en frenesí autodestructivo."
+ },
+ {
+  "page": 20,
+  "n": 4,
+  "name": "Kotori Itsuka (Efreet)",
+  "good": "Habilidades (Regeneración absoluta por llamas de fénix + Camael), IQ",
+  "req": "Doble personalidad por cintas: Con Mentalidad tímida pierde sus cintas negras y llora; con mentalidad sádica quema todo."
+ },
+ {
+  "page": 20,
+  "n": 5,
+  "name": "Yoshino Himekawa (Hermit)",
+  "good": "Habilidades (Zadkiel - hielo absoluto y marioneta gigante), Durabilidad",
+  "req": "Dependencia de Yoshinon: Sin objeto de anclaje o Voluntad fuerte entra en pánico total."
+ },
+ {
+  "page": 20,
+  "n": 6,
+  "name": "Kaguya Yamai (Berserk)",
+  "good": "Velocidad supersónica aérea, Arma (Lanza El Re'em), Voluntad",
+  "req": "Habla chuunibyou: Pierde tiempo haciendo poses teatrales antes de atacar."
+ },
+ {
+  "page": 21,
+  "n": 7,
+  "name": "Yuzuru Yamai (Berserk)",
+  "good": "Velocidad, Arma (Péndulo El Na'ash), IQ analítico",
+  "req": "Mitad de un todo: Posee solo la mitad del poder original del Espíritu del Viento."
+ },
+ {
+  "page": 21,
+  "n": 8,
+  "name": "Miku Izayoi (Diva)",
+  "good": "Habilidades (Gabriel - lavado de cerebro sónico y Encanto), Estética Idol",
+  "req": "Odio a los hombres / Silencio: Si llevas mentalidad masculina arrogante te sabotea; nula ofensiva física sin voz."
+ },
+ {
+  "page": 21,
+  "n": 9,
+  "name": "Natsumi Kyouno (Witch)",
+  "good": "Habilidades (Haniel - metamorfosis y copia de armas/ Ángeles), Estética Bruja",
+  "req": "Complejo de inferioridad: Si critican su forma real entra en crisis nerviosa y huye."
+ },
+ {
+  "page": 21,
+  "n": 10,
+  "name": "Nia Honjou (Sister)",
+  "good": "IQ / Habilidades (Rasiel libro omnisciente que reescribe el futuro), Estética Monja",
+  "req": "Físico nulo + Resaca: Cero resistencia cuerpo a cuerpo; requiere alto IQ para dibujar desenlaces."
+ },
+ {
+  "page": 21,
+  "n": 11,
+  "name": "Mukuro Hoshimiya (Zodiac)",
+  "good": "Habilidades (Michael llave espacial que sella emociones o poderes rivales), Voluntad",
+  "req": "Corazón sellado: Sella la habilidad/arma del rival en 1v1; celosa y posesiva si libera emociones."
+ },
+ {
+  "page": 21,
+  "n": 12,
+  "name": "Mio Takamiya (Spirit of Origin)",
+  "good": "Habilidades (Ain Soph Aur / Ain reescritura de realidad y borrado existencial), Durabilidad",
+  "req": "Fijación absoluta: Nivel jefe final en 1v1; solo frenada por counters conceptuales (Aizawa, Toji, Silver Wolf)."
+ },
+ {
+  "page": 21,
+  "n": 13,
+  "name": "Mayuri",
+  "good": "Habilidades (Kerubiel - santuario celestial de rayos), Velocidad",
+  "req": "Existencia efímera: Se desvanece tras liberar todo su poder acumulado."
+ },
+ {
+  "page": 21,
+  "n": 14,
+  "name": "Shido Itsuka",
+  "good": "Habilidades (Sellado y uso múltiple de Ángeles), Durabilidad (Camael), Voluntad",
+  "req": "Cero fuerza base sin sellos: Estudiante normal sin poderes sellados; susceptible a encantos."
+ },
+ {
+  "page": 21,
+  "n": 15,
+  "name": "Mana Takamiya",
+  "good": "Velocidad, Arma (Espada láser CR-Unit DEM), IQ táctico",
+  "req": "Esperanza de vida reducida: Las modificaciones de DEM desgastaron su resistencia a largo plazo."
+ },
+ {
+  "page": 21,
+  "n": 16,
+  "name": "Ellen Mira Mathers",
+  "good": "Fuerza, Velocidad, Arma (Caledfwlch + equipo DEM), IQ",
+  "req": "Dependencia de equipo: Fuera de su traje CR-Unit es una humana normal torpe."
+ },
+ {
+  "page": 21,
+  "n": 17,
+  "name": "Artemisia Bell Ashcroft",
+  "good": "Velocidad, Arma (Equipo CR-Unit de élite), IQ",
+  "req": "Mente manipulada: Sus recuerdos alterados la hacen vulnerable a hackeos mentales."
+ },
+ {
+  "page": 21,
+  "n": 18,
+  "name": "Isaac Westcott",
+  "good": "IQ (Genio manipulador), Habilidades (Beelzebub + poder de Espíritu de Origen)",
+  "req": "Arrogancia sádica: Alarga las peleas disfrutando el caos en lugar de rematar al instante."
+ },
+ {
+  "page": 22,
+  "n": 1,
+  "name": "Kazuma Satou",
+  "good": "IQ (Astucia sucia), Habilidades (Steal roba el arma clave del rival + Freeze/Snipe), Voluntad (Suerte)",
+  "req": "Zero honor + Simp: Roba el Arma rival en 1v1, pero cae distraído ante encantos femeninos."
+ },
+ {
+  "page": 22,
+  "n": 2,
+  "name": "Aqua",
+  "good": "Habilidades (Purificación Divina, Resurrección infinita, Sacred Turn Undead, God Blow)",
+  "req": "IQ 1 (Estupidez divina): En IQ/Mentalidad sabotea tus planes; counter letal contra no- muertos/demonios."
+ },
+ {
+  "page": 22,
+  "n": 3,
+  "name": "Megumin",
+  "good": "Habilidades (Explosion mayor daño mágico de un golpe), Voluntad explosiva",
+  "req": "Un tiro y al suelo: Queda paralizada sin maná tras lanzar Explosion salvo con Rebobinado Temporal o batería de maná."
+ },
+ {
+  "page": 22,
+  "n": 4,
+  "name": "Darkness (Lalatina)",
+  "good": "Durabilidad (Tanque indestructible ante explosiones), Voluntad inquebrantable",
+  "req": "0% de puntería + Masoquismo: Falla el 100% de golpes físicos con arma; ideal con magia de área."
+ },
+ {
+  "page": 22,
+  "n": 5,
+  "name": "Wiz",
+  "good": "Habilidades (Archimaga Lich - Cursed Crystal Prison, Drain Touch), Durabilidad no-muerta",
+  "req": "Maldición de No-Muerto: Daño crítico ante magia sagrada/purificación (Aqua, Kiriko, Ken Amada)."
+ },
+ {
+  "page": 22,
+  "n": 6,
+  "name": "Yunyun",
+  "good": "Habilidades (Magia elemental avanzada + teletransporte), IQ prodigio",
+  "req": "Soledad extrema: Cae fácil en trampas psicológicas si el rival finge amistad."
+ },
+ {
+  "page": 22,
+  "n": 7,
+  "name": "Chris / Eris",
+  "good": "Velocidad (Ladrona maestra), Voluntad (Suerte divina), Arma (Dagas)",
+  "req": "Identidad oculta: Se contiene contra enemigos humanos si revela su forma divina."
+ },
+ {
+  "page": 22,
+  "n": 8,
+  "name": "Vanir",
+  "good": "IQ / Habilidades (Ojo que Todo lo Ve + Rayo de la Muerte + posesión), Durabilidad",
+  "req": "Vulnerable a magia sagrada: Su cuerpo de tierra se deshace ante luz pura; se distrae con negocios."
+ },
+ {
+  "page": 22,
+  "n": 1,
+  "name": "Kana Arima",
+  "good": "IQ (Lectura escénica), Voluntad profesional, Habilidades (Actuación Camaleónica)",
+  "req": "Humana sin poderes + Sensible: Susceptible a encanto masculino estilo Aqua; sin defensa física propia."
+ },
+ {
+  "page": 22,
+  "n": 2,
+  "name": "Aquamarine Hoshino",
+  "good": "IQ (Manipulación fría y medicina), Mentalidad (Calculador implacable)",
+  "req": "Obsesión autodestructiva: Inmune a encantos, pero físico humano normal dispuesto a sacrificarse."
+ },
+ {
+  "page": 22,
+  "n": 3,
+  "name": "Ruby Hoshino",
+  "good": "Voluntad ciega, Habilidades (Brillo Idol - Encanto escénico), Estética Idol",
+  "req": "Ingenuidad / Físico humano: Cero combate físico; vulnerable a manipulación emocional."
+ },
+ {
+  "page": 23,
+  "n": 4,
+  "name": "Ai Hoshino",
+  "good": "Habilidades (Mentira Perfecta / Carisma Absoluto), Estética Idol Suprema",
+  "req": "Físico humano vulnerable: Hipnotiza multitudes con carisma, pero carece de resistencia física."
+ },
+ {
+  "page": 23,
+  "n": 5,
+  "name": "Akane Kurokawa",
+  "good": "IQ (Perfilado psicológico), Habilidades (Inmersión Total - imita mentes y estilos)",
+  "req": "Absorción de personalidad: Si imita mentes corruptas (Sukuna, Akechi) pierde su cordura."
+ },
+ {
+  "page": 23,
+  "n": 6,
+  "name": "Mem-cho",
+  "good": "IQ (Estrategia viral), Estética Cyber-Idol / Streamer",
+  "req": "Humana normal: Aporta estilo, lectura social y soporte sin poder destructivo propio."
+ },
+ {
+  "page": 23,
+  "n": 7,
+  "name": "Hikaru Kamiki",
+  "good": "IQ (Manipulación silenciosa), Mentalidad (Psicópata encantador)",
+  "req": "Cobardía física directa: Nunca pelea de frente; activa encanto masculino oscuro."
+ },
+ {
+  "page": 23,
+  "n": 1,
+  "name": "Subaru Natsuki",
+  "good": "Habilidades (Regreso por Muerte + Mano Invisible + Cor Leonis), IQ (Bucles), Voluntad",
+  "req": "Tabú del Corazón + Trauma: Con Voluntad fuerte memoriza y gana cualquier duelo; con mentalidad cobarde colapsa; telepatía activa la Mano de Satella."
+ },
+ {
+  "page": 23,
+  "n": 2,
+  "name": "Reinhard van Astrea",
+  "good": "Fuerza, Velocidad, Durabilidad, Arma (Espada Reid), Habilidades (Protecciones Divinas + Fénix)",
+  "req": "Espada Reid selectiva + Autoridades: La espada no sale ante débiles; sus protecciones fallan ante Autoridades/realidad."
+ },
+ {
+  "page": 23,
+  "n": 3,
+  "name": "Emilia",
+  "good": "Habilidades (Magia espiritual de hielo y cero absoluto), Voluntad pura",
+  "req": "Ingenuidad: Le cuesta leer engaños maliciosos y sufre desgaste si abusa sin control."
+ },
+ {
+  "page": 23,
+  "n": 4,
+  "name": "Rem",
+  "good": "Fuerza (Cuerno Oni), Arma (Lucero del alba), Habilidades (Agua y curación)",
+  "req": "Frenesí Oni: Con cuerno activo pierde racionalidad táctica y se sacrifica sin dudar."
+ },
+ {
+  "page": 23,
+  "n": 5,
+  "name": "Ram",
+  "good": "IQ (Intuición aguda), Habilidades (Viento cortante y clarividencia)",
+  "req": "Sin cuerno: Resistencia física muy baja y agotamiento rápido tras pocos ataques."
+ },
+ {
+  "page": 23,
+  "n": 6,
+  "name": "Beatrice (Betty)",
+  "good": "Habilidades (Al Shamak dimensional + EMM invulnerable + EMT antimagia), IQ (400 años)",
+  "req": "Consumo de maná exclusivo: Sin batería de maná entra en modo ahorro tras pocos hechizos."
+ },
+ {
+  "page": 23,
+  "n": 7,
+  "name": "Garfiel Tinsel",
+  "good": "Fuerza, Durabilidad (Transformación bestial + Protección de la Tierra), Velocidad",
+  "req": "Debe tocar el suelo: Si lo elevan al aire o pierde contacto con tierra pierde su regeneración."
+ },
+ {
+  "page": 24,
+  "n": 8,
+  "name": "Otto Suwen",
+  "good": "IQ (Estratega negociador), Habilidades (Alma del Lenguaje - espionaje animal)",
+  "req": "Sobrecarga sensorial: Físico de comerciante normal; sufre migrañas sin control."
+ },
+ {
+  "page": 24,
+  "n": 9,
+  "name": "Roswaal L. Mathers",
+  "good": "Habilidades (Mago maestro de los 6 elementos + vuelo), IQ maquinador",
+  "req": "Esclavo del Evangelio: Entra en desesperación si los eventos rompen la profecía de su tomo."
+ },
+ {
+  "page": 24,
+  "n": 10,
+  "name": "Satella (Bruja de la Envidia)",
+  "good": "Habilidades (2,000 Manos Invisibles, control temporal y miasma), Durabilidad inmortal",
+  "req": "Doble personalidad: La Bruja de la Envidia destruye todo sin distinguir aliados ni entorno."
+ },
+ {
+  "page": 24,
+  "n": 11,
+  "name": "Echidna (Bruja de la Codicia)",
+  "good": "IQ (Sabiduría casi infinita + Tomo de la Sabiduría), Habilidades mágicas",
+  "req": "Físico nulo: En Fuerza, Velocidad o Durabilidad se queda sin aliento tras dar tres pasos."
+ },
+ {
+  "page": 24,
+  "n": 12,
+  "name": "Regulus Corneas",
+  "good": "Habilidades (Quietud de un Objeto invulnerabilidad absoluta y toque letal)",
+  "req": "Corazón de León (5 segundos): Sin vínculos/aliados en la ficha dura solo 5s antes de sufrir un paro cardíaco."
+ },
+ {
+  "page": 24,
+  "n": 13,
+  "name": "Petelgeuse Romanée- Conti",
+  "good": "Habilidades (Mano Invisible telequinética + posesión de cuerpos)",
+  "req": "Locura extrema: Se autolesiona en mitad del combate por fanatismo demente."
+ },
+ {
+  "page": 24,
+  "n": 14,
+  "name": "Sirius Romanée-Conti",
+  "good": "Habilidades (Lavado del Alma sincroniza daño y emociones + cadenas de fuego)",
+  "req": "Daño compartido mortal: Si el rival te mata de un golpe, muere contigo al instante."
+ },
+ {
+  "page": 24,
+  "n": 15,
+  "name": "Capella Emerada Lugunica",
+  "good": "Habilidades (Metamorfosis biológica absoluta, regeneración y sangre de dragón)",
+  "req": "Arrogancia: Juega con los rivales subestimándolos en lugar de rematar."
+ },
+ {
+  "page": 24,
+  "n": 16,
+  "name": "Pandora",
+  "good": "Habilidades (Reescritura de Fenómenos niega su propia muerte), IQ manipulador",
+  "req": "Cero ofensiva física directa: Depende de alterar eventos y manipular terceros."
+ },
+ {
+  "page": 24,
+  "n": 1,
+  "name": "Rudeus Greyrat",
+  "good": "Habilidades (Magia sin cántico nivel Dios + Ojo de Previsión), IQ, Arma (Armadura MK-I)",
+  "req": "Sin Touki: Cañón de cristal sin blindaje; cae ante encantos femeninos si no tiene voluntad fría."
+ },
+ {
+  "page": 24,
+  "n": 2,
+  "name": "Eris Boreas Greyrat",
+  "good": "Fuerza, Velocidad (Espada de Luz), Arma (Espada Fénix), Voluntad",
+  "req": "Cero estrategia: Se lanza de cabeza sin pensar; sufre ante ilusiones o trampas de IQ."
+ },
+ {
+  "page": 24,
+  "n": 3,
+  "name": "Roxy Migurdia",
+  "good": "Habilidades (Magia masiva de Agua y Rayo - Cumulonimbus), IQ erudita",
+  "req": "Sin telepatía + Físico pequeño: Baja resistencia cuerpo a cuerpo; su agua apaga pólvora/fuego."
+ },
+ {
+  "page": 25,
+  "n": 4,
+  "name": "Sylphiette / Fitz",
+  "good": "Habilidades (Magia silenciosa de Viento y Sanación/Desintoxicación), Velocidad",
+  "req": "Soporte táctico: Menor potencia destructiva bruta; excelente curación y sigilo."
+ },
+ {
+  "page": 25,
+  "n": 5,
+  "name": "Paul Greyrat",
+  "good": "Arma, Velocidad, Fuerza (Maestro en los 3 Estilos de Espada), IQ de combate",
+  "req": "Mujeriego empedernido: Cae al instante ante encantos femeninos."
+ },
+ {
+  "page": 25,
+  "n": 6,
+  "name": "Ghislaine Dedoldia",
+  "good": "Fuerza, Velocidad (Espada de Luz + Ojo Demoníaco de maná), Durabilidad",
+  "req": "Analfabeta: Cero pensamiento abstracto; vulnerable a trampas cognitivas."
+ },
+ {
+  "page": 25,
+  "n": 7,
+  "name": "Ruijerd Superdia",
+  "good": "Fuerza, Velocidad, Durabilidad (Tercer ojo + siglos de guerra), Arma (Tridente), Voluntad",
+  "req": "Código de honor estricto: Jamás ataca niños ni usa trucos sucios."
+ },
+ {
+  "page": 25,
+  "n": 8,
+  "name": "Zanoba Shirone",
+  "good": "Fuerza, Durabilidad (Niño Bendito fuerza monstruosa e invulnerabilidad física)",
+  "req": "Obsesión por figuras/muñecas: Se paraliza admirando a The Herta, Aigis o Yoshinon; débil a magia."
+ },
+ {
+  "page": 25,
+  "n": 9,
+  "name": "Cliff Grimoire",
+  "good": "IQ (Investigador de maldiciones), Habilidades (Magia divina y ruptura de maldiciones)",
+  "req": "Cero combate físico: Neutraliza maldiciones internas de su propia ficha."
+ },
+ {
+  "page": 25,
+  "n": 10,
+  "name": "Orsted (Dios Dragón)",
+  "good": "Fuerza, Velocidad, Durabilidad, Habilidades, IQ (2da Potencia Mundial + absorción mágica)",
+  "req": "Maldición del Odio + Maná lento: Anula encantos y vínculos sociales propios; tarda años en regenerar maná."
+ },
+ {
+  "page": 25,
+  "n": 11,
+  "name": "Hitogami (Dios Humano)",
+  "good": "IQ / Habilidades (Clarividencia futura múltiple + manipulación en sueños)",
+  "req": "Cero combate físico directo: Opera desde el vacío y tiene pánico absoluto a Orsted."
+ },
+ {
+  "page": 25,
+  "n": 12,
+  "name": "Badigadi",
+  "good": "Durabilidad (Inmortalidad biológica absoluta), Fuerza (6 brazos + Armadura Dios Luchador)",
+  "req": "Ingenuidad / Alcohol: Fácil de distraer con fiestas; objetivo gigante."
+ },
+ {
+  "page": 25,
+  "n": 13,
+  "name": "Kishirika Kishirisu",
+  "good": "Habilidades (Concesión de Ojos Demoníacos Previsión/Clarividencia)",
+  "req": "Hambre constante + Físico débil: Cae sobornada con cualquier comida."
+ },
+ {
+  "page": 25,
+  "n": 14,
+  "name": "Perugius Dola",
+  "good": "Habilidades (12 Familiares + barreras espaciales y Chaos Breaker), IQ",
+  "req": "Odio visceral a demonios: Pierde compostura ante razas demoníacas/maldiciones."
+ },
+ {
+  "page": 25,
+  "n": 15,
+  "name": "Kalman III (Aleksander)",
+  "good": "Fuerza, Velocidad, Durabilidad (Inmortalidad híbrida), Arma (Espada Kajakut gravitacional)",
+  "req": "Ego de héroe: Busca duelos honorables en lugar de rematar rápido."
+ },
+ {
+  "page": 25,
+  "n": 16,
+  "name": "Gal Farion",
+  "good": "Velocidad, Arma (Espada de Luz más rápida corta antes del pensamiento)",
+  "req": "Fragilidad mental ante derrotas: Su confianza colapsa si bloquean su corte."
+ },
+ {
+  "page": 26,
+  "n": 1,
+  "name": "Dusk (Sui Sibling)",
+  "good": "Habilidades (Pintura de Mundos encierra en dimensiones de tinta viva), IQ artista",
+  "req": "Aislamiento: Sinergia con artistas (Yusuke/Nia); vulnerable a cortes dimensionales desde dentro."
+ },
+ {
+  "page": 26,
+  "n": 2,
+  "name": "Chongyue / Nian / Ling",
+  "good": "Fuerza, Durabilidad (Fragmentos del dragón divino Sui artes marciales y forja), Voluntad",
+  "req": "Fragmentación divina: Ling sufre resacas y Nian se distrae con películas malas."
+ },
+ {
+  "page": 26,
+  "n": 3,
+  "name": "Amiya (Señora Demonios)",
+  "good": "Habilidades (Quimera Daño Verdadero que ignora armaduras + lectura emocional), Voluntad",
+  "req": "Sobrecarga de Oripatía: Cristaliza su propio cuerpo si rompe sus anillos limitadores."
+ },
+ {
+  "page": 26,
+  "n": 4,
+  "name": "Kal'tsit",
+  "good": "IQ (1,000 años de conocimiento), Habilidades (Soporte táctico y Daño Verdadero), Durabilidad",
+  "req": "Monólogos largos: Explica todo en acertijos; potencia al máximo a Mon3tr."
+ },
+ {
+  "page": 26,
+  "n": 5,
+  "name": "Doctor (Rhodes Island)",
+  "good": "IQ (Mente táctica sobrehumana que gana guerras imposibles), Mentalidad fría",
+  "req": "Físico humano nulo: Colapsa si cae en Fuerza, Velocidad o Durabilidad."
+ },
+ {
+  "page": 26,
+  "n": 6,
+  "name": "Skadi (Abyssal Hunter)",
+  "good": "Fuerza, Durabilidad (Fuerza colosal y regeneración Seaborn), Arma (Espadón)",
+  "req": "Corrupción Ishar-mla: Si pierde control mental despierta la mente colmena Seaborn."
+ },
+ {
+  "page": 26,
+  "n": 7,
+  "name": "Gladiia & Specter",
+  "good": "Velocidad (Gladiia supersónica), Durabilidad (Specter inmortal temporal con sierra)",
+  "req": "Inestabilidad mental (Specter): Alterna locura religiosa y lucidez dolorosa."
+ },
+ {
+  "page": 26,
+  "n": 8,
+  "name": "Ch'en Hui-chieh",
+  "good": "Arma, Velocidad, Fuerza (Chi Xiao espada que corta Artes), Voluntad",
+  "req": "Impulsividad: Chi Xiao exige pureza de intención y drena mucha estamina."
+ },
+ {
+  "page": 26,
+  "n": 9,
+  "name": "Surtr",
+  "good": "Fuerza, Arma, Habilidades (Laevateinn gigante de magma e infierno)",
+  "req": "Amnesia dolorosa + Consumo vital: Twilight drena su propia vida mientras ataca."
+ },
+ {
+  "page": 26,
+  "n": 10,
+  "name": "Texas & Lappland",
+  "good": "Velocidad, Arma (Ondas de vacío de Lappland que silencian habilidades pasivas)",
+  "req": "Obsesión mutua + Oripatía: Lappland anula pasivas rivales (Sirius, Reinhard Fénix)."
+ },
+ {
+  "page": 26,
+  "n": 11,
+  "name": "Patriot (Wendigo)",
+  "good": "Fuerza, Durabilidad (Guerrero invencible que bloquea magia), Arma (Alabarda), Voluntad",
+  "req": "Oripatía terminal al 60%: Cuerpo cristalizado que se consume con cada movimiento."
+ },
+ {
+  "page": 26,
+  "n": 12,
+  "name": "Talulah Artorius",
+  "good": "Habilidades (Fuego Negro inmortal de Draco), Fuerza, Arma, IQ",
+  "req": "Posesión de Koschei: La Serpiente Inmortal toma el control si flaquea su voluntad."
+ },
+ {
+  "page": 26,
+  "n": 13,
+  "name": "W (Wis'adel)",
+  "good": "Arma (Explosivos C4, minas y baterías Sarkaz), IQ de emboscadas",
+  "req": "Cero lealtad ciega: Traiciona planes aburridos; vulnerable sin trampas."
+ },
+ {
+  "page": 27,
+  "n": 14,
+  "name": "FrostNova (Yelena)",
+  "good": "Habilidades (Hielo absoluto que congela el aire), Voluntad noble",
+  "req": "Cuerpo congelado por Oripatía: Cañón de cristal que acelera su propia cristalización."
+ },
+ {
+  "page": 27,
+  "n": 15,
+  "name": "Mostima",
+  "good": "Habilidades (Cerradura y Llave ralentiza y detiene el tiempo subjetivo rival), IQ",
+  "req": "Restricción de báculos: Sinergia brutal con Tracer/Kurumi al crear diferencia temporal."
+ },
+ {
+  "page": 27,
+  "n": 16,
+  "name": "Młynar Nearl",
+  "good": "Fuerza, Arma, Durabilidad (Espada de luz dorada devastadora), Voluntad",
+  "req": "Pasividad inicial: Necesita acumular postura leyendo su periódico antes de atacar."
+ },
+ {
+  "page": 27,
+  "n": 17,
+  "name": "Theresa",
+  "good": "Habilidades (Corona Civilight Eterna borra recuerdos y pacifica), Voluntad",
+  "req": "Pacifismo extremo: Odia matar directamente; soporte y control benigno puro."
+ },
+ {
+  "page": 27,
+  "n": 18,
+  "name": "Priestess",
+  "good": "IQ (Creadora del Originium), Habilidades (Asimilación y sistemas orbitales)",
+  "req": "Cero físico humano actual: Opera mediante sistemas y recuerdos."
+ },
+ {
+  "page": 27,
+  "n": 19,
+  "name": "Mon3tr",
+  "good": "Fuerza, Durabilidad (Exoesqueleto cristalino), Habilidades (Meltdown Daño Verdadero), Velocidad",
+  "req": "Entidad biomecánica: Inmune a PEM, pero Grace intenta desmontarlo; sin Kal'tsit/Doctor actúa por instinto."
+ },
+ {
+  "page": 27,
+  "n": 1,
+  "name": "Rover (Errante)",
+  "good": "Habilidades (Absorción de Ecos y Resonancia múltiple), Arma (Espada), Voluntad",
+  "req": "Amnesia inicial: Escala resonando con Ecos y aliados de la ficha."
+ },
+ {
+  "page": 27,
+  "n": 2,
+  "name": "Phrolova",
+  "good": "Habilidades (Batuta Carmesí Tacet Discords e ilusiones sónicas), IQ",
+  "req": "Físico frágil: Vulnerable si le cierran distancia cuerpo a cuerpo."
+ },
+ {
+  "page": 27,
+  "n": 3,
+  "name": "Carlotta Montelli",
+  "good": "Velocidad, Arma (Pistolas y rifle de cristal Glacio), IQ mafiosa",
+  "req": "Munición de cristal: Sus proyectiles pueden ser absorbidos por D.Va/Genji."
+ },
+ {
+  "page": 27,
+  "n": 4,
+  "name": "Iuno",
+  "good": "Habilidades (Manipulación lunar, mareas/gravedad y flechas astrales), IQ",
+  "req": "Ciclo lunar: Exige precisión y concentración para alinear disparos."
+ },
+ {
+  "page": 27,
+  "n": 5,
+  "name": "Camellya",
+  "good": "Velocidad, Habilidades (Enredaderas carmesí Havoc), Fuerza",
+  "req": "Overclock extremo: Desgarra su propio cuerpo sin regeneración o Rebobinado Temporal."
+ },
+ {
+  "page": 27,
+  "n": 6,
+  "name": "Jinhsi",
+  "good": "Habilidades (Jué - Dragón Centinela y manipulación temporal/espectral), Voluntad",
+  "req": "Sobrecarga de resonancia: Canalizar a Jué al 100% lleva su cuerpo al límite."
+ },
+ {
+  "page": 28,
+  "n": 7,
+  "name": "Changli",
+  "good": "IQ (Estratega maestra), Habilidades (Fuego Fénix), Arma (Espada)",
+  "req": "Consumo vital por llamas: Quema su propia energía vital con cada liberación máxima."
+ },
+ {
+  "page": 28,
+  "n": 8,
+  "name": "The Shorekeeper",
+  "good": "IQ / Habilidades (Sonoro Sphere curación total, protección y datos estelares)",
+  "req": "Anclada al sistema Tethys: Baja ofensiva física directa; soporte supremo."
+ },
+ {
+  "page": 28,
+  "n": 9,
+  "name": "Calcharo",
+  "good": "Fuerza, Velocidad, Arma (Mandoble Electro + espectro resonante)",
+  "req": "Riesgo de Overclock: Lleva su sistema nervioso al borde de la mutación Tacet."
+ },
+ {
+  "page": 28,
+  "n": 10,
+  "name": "Yinlin",
+  "good": "Habilidades (Zapstring marioneta eléctrica e hilos), IQ infiltradora",
+  "req": "Cuerpo humano normal: Depende de distancia y trampas eléctricas."
+ },
+ {
+  "page": 28,
+  "n": 11,
+  "name": "Jiyan",
+  "good": "Fuerza, Arma (Lanza Aero y dragón espectral), Voluntad de general",
+  "req": "Trauma de guerra: Predecible ante trucos sucios por su honor militar."
+ },
+ {
+  "page": 28,
+  "n": 12,
+  "name": "Zani",
+  "good": "Fuerza, Durabilidad (Escudo pesado transformable en espadón ardiente), IQ",
+  "req": "Necesita descanso: Pierde motivación si la pelea pasa de su horario laboral."
+ },
+ {
+  "page": 28,
+  "n": 13,
+  "name": "Brant",
+  "good": "Velocidad, Arma (Espada, pistola y gancho aéreo), Voluntad teatral",
+  "req": "Imprudente: Prioriza acrobacias espectaculares sobre la cobertura."
+ },
+ {
+  "page": 28,
+  "n": 14,
+  "name": "Scar",
+  "good": "Habilidades (Portales espaciales, cartas explosivas y forma Tacet), IQ",
+  "req": "Obsesión por corromper: Pierde tiempo jugando psicológicamente en lugar de rematar."
+ },
+ {
+  "page": 28,
+  "n": 1,
+  "name": "Kayoko Onikata",
+  "good": "IQ (Cerebro táctico Problem Solver 68), Arma (Pistola silenciosa), Estética Gótica",
+  "req": "Intimidación involuntaria: Asusta aliados tímidos; protegida por Halo balístico."
+ },
+ {
+  "page": 28,
+  "n": 2,
+  "name": "Kisaki (Ryuuge Kisaki)",
+  "good": "IQ (Líder suprema de Shanhaijing), Voluntad autoritaria, Estética Qipao",
+  "req": "Cuerpo enfermizo: Salud física debilitada; depende de estrategia y guardia."
+ },
+ {
+  "page": 28,
+  "n": 3,
+  "name": "Aris / Kei (Tendou Aris)",
+  "good": "Arma (Espada de Luz: Supernova), Durabilidad (Androide Princesa Sin Nombre)",
+  "req": "Vulnerable a PEM/Hackeo IA: Sombra y Silver Wolf pueden intentar hackear su núcleo."
+ },
+ {
+  "page": 28,
+  "n": 4,
+  "name": "Takanashi Hoshino",
+  "good": "Durabilidad (Escudo Horus imparable), Arma (Escopeta táctica), Voluntad",
+  "req": "Perezosa (\"Uhe~\"): Se queda dormida si no percibe peligro real para sus aliados."
+ },
+ {
+  "page": 28,
+  "n": 5,
+  "name": "Shiroko Terror (Anubis)",
+  "good": "Habilidades (Portales dimensionales y autoridad Chroma), Velocidad, Arma",
+  "req": "Corrupción de Chroma: Vulnerable a purificación divina (Aqua, Kiriko)."
+ },
+ {
+  "page": 29,
+  "n": 6,
+  "name": "Misono Mika",
+  "good": "Fuerza física monstruosa (atraviesa muros a puños), Arma (Subfusil), Voluntad",
+  "req": "Inestabilidad emocional: Fácil de manipular por estrategas fríos (Aqua Hoshino, Makima)."
+ },
+ {
+  "page": 29,
+  "n": 7,
+  "name": "Sorasaki Hina",
+  "good": "Arma (Ametralladora Destructor), IQ (Comandante perfecta), Velocidad",
+  "req": "Agotamiento crónico: Pierde rendimiento si no tiene soporte táctico."
+ },
+ {
+  "page": 29,
+  "n": 8,
+  "name": "Hayase Yuuka",
+  "good": "IQ (Calculadora humana de probabilidad), Durabilidad (Escudos de energía)",
+  "req": "Obsesión por presupuesto: Penaliza armas/explosiones carísimas en su propia ficha."
+ },
+ {
+  "page": 29,
+  "n": 9,
+  "name": "Tsukatsuki Rio",
+  "good": "IQ (Genio de Millennium), Habilidades (Ejército mecanizado Avant-Garde)",
+  "req": "Paranoia extrema: Sus decisiones puramente lógicas alienan aliados emocionales."
+ },
+ {
+  "page": 29,
+  "n": 10,
+  "name": "Joumae Saori",
+  "good": "Fuerza, Velocidad, Arma (Rifle y combate cuerpo a cuerpo), Voluntad",
+  "req": "Ingenuidad fuera de guerra: Fácil de confundir en trucos sociales."
+ },
+ {
+  "page": 29,
+  "n": 11,
+  "name": "Rikuhachima Aru",
+  "good": "Arma (Francotirador explosivo), Estética Jefa Mafiosa",
+  "req": "Pánico interno: Entra en pánico silencioso cuando cualquier plan se sale de control."
+ },
+ {
+  "page": 29,
+  "n": 12,
+  "name": "Wakamo Kosaka",
+  "good": "Arma (Rifle con bayoneta y explosivos), Velocidad, Fuerza",
+  "req": "Ceguera yandere: Abandona cualquier estrategia si cae encantada."
+ },
+ {
+  "page": 29,
+  "n": 1,
+  "name": "Michael Kaiser",
+  "good": "IQ (Metavisión + Ojo Depredador), Velocidad, Fuerza/Arma (Kaiser Impact)",
+  "req": "Complejo de inferioridad: Entra en crisis de ego si alguien supera su jugada perfecta."
+ },
+ {
+  "page": 29,
+  "n": 2,
+  "name": "Rin Itoshi",
+  "good": "IQ (Control del campo), Velocidad, Fuerza (Modo Destructor), Voluntad",
+  "req": "Fijación con Sae: Pierde racionalidad frente a figuras superiores que lo hacen sentir inferior."
+ },
+ {
+  "page": 29,
+  "n": 3,
+  "name": "Yoichi Isagi",
+  "good": "IQ (Metavisión Suprema + Egocentrismo adaptativo), Voluntad",
+  "req": "Físico base promedio: Sin poderes mágicos; lee el campo al nivel de Fu Xuan."
+ },
+ {
+  "page": 29,
+  "n": 4,
+  "name": "Sae Itoshi",
+  "good": "IQ (Metavisión de élite mundial), Velocidad (Regate pasivo- reactivo)",
+  "req": "Desinterés por débiles: Pierde motivación si lo combinas con stats mediocres."
+ },
+ {
+  "page": 29,
+  "n": 5,
+  "name": "Seishiro Nagi",
+  "good": "Velocidad, Fuerza (Control y reflejos físicos sobrehumanos)",
+  "req": "Cero motivación propia: Sin un estratega en IQ (Isagi, Doctor) se queda sin hacer nada."
+ },
+ {
+  "page": 30,
+  "n": 6,
+  "name": "Shoei Barou",
+  "good": "Fuerza, Durabilidad (Tanque imparable), Voluntad (Ego absoluto)",
+  "req": "Se niega a cooperar: Sabotea sinergias de amistad/equipo (Comodín Persona, Sunday)."
+ },
+ {
+  "page": 30,
+  "n": 7,
+  "name": "Ryusei Shidou",
+  "good": "Fuerza, Velocidad (Instinto físico animal), Mentalidad explosiva",
+  "req": "Expulsión por violencia: Incompatible con mentalidades rígidas o moralistas."
+ },
+ {
+  "page": 30,
+  "n": 8,
+  "name": "Meguru Bachira",
+  "good": "Velocidad (Regate impredecible), Mentalidad creativa y libre",
+  "req": "Juego puramente intuitivo: Vulnerable contra trampas calculadas de área."
+ },
+ {
+  "page": 30,
+  "n": 9,
+  "name": "Noel Noa",
+  "good": "Fuerza, Velocidad, IQ (Ambidiestro y racionalidad mecánica #1)",
+  "req": "Cero improvisación emocional: Todo lo mide por lógica pura."
+ },
+ {
+  "page": 30,
+  "n": 10,
+  "name": "Jinpaichi Ego",
+  "good": "IQ (Arquitecto psicológico del Egoísmo), Mentalidad manipuladora",
+  "req": "Físico nulo: Entrenador flaco sin combate físico directo."
+ },
+ {
+  "page": 30,
+  "n": 1,
+  "name": "Asta",
+  "good": "Fuerza, Durabilidad, Arma (Espadas de Antimagia borran toda magia), Voluntad",
+  "req": "Cero maná + Antimagia propia: Borra cualquier magia aliada en tu ficha; muy ruidoso (anula sigilo)."
+ },
+ {
+  "page": 30,
+  "n": 2,
+  "name": "Yuno Grinberryall",
+  "good": "Velocidad, Habilidades (Doble Grimorio: Viento Sylph + Magia Estelar), IQ",
+  "req": "Arrogancia silenciosa: Confía demasiado en su talento frente a trucos sucios."
+ },
+ {
+  "page": 30,
+  "n": 3,
+  "name": "Yami Sukehiro",
+  "good": "Fuerza, Arma (Katana + Corte Dimensional oscuro), IQ (Ki), Voluntad",
+  "req": "Problemas intestinales: Se ausenta en momentos clave; corta dimensiones como Sukuna."
+ },
+ {
+  "page": 30,
+  "n": 4,
+  "name": "Noelle Silva",
+  "good": "Habilidades (Armadura de Valkiria + Dragón del Mar de agua), Voluntad",
+  "req": "Control emocional: Su agua dispersa sangre/pólvora propia; vulnerable a rayos masivos."
+ },
+ {
+  "page": 30,
+  "n": 5,
+  "name": "Julius Novachrono",
+  "good": "Habilidades (Magia del Tiempo acelera, detiene y rebobina heridas), IQ",
+  "req": "Proteger civiles: Cura retroceso físico propio con tiempo; vulnerable a ataques globales simultáneos."
+ },
+ {
+  "page": 30,
+  "n": 6,
+  "name": "Mereoleona Vermillion",
+  "good": "Fuerza, Velocidad, Durabilidad (Calidus Brachium fuego vivo), Voluntad",
+  "req": "Imprudencia absoluta: Jamás retrocede ni se cubre ante agua o antimagia."
+ },
+ {
+  "page": 30,
+  "n": 7,
+  "name": "Lucius Zogratis",
+  "good": "Habilidades (Magia de Alma + Tiempo de Astaroth + Gravedad), IQ",
+  "req": "Complejo de salvador: Subestima a quienes carecen de maná/destino (Asta, Toji)."
+ },
+ {
+  "page": 30,
+  "n": 8,
+  "name": "Nacht Faust",
+  "good": "Habilidades (Magia de Sombras + 4 demonios), IQ espía",
+  "req": "Odio a ruidosos: Sabotea aliados escandalosos (Asta, Ryuji); débil ante luz intensa."
+ },
+ {
+  "page": 31,
+  "n": 9,
+  "name": "Vanessa Enoteca",
+  "good": "Habilidades (Hilo Rojo del Destino Rouge niega cualquier muerte)",
+  "req": "Consumo de maná + Resaca: Gasta mucho maná evitando golpes fatales."
+ },
+ {
+  "page": 31,
+  "n": 10,
+  "name": "Zora Ideale",
+  "good": "IQ (Trampas mágicas), Habilidades (Magia de Ceniza devuelve ataques al doble)",
+  "req": "Bajo maná base: Depende 100% de preparar trampas y reflejar ataques rivales."
+ },
+ {
+  "page": 31,
+  "n": 11,
+  "name": "Licht",
+  "good": "Velocidad, Arma (Magia de Espadas a velocidad de la luz + absorción mágica)",
+  "req": "Contención moral: Prefiere no matar si puede evitarlo."
+ },
+ {
+  "page": 31,
+  "n": 12,
+  "name": "Tríada Oscura (Zenon/Dante/Vanica)",
+  "good": "Habilidades (Espacio absoluto / Regeneración + Gravedad / Sangre y Maldiciones)",
+  "req": "Contratos demoníacos: Pierden inmortalidad si cortan su conexión diabólica."
+ },
+ {
+  "page": 31,
+  "n": 13,
+  "name": "Charlotte Roselei",
+  "good": "Habilidades (Espinas Rojas/Azules absorbe maldiciones), Arma",
+  "req": "Colapso por romance: Huye gritando si cae ante encanto masculino."
+ },
+ {
+  "page": 31,
+  "n": 14,
+  "name": "Luck Voltia",
+  "good": "Velocidad, Habilidades (Magia de Rayo supersónica)",
+  "req": "Cero táctica: Solo busca pelear sin plan alguno."
+ },
+ {
+  "page": 31,
+  "n": 15,
+  "name": "Charmy Pappitson",
+  "good": "Habilidades (Magia de Comida devora magia y restaura 100% maná aliado)",
+  "req": "Batería de maná infinita: Recarga al instante a Megumin, Beatrice y Rudeus."
+ },
+ {
+  "page": 31,
+  "n": 16,
+  "name": "Secre Swallowtail (Nero)",
+  "good": "Habilidades (Magia de Sellado sella heridas y poderes enemigos)",
+  "req": "Baja ofensiva directa: Soporte y sellado puro."
+ },
+ {
+  "page": 31,
+  "n": 1,
+  "name": "Monkey D. Luffy (Gear 5)",
+  "good": "Fuerza, Durabilidad (Toon Force Nika), Voluntad (Haki Conquistador), Velocidad",
+  "req": "Límite Gear 5 + Agua: Queda anciano agotado tras Gear 5; pierde todo poder en el agua."
+ },
+ {
+  "page": 31,
+  "n": 2,
+  "name": "Roronoa Zoro",
+  "good": "Fuerza, Arma (Santoryu Enma + Haki Conquistador), Durabilidad, Voluntad",
+  "req": "Orientación nula: Si lo pones en IQ se pierde camino al duelo sin navegante."
+ },
+ {
+  "page": 31,
+  "n": 3,
+  "name": "Sanji (Vinsmoke)",
+  "good": "Velocidad (Invisible), Fuerza (Ifrit Jambe fuego azul), Durabilidad (Germa)",
+  "req": "Nunca golpea mujeres: Cae encantado o indefenso ante cualquier oponente femenino."
+ },
+ {
+  "page": 31,
+  "n": 4,
+  "name": "Nami",
+  "good": "IQ (Navegante genio), Arma (Clima-Tact + Zeus rayos e ilusiones)",
+  "req": "Físico humano + Codicia: Cero defensa física directa; corrige la desorientación de Zoro."
+ },
+ {
+  "page": 31,
+  "n": 5,
+  "name": "Nico Robin",
+  "good": "IQ (Arqueóloga), Habilidades (Hana Hana no Mi + Demonio Fleur)",
+  "req": "Daño compartido en brazos: Recibe daño si hieren sus extremidades brotadas; debilidad al agua."
+ },
+ {
+  "page": 32,
+  "n": 6,
+  "name": "Trafalgar Law",
+  "good": "Habilidades (Ope Ope no Mi - ROOM espacial y Puncture Wille), IQ cirujano",
+  "req": "Consumo masivo de estamina: El Despertar agota su energía rápido; debilidad al agua."
+ },
+ {
+  "page": 32,
+  "n": 7,
+  "name": "Shanks (El Pelirrojo)",
+  "good": "Voluntad, Habilidades (Haki Conquistador que anula Visión Futura), Arma (Gryphon)",
+  "req": "Un solo brazo: Depende de Haki monstruoso y velocidad explosiva."
+ },
+ {
+  "page": 32,
+  "n": 8,
+  "name": "Dracule Mihawk",
+  "good": "Arma (Yoru - espada negra suprema), IQ (Ojos de Halcón), Fuerza",
+  "req": "Apatía: Se retira si no hay un rival digno."
+ },
+ {
+  "page": 32,
+  "n": 9,
+  "name": "Kaido",
+  "good": "Fuerza, Durabilidad (Escamas de Dragón Azul indestructibles), Habilidades",
+  "req": "Arrogancia de tanque: Se deja golpear para probar al rival; debilidad al agua."
+ },
+ {
+  "page": 32,
+  "n": 10,
+  "name": "Charlotte Katakuri",
+  "good": "IQ / Habilidades (Haki Observación Visión Futura + Mochi despertado), Arma",
+  "req": "Código de honor: Se hiere a sí mismo si hay interferencia externa; debilidad al agua."
+ },
+ {
+  "page": 32,
+  "n": 11,
+  "name": "Portgas D. Ace & Sabo",
+  "good": "Habilidades (Mera Mera no Mi Logia de fuego + Garras de Dragón), Velocidad",
+  "req": "Vulnerable a magma/agua: Ace cae en provocaciones verbales fáciles."
+ },
+ {
+  "page": 32,
+  "n": 12,
+  "name": "Kizaru (Borsalino)",
+  "good": "Velocidad (Pika Pika no Mi velocidad de la luz), Habilidades láser",
+  "req": "Actitud perezosa: Nunca pelea con prisa real; vulnerable a Haki o agua."
+ },
+ {
+  "page": 32,
+  "n": 13,
+  "name": "Aokiji (Kuzan)",
+  "good": "Habilidades (Hie Hie no Mi congela océanos), Fuerza física",
+  "req": "Falta de convicción: Duda de su camino; vulnerable a fuego/magma extremo."
+ },
+ {
+  "page": 32,
+  "n": 14,
+  "name": "Akainu (Sakazuki)",
+  "good": "Fuerza, Habilidades (Magu Magu no Mi magma destructivo), Voluntad absoluta",
+  "req": "Cero flexibilidad: Destruye todo sin importar daños colaterales; debilidad al agua."
+ },
+ {
+  "page": 32,
+  "n": 15,
+  "name": "Barbanegra (Teach)",
+  "good": "Habilidades (Yami Yami anula poderes + Gura Gura terremotos), Durabilidad",
+  "req": "Recibe el doble de dolor: No es intangible; sufre mucho contra golpes físicos puros."
+ },
+ {
+  "page": 32,
+  "n": 16,
+  "name": "Boa Hancock",
+  "good": "Habilidades (Mero Mero petrifica por encanto + Haki Conquistador), Fuerza",
+  "req": "Encanto petrificante: Convierte en piedra al instante a cualquiera sin mentalidad estoica."
+ },
+ {
+  "page": 32,
+  "n": 17,
+  "name": "Buggy el Payaso",
+  "good": "Habilidades (Bara Bara - inmunidad absoluta a cortes/espadas), Voluntad (Suerte)",
+  "req": "Débil a golpes contundentes: Invencible ante espadachines, pero cae de un puñetazo."
+ },
+ {
+  "page": 32,
+  "n": 18,
+  "name": "Monkey D. Garp",
+  "good": "Fuerza, Velocidad (Galaxy Impact con Haki puro sin fruta), Voluntad",
+  "req": "Edad avanzada: Se contiene si enfrenta familia o discípulos queridos."
+ },
+ {
+  "page": 32,
+  "n": 19,
+  "name": "Gol D. Roger & Barbablanca",
+  "good": "Fuerza, Arma, Voluntad (Kamusari / Gura Gura no Mi Haki que parte cielos)",
+  "req": "Enfermedad terminal (Barbablanca): Sufre infartos sin soporte médico en la ficha."
+ },
+ {
+  "page": 32,
+  "n": 20,
+  "name": "Uta",
+  "good": "Habilidades (Uta Uta no Mi - encierra en mundo de sueños omnipotente), Estética Idol",
+  "req": "Agotamiento por canto: Si se duerme o pierde la voz se rompe el mundo de sueños."
+ },
+ {
+  "page": 33,
+  "n": 21,
+  "name": "Eustass Kid",
+  "good": "Fuerza, Habilidades (Jiki Jiki magnetismo masivo + Damned Punk)",
+  "req": "Desarma metales/mechas: Arranca espadas y armaduras rivales en 1v1; imprudente."
+ },
+ {
+  "page": 33,
+  "n": 22,
+  "name": "Bartolomeo",
+  "good": "Durabilidad (Bari Bari no Mi barreras literalmente indestructibles)",
+  "req": "Límite de área: Necesita cruzar los dedos y solo cubre un área fija."
+ },
+ {
+  "page": 33,
+  "n": 1,
+  "name": "Alisa Mikhailovna Kujou (Alya)",
+  "good": "IQ (Académico top), Voluntad (Perfeccionismo rígido), Estética (SCHOOL_UNIFORM)",
+  "req": "Válvula Rusa (TSUNDERE_LEAK): Humana normal; suelta sus intenciones y debilidades en ruso creyendo que nadie entiende. Entra en parálisis por vergüenza si alguien entiende el idioma o lee mentes."
+ },
+ {
+  "page": 33,
+  "n": 2,
+  "name": "Masachika Kuze",
+  "good": "IQ (Prodigio oculto, lectura psicológica y ruso fluido), Mentalidad (Calma estratégica)",
+  "req": "Modo Vago (LAZY_LOW_EFFORT): Si la ficha tiene mentalidad/debilidad floja o apática, su IQ queda apagado y no sirve de nada; solo se activa si protege a alguien cercano o enfrenta presión real."
+ },
+ {
+  "page": 33,
+  "n": 3,
+  "name": "Yuki Suou",
+  "good": "IQ (Manipulación política/teatral), Habilidades (DUAL_PERSONA: Princesa / Gremlin Otaku), Estética",
+  "req": "Choque de Tono: Su lado otaku desorienta rivales caóticos, pero choca y pierde iniciativa frente a aliados o enemigos ultra-estoicos (STOIC_IMMUNE). Humana sin poderes físicos."
+ },
+ {
+  "page": 33,
+  "n": 4,
+  "name": "Maria Mikhailovna Kujou (Masha)",
+  "good": "Habilidades (MATERNAL_CALM: desarma hostilidad y calma estrés mental), Estética (IDOL_GLAMOUR)",
+  "req": "Cero Filo Asesino: Absorbe culpa y traumas internos (HEART_TABOO), pero su pacifismo e ingenuidad frenan el remate final en combates brutales."
+ },
+ {
+  "page": 33,
+  "n": 5,
+  "name": "Ayano Kimishima",
+  "good": "Velocidad (Sigilo sin presencia), Voluntad (Lealtad absoluta), Estética (Maid clásica)",
+  "req": "Sirvienta sin Iniciativa (NO_INITIATIVE): Indetectable en sigilo, pero no actúa ni remata si en IQ o Mentalidad no hay un líder que le dé órdenes claras."
+ },
+ {
+  "page": 33,
+  "n": 6,
+  "name": "Chisaki Sarashina",
+  "good": "Fuerza, Velocidad, Durabilidad (Maestra de Kendo y artes marciales humanas)",
+  "req": "Fobia Paranormal (SUPERNATURAL_PHOBIA): Excelente en choque físico terrenal, pero entra en COWARD_PANIC ante fantasmas, maldiciones o espectros (UNDEAD_DEMON)."
+ },
+ {
+  "page": 34,
+  "n": 7,
+  "name": "Touya Kenzaki",
+  "good": "Fuerza (Físico de élite), Voluntad (Carisma de Presidente), Mentalidad (Liderazgo)",
+  "req": "Exceso de Formalidad: Humano normal sin trucos sucios; sufre contra ataques de área, magia o habilidades que rompen las reglas formales del duelo."
+ },
+ {
+  "page": 34,
+  "n": 8,
+  "name": "Nonoa Miyamae",
+  "good": "IQ (Lectura fría sin filtros), Mentalidad (APATHETIC_VOID: sociópata analítica)",
+  "req": "Vacío Empático: Inmune a encanto y culpa (arruina armas de Asa/Yoru), pero abandona la pelea si deja de parecerle entretenida."
+ },
+ {
+  "page": 34,
+  "n": 1,
+  "name": "Qin Shi Huang",
+  "good": "IQ (Emperador absoluto y lectura de Qi / puntos de flujo), Habilidades (Redirección marcial / Chi You), Voluntad",
+  "req": "Dolor Empático (SYMPATHETIC_PAIN): Siente en su propio cuerpo el daño que sufre el rival o su propia arma; con venda/concentración aguanta, pero se expone si le rompen el foco."
+ },
+ {
+  "page": 34,
+  "n": 2,
+  "name": "Alvitr (Valkiria)",
+  "good": "Habilidades (DIVINE_VOLUNDR: convierte voluntades y armas en armaduras/formas de combate), Mentalidad (Tenacidad terca)",
+  "req": "Choque de Carácter: Su terquedad y discusiones frontales chocan con personajes arrogantes o impacientes; requiere un portador compatible para brillar en Arma/Objeto."
+ },
+ {
+  "page": 34,
+  "n": 3,
+  "name": "Lu Bu",
+  "good": "Fuerza (Impacto devastador / Sky Eater), Velocidad, Durabilidad (Guerrero marcial supremo)",
+  "req": "Cero Táctica / Sed de Duelo: Busca el choque frontal más duro sin esquivar o planificar; se desmotiva o se expone ante rivales escurridizos o trampas puras."
+ },
+ {
+  "page": 34,
+  "n": 4,
+  "name": "Adam (Adán)",
+  "good": "Habilidades (Réplica refleja de técnicas/movimientos rivales), Velocidad, Voluntad",
+  "req": "Sobrecalentamiento Ocular (OVERHEAT_EYES): Copiar técnicas físicas/divinas de alto impacto quema su sistema nervioso si el combate se alarga sin respiro."
+ },
+ {
+  "page": 34,
+  "n": 5,
+  "name": "Thor",
+  "good": "Fuerza (Golpe de trueno / Mjölnir), Durabilidad, Arma (Mjölnir despertado)",
+  "req": "Apatía / Búsqueda de Igual: Si no ve un rival digno de despertar su poder real, peleará a medias o perderá interés."
+ },
+ {
+  "page": 34,
+  "n": 6,
+  "name": "Zeus",
+  "good": "Velocidad (Golpes a velocidad extrema / Puño que Superó el Tiempo), Fuerza, Durabilidad",
+  "req": "Forma Muscular / Exceso de Confianza: Su forma más letal exige desgaste físico; suele subestimar o jugar con el rival al inicio."
+ },
+ {
+  "page": 35,
+  "n": 7,
+  "name": "Poseidón",
+  "good": "Velocidad (Ataques de lanza continuos y precisos), Habilidades (Presión absoluta / 40-Day Flood)",
+  "req": "Orgullo Divino (DIVINE_PRIDE): Desprecia por completo a quienes considera inferiores; si el rival sobrevive o rompe su arrogancia, pierde la compostura."
+ },
+ {
+  "page": 35,
+  "n": 8,
+  "name": "Jack el Destripador",
+  "good": "IQ (Trampas, engaños y lectura emocional), Arma (Objetos convertidos en armas letales mediante Völundr)",
+  "req": "Físico Humano / Dependencia del Entorno: Sin espacio, preparación ni engaño pierde ventaja frente a tanques o golpes directos sin margen de maniobra."
+ },
+ {
+  "page": 35,
+  "n": 9,
+  "name": "Simo Häyhä",
+  "good": "Arma (Rifle de precisión / puntería letal), IQ (Sigilo, camuflaje y lectura del terreno), Velocidad (Reposicionamiento silencioso)",
+  "req": "Dependencia de Cobertura y Silencio (SNIPER_STEALTH): Brilla a distancia y oculto; si un aliado ruidoso (LOUD_MOUTH) delata su posición o cierran distancia rápido, sufre cuerpo a cuerpo."
+ },
+ {
+  "page": 35,
+  "n": 10,
+  "name": "Loki",
+  "good": "IQ (Engaño, manipulación, caos y lectura de puntos ciegos), Habilidades (Ilusiones, suplantación y trucos sucios)",
+  "req": "Juego Sucio / Arrogancia Juguetona: Prefiere manipular antes que pelear de frente; si el rival lee sus engaños o corta la distancia sin margen de truco, se expone."
+ },
+ {
+  "page": 35,
+  "n": 11,
+  "name": "Buda",
+  "good": "Habilidades (Arma divina adaptable + Visión del Alma que anticipa intenciones), Velocidad, Voluntad",
+  "req": "Dependencia del Alma / Rebeldía: Anticipa movimientos ligados al alma, pero choca frente a máquinas, entidades sin alma clara o vacíos (APATHETIC_VOID)."
+ },
+ {
+  "page": 35,
+  "n": 12,
+  "name": "Shiva",
+  "good": "Fuerza, Velocidad (Ritmo de combate impredecible / Tandava Karma), Durabilidad",
+  "req": "Autodestrucción por Calor (OVERCLOCK): Su danza y forma Karma elevan potencia y ritmo a niveles brutales, pero queman su propio cuerpo si estira el combate."
+ },
+ {
+  "page": 35,
+  "n": 13,
+  "name": "Beelzebub",
+  "good": "IQ (Genio científico y táctico oscuro), Habilidades (Vibraciones ofensivas/defensivas y caos destructivo)",
+  "req": "Deseo de Muerte / Maldición Interna: Su carga maldita y actitud nihilista hacen que le dé igual arriesgarse o recibir daño si el intercambio le resulta liberador."
+ },
+ {
+  "page": 35,
+  "n": 14,
+  "name": "Nikola Tesla",
+  "good": "IQ (Genio inventor y científico), Habilidades (Prisión/campo de desplazamiento y movilidad rápida con tecnología)",
+  "req": "Dependencia del Entorno/Preparación: Su ventaja sube al desplegar su campo magnético, pero sin margen ni espacio para armar su jugada sufre ante golpes directos."
+ },
+ {
+  "page": 36,
+  "n": 1,
+  "name": "Hasuichi Nishizono (Japón — Generation of Vegetation)",
+  "good": "Habilidades (Control botánico, raíces, flora agresiva y esporas), Voluntad, Durabilidad",
+  "req": "Debilidad Elemental: El fuego o hielo extremo propio/rival (FIRE / ICE) quema o congela su vegetación al instante; destaca en Bosque Abierto."
+ },
+ {
+  "page": 36,
+  "n": 2,
+  "name": "Albie Hiddleston (Reino Unido — Generation of Fog)",
+  "good": "Habilidades (Niebla densa, ocultamiento e ilusión visual), IQ táctico",
+  "req": "Dependencia Ambiental: Vientos fuertes, fuego intenso o sensores cognitivos/térmicos dispersan su niebla; destaca en Costa con Niebla Marina."
+ },
+ {
+  "page": 36,
+  "n": 3,
+  "name": "Aiden D. Adams (USA — Generation of Sky)",
+  "good": "Velocidad (Vuelo y dominio aéreo), Habilidades (Descargas atmosféricas y ataque a distancia)",
+  "req": "Autodaño / Desgaste (OVERCLOCK): Liberar su potencia aérea y energética al máximo desgasta su cuerpo sin curación o rebobinado."
+ },
+ {
+  "page": 36,
+  "n": 4,
+  "name": "Hui Xiyi (China — Generation of Fangs)",
+  "good": "Fuerza, Velocidad, Voluntad (Fauces, mordida y agresividad depredadora cuerpo a cuerpo)",
+  "req": "Alcance Corto / Instinto Salvaje: Necesita acortar distancia para morder o desgarrar; sufre contra ataques a distancia o trampas tácticas."
+ },
+ {
+  "page": 36,
+  "n": 5,
+  "name": "Luca Akehurst (Australia — Generation of Insects)",
+  "good": "Velocidad (Agilidad, movilidad errática y reflejos de insecto), Habilidades (Enjambres y mutación insectoide)",
+  "req": "Fragilidad / Fuego: Sufre contra ataques de área incendiarios (FIRE) o control ambiental que limite su movilidad."
+ },
+ {
+  "page": 36,
+  "n": 6,
+  "name": "Namir Shaaban (Egipto — Generation of Bones)",
+  "good": "Fuerza, Durabilidad, Arma / Habilidades (Estructuras, armas y blindaje óseo)",
+  "req": "Desgaste Biológico: Crear y regenerar hueso exige alta resistencia física; impactos sónicos o vibratorios fracturan su defensa."
+ },
+ {
+  "page": 36,
+  "n": 7,
+  "name": "Diana Kissinger (Canadá — Generation of Land)",
+  "good": "Durabilidad, Fuerza, Habilidades (Manipulación telúrica, muros y control de terreno)",
+  "req": "Dependencia de Contacto Terrestre: Pierde control si la elevan del suelo (Zero Gravity / vuelo) o pelean en arenas acuáticas/aéreas."
+ },
+ {
+  "page": 36,
+  "n": 8,
+  "name": "Luong Tho (Vietnam — Generation of Minerals)",
+  "good": "Durabilidad (Cristalización, minerales y refracción), Habilidades (Proyección mineral y haces), Estética",
+  "req": "Fragilidad ante Impacto Sónico / Fuerza Pura: Sus estructuras minerales refractan energía y luz, pero golpes contundentes masivos o vibraciones las quiebran."
+ },
+ {
+  "page": 36,
+  "n": 9,
+  "name": "Mikhail Asimov (Rusia — Generation of Beasts)",
+  "good": "Fuerza, Velocidad, Habilidades (Instinto bestial, rastreo y ferocidad física)",
+  "req": "Instinto Depredador (PREDATOR_HUNT): Presiona con brutalidad física y rastrea presas, pero puede caer en trampas psicológicas o ataques indirectos si no cierra distancia."
+ },
+ {
+  "page": 37,
+  "n": 1,
+  "name": "Tanjiro Kamado",
+  "good": "Voluntad, IQ (Olfato táctico y lectura de aperturas), Habilidades (Respiración del Agua / Hinokami Kagura)",
+  "req": "Consumo de Respiración (BREATH_STAMINA): El Hinokami Kagura exige alto gasto físico y calor; si se queda sin aire o aguante, baja su ritmo."
+ },
+ {
+  "page": 37,
+  "n": 2,
+  "name": "Nezuko Kamado",
+  "good": "Durabilidad (Regeneración demoníaca), Fuerza, Habilidades (Sangre Explosiva que quema demonios)",
+  "req": "Sol Letal (SUNLIGHT_LETHAL): Si sale el escenario de Día sin sombra o protección, sufre quemaduras graves o se inhabilita."
+ },
+ {
+  "page": 37,
+  "n": 3,
+  "name": "Zenitsu Agatsuma",
+  "good": "Velocidad (Impulso explosivo y cortes a velocidad relámpago), Habilidades (Respiración del Rayo)",
+  "req": "Pánico vs. Foco: Si entra en pánico (COWARD_PANIC) sin caer en su estado de concentración/inconsciencia combativa, rinde muy por debajo de su velocidad."
+ },
+ {
+  "page": 37,
+  "n": 4,
+  "name": "Inosuke Hashibira",
+  "good": "Fuerza, Velocidad (Reflejos salvajes y flexibilidad corporal), Mentalidad (Instinto indomable)",
+  "req": "Impulsividad sin Plan: Va directo al choque instintivo; si el rival usa trampas mentales o engaños elaborados, puede caer de cabeza."
+ },
+ {
+  "page": 37,
+  "n": 5,
+  "name": "Giyu Tomioka",
+  "good": "Habilidades (Pilar del Agua — defensa fluida y cortes precisos), Velocidad, Mentalidad (Calma estoica)",
+  "req": "Reserva / Aislamiento: Su estilo defensivo y sereno aguanta mucho, pero si se cierra demasiado en su carga o choca con estilos muy impredecibles, pierde iniciativa."
+ },
+ {
+  "page": 37,
+  "n": 6,
+  "name": "Kyojuro Rengoku",
+  "good": "Fuerza, Voluntad (Espíritu inquebrantable), Habilidades (Pilar de la Llama — golpes ígneos contundentes)",
+  "req": "Choque Frontal / Desgaste: Va de frente con todo y protege sin ceder, pero si enfrenta ataques de largo alcance o desgaste prolongado sin respiro, acumula cansancio."
+ },
+ {
+  "page": 37,
+  "n": 7,
+  "name": "Shinobu Kocho",
+  "good": "Velocidad (Empujes y movilidad rapidísima), IQ (Pilar del Insecto — veneno de glicinia y precisión)",
+  "req": "Fuerza Física Baja: No decapita por fuerza bruta; depende de estocadas rápidas y veneno, por lo que le cuesta cerrar contra inmunes a veneno o armaduras sin punto débil."
+ },
+ {
+  "page": 37,
+  "n": 8,
+  "name": "Muzan Kibutsuji",
+  "good": "Durabilidad (Regeneración extrema y múltiples cerebros/células), Fuerza, Velocidad, Habilidades",
+  "req": "Sol Letal (SUNLIGHT_LETHAL) y Arrogancia: El sol lo destruye o frena gravemente; su control tiránico y arrogancia generan fricciones ante voluntades rebeldes o daño celular/conceptual."
+ },
+ {
+  "page": 37,
+  "n": 9,
+  "name": "Akaza",
+  "good": "Velocidad, Fuerza, Habilidades (Luna Superior Tres — Brújula de Espíritu de Combate)",
+  "req": "Sol Letal (SUNLIGHT_LETHAL) y Brújula Condicionada (NO_FIGHT_SPIRIT): Si el rival pelea a distancia sin exponer espíritu de lucha cercano o tiene vacío emocional (APATHETIC_VOID), su brújula pierde precisión."
+ },
+ {
+  "page": 38,
+  "n": 10,
+  "name": "Kokushibo",
+  "good": "Velocidad, Habilidades (Luna Superior Uno — Respiración de la Luna y filo múltiple), IQ (Siglos de experiencia)",
+  "req": "Sol Letal (SUNLIGHT_LETHAL) y Obsesión: Técnica y experiencia de élite absoluta, pero carga con orgullo, envidia y apego marcial que condicionan su duelo."
+ }
+]

@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Verificar retratos</title>
+<style>body{background:#0D1117;color:#d6e2f0;font:14px monospace;padding:20px}.ok{color:#3ddc97}.bad{color:#ff5d73}</style>
+<h2>SYLTR_OS · verificación de subdominios de Fandom</h2><p>Ábrelo con internet (doble clic). Usa un personaje de muestra por universo.</p><pre id="o">comprobando…</pre>
+<script src="../data/characters.js"></script><script src="../portraits.js"></script>
+<script>
+(async()=>{const o=document.getElementById("o");o.textContent="";
+ const by={};ROSTER_DATA.forEach(c=>{(by[c.universe]=by[c.universe]||[]).push(c)});
+ for(const [u,list] of Object.entries(by)){
+  const wiki=WIKI_BY_UNIVERSE[u];
+  if(!wiki){o.innerHTML+=`<span class="bad">✗ ${u}: sin subdominio (usa iniciales)</span>\n`;continue}
+  let ok=0,tot=0;
+  for(const c of list.slice(0,3)){tot++;try{
+    const r=await fetch(`https://${wiki}.fandom.com/api.php?action=query&titles=${encodeURIComponent(c.portrait.wikiTitle)}&prop=pageimages&pithumbsize=300&format=json&origin=*`);
+    const j=await r.json();const p=Object.values(j.query.pages)[0];if(p&&p.thumbnail)ok++}catch(e){}}
+  o.innerHTML+=`<span class="${ok?"ok":"bad"}">${ok?"✓":"✗"} ${u} (${wiki}): ${ok}/${tot} retratos de muestra</span>\n`}
+ o.innerHTML+="\nLos ✗ necesitan otro subdominio en WIKI_BY_UNIVERSE (portraits.js).";})();
+</script></html>

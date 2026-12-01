@@ -21,4 +21,4 @@ Juego de armado de fichas de 10 casillas con 466 personajes de 23 universos. Sit
 > El `firebaseConfig` es público por diseño; la seguridad la dan las reglas. No subas claves privadas ni cuentas de servicio.
 
 ## Herramientas
-`tools/merge_v2.py` (fusionar Códice), `tools/infer_tags.py` (etiquetas inferidas), `tools/test_engine.js` (pruebas del motor: `node tools/test_engine.js`), `tools/check_portraits.html` (verificar retratos).
+`tools/merge_v2.py` (fusionar Códice), `tools/infer_tags.py` (etiquetas inferidas), `tools/test_engine.js` (pruebas del motor: `node tools/test_engine.js`), `tools/build_portraits.html` (genera `portraits_map.js` con todos los retratos fijos: ábrelo con internet, pulsa Empezar y descarga el archivo).

@@ -47,7 +47,7 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); }
 .card { background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 10px; text-align: center; cursor: pointer; transition: .15s; }
 .card:hover { border-color: var(--purple); transform: translateY(-2px); }
 .card.sel { border-color: var(--cyan); box-shadow: 0 0 16px rgba(0,255,255,.45); }
-.card img { width: 100%; max-width: 190px; aspect-ratio: 1; object-fit: cover; border-radius: 4px; background: #000; display: block; margin: 0 auto; }
+.card img { width: 100%; max-width: 190px; aspect-ratio: 1; object-fit: cover; object-position: 50% 8%; border-radius: 4px; background: #000; display: block; margin: 0 auto; }
 .card .nm { margin-top: 8px; font-size: 15px; color: #fff; }
 .card .un { font-size: 11px; color: var(--purple); letter-spacing: 1px; }
 .board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
@@ -55,7 +55,7 @@ input:focus, select:focus { outline: none; border-color: var(--cyan); }
 .slot .lb { color: var(--cyan); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
 .slot.empty.ready { cursor: pointer; border-color: var(--cyan); animation: pulse 1.2s infinite; }
 .slot.filled { border-style: solid; border-color: var(--purple); }
-.slot img { width: 56px; height: 56px; object-fit: cover; border-radius: 4px; display: block; margin: 0 auto 4px; }
+.slot img { width: 56px; height: 56px; object-fit: cover; object-position: 50% 8%; border-radius: 4px; display: block; margin: 0 auto 4px; }
 @keyframes pulse { 50% { box-shadow: 0 0 12px rgba(0,255,255,.5); } }
 .cover { text-align: center; padding: 60px 10px; }
 .cover h2 { font-size: 26px; color: var(--purple); }

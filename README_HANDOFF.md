@@ -30,6 +30,6 @@ Los retratos se piden a Fandom en vivo: sin internet o con subdominio erróneo v
 
 ## Pendiente
 1. Conectar Firebase real (README.md) y probar con 2–3 dispositivos; ajustar reglas si la consola marca algo.
-2. Abrir `tools/check_portraits.html` con internet y corregir `WIKI_BY_UNIVERSE` (Roshidere, Rekkyou Sensen y Majo Taisen están en `null`).
+2. Retratos: ahora AniList (rostros) → Fandom → iniciales, recorte superior. Para fijarlos todos: abrir `tools/build_portraits.html` con internet, descargar `portraits_map.js` y reemplazar el de la raíz. Los que salgan sin imagen se pueden fijar a mano en `PORTRAIT_OVERRIDES` (portraits.js).
 3. Motor: reglas por nombre (`L`, `WEAK`) → migrar a tags cuando `dims` esté auditado; `legacyTags` sin auditar.
 4. Online: si el anfitrión se desconecta la partida se detiene (hay botón "Revelar ya"); salas viejas no se borran.

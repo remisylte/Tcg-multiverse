@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Generar retratos fijos</title>
+<style>body{background:#0D1117;color:#d6e2f0;font:14px monospace;padding:20px}button{background:#0D1117;color:#0ff;border:1px solid #0ff;padding:8px 14px;cursor:pointer;margin:6px 6px 6px 0}
+#g{display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}#g img{width:64px;height:64px;object-fit:cover;object-position:50% 8%;border:1px solid #333}.bad{color:#ff5d73}</style>
+<h2>SYLTR_OS · generar retratos fijos</h2>
+<p>1) Con internet, pulsa <b>Empezar</b> (tarda varios minutos la primera vez; puedes dejarlo corriendo). 2) Pulsa <b>Descargar portraits_map.js</b> y reemplaza el archivo del mismo nombre en la raíz del proyecto. 3) Sube el cambio a GitHub: el juego cargará todas las imágenes al instante.</p>
+<button id="go">Empezar</button><button id="dl">Descargar portraits_map.js</button><div id="st">listo</div><div id="g"></div><pre id="miss"></pre>
+<script src="../data/characters.js"></script><script src="../portraits_map.js"></script><script src="../portraits.js"></script>
+<script>
+const map = Object.assign({}, window.PORTRAIT_MAP), st = document.getElementById("st"), g = document.getElementById("g"), miss = [];
+document.getElementById("go").onclick = async () => {
+  let n = 0;
+  for (const c of ROSTER_DATA) {
+    n++; st.textContent = `${n}/${ROSTER_DATA.length} · ${c.name}`;
+    let u = cachedPortrait(c) || await resolvePortrait(c);
+    if (u && !u.startsWith("data:")) { map[c.id] = u; const i = new Image(); i.src = u; i.title = c.name + " (" + c.universe + ")"; i.referrerPolicy = "no-referrer"; g.appendChild(i); }
+    else miss.push(c);
+  }
+  st.textContent = `Terminado: ${Object.keys(map).length} con imagen, ${miss.length} sin imagen.`;
+  document.getElementById("miss").innerHTML = miss.length ? `<span class="bad">Sin imagen (usarán iniciales):</span>\n` + miss.map(c => `${c.id} · ${c.name} · ${c.universe}`).join("\n") : "";
+};
+document.getElementById("dl").onclick = () => {
+  const txt = "// Generado por tools/build_portraits.html\nwindow.PORTRAIT_MAP = " + JSON.stringify(map) + ";\n";
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/javascript" })); a.download = "portraits_map.js"; a.click();
+};
+</script></html>

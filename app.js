@@ -24,11 +24,14 @@
   function hydratePortraits() {
     $app.querySelectorAll("img[data-cid]").forEach(img => {
       const c = byId[img.dataset.cid]; if (!c) return;
+      img.onerror = () => { img.onerror = null; img.src = fallbackAvatar(c.name, c.universe); };
+      const k = cachedPortrait(c);
+      if (k) { img.src = k; return; }                       // ya conocida: sin parpadeo
       img.src = fallbackAvatar(c.name, c.universe);
-      resolvePortrait(c).then(u => { img.onerror = () => { img.src = fallbackAvatar(c.name, c.universe); }; img.src = u; });
+      resolvePortrait(c).then(u => { if (img.isConnected) img.src = u; });
     });
   }
-  const img = c => `<img data-cid="${c.id}" alt="">`;
+  const img = c => `<img data-cid="${c.id}" alt="" referrerpolicy="no-referrer">`;
 
   /* ───────────── 1. LOBBY ───────────── */
   function lobby(mode = "local", n = 2, bots = 1) {

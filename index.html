@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SYLTR_OS // Códice Maestro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hud">
+    <div class="logo">SYLTR<span>_OS</span></div>
+    <div id="hud-info" class="hud-info"></div>
+  </header>
+  <main id="app"></main>
+  <footer class="foot">Códice Maestro · 466 cartas · 23 universos</footer>
+
+  <!-- orden importa: datos → motor → retratos → app -->
+  <script src="data/characters.js"></script>
+  <script src="engine.js"></script>
+  <script src="portraits.js"></script>
+  <!-- Bloque 3: Firebase (v10 compat) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+  <script src="room.js"></script>
+  <script src="online.js"></script>
+</body>
+</html>

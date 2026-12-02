@@ -83,7 +83,7 @@ for i,r in enumerate(out,1):
     if not mt: ch["tagsPending"]=True
     final.append(ch)
 json.dump(final,open("characters.json","w"),ensure_ascii=False,indent=1)
-open("characters.js","w").write("// SYLTR_OS // POOL REAL: %d cartas únicas · 22 universos (generado desde el Códice Maestro)\nconst ROSTER_DATA = "%len(final)+json.dumps(final,ensure_ascii=False,indent=1)+";\n")
+open("characters.js","w").write("// Crossverse.lab // POOL REAL: %d cartas únicas · 22 universos (generado desde el Códice Maestro)\nconst ROSTER_DATA = "%len(final)+json.dumps(final,ensure_ascii=False,indent=1)+";\n")
 cnt=collections.Counter(c["universe"] for c in final)
 print(len(final));[print(f"{v:3} {k}") for k,v in cnt.items()]
 print("tags migradas:",matched,"| pendientes:",len(unmatched))

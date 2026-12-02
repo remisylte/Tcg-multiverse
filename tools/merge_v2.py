@@ -78,4 +78,4 @@ out = db + new
 print("total:", len(out), "| universos:", len({c["universe"] for c in out}), "| aún sin etiquetas explícitas:", [c["name"] for c in out if c.get("tagsPending")])
 if not DRY:
     json.dump(out, open("../data/characters.json", "w"), ensure_ascii=False, indent=1)
-    open("../data/characters.js", "w").write("// SYLTR_OS // POOL REAL: %d cartas únicas · %d universos (Códice v2 fusionado con merge_v2.py)\nconst ROSTER_DATA = " % (len(out), len({c["universe"] for c in out})) + json.dumps(out, ensure_ascii=False, indent=1) + ";\n")
+    open("../data/characters.js", "w").write("// Crossverse.lab // POOL REAL: %d cartas únicas · %d universos (Códice v2 fusionado con merge_v2.py)\nconst ROSTER_DATA = " % (len(out), len({c["universe"] for c in out})) + json.dumps(out, ensure_ascii=False, indent=1) + ";\n")

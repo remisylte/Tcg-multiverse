@@ -50,5 +50,5 @@ for c in d:
 left = [c["name"] for c in d if c.get("tagsPending")]
 json.dump(d, open("../data/characters.json", "w"), ensure_ascii=False, indent=1)
 u = len({c["universe"] for c in d})
-open("../data/characters.js", "w").write("// SYLTR_OS // POOL REAL: %d cartas únicas · %d universos (Códice v2; ver tools/merge_v2.py e infer_tags.py)\nconst ROSTER_DATA = " % (len(d), u) + json.dumps(d, ensure_ascii=False, indent=1) + ";\n")
+open("../data/characters.js", "w").write("// Crossverse.lab // POOL REAL: %d cartas únicas · %d universos (Códice v2; ver tools/merge_v2.py e infer_tags.py)\nconst ROSTER_DATA = " % (len(d), u) + json.dumps(d, ensure_ascii=False, indent=1) + ";\n")
 print("inferidas:", n, "| siguen pendientes:", left, "| sin ningún tag (por criterio):", sum(1 for c in d if c.get("tagsInferred") and not any(c["dims"][k] for k in ("energy","concepts","body","costs","psyche")) and not c["dims"].get("aesthetic")))

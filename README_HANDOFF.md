@@ -1,4 +1,4 @@
-# SYLTR_OS — estado del proyecto (handoff)
+# Crossverse.lab — estado del proyecto (handoff)
 
 ## Cómo probar ahora mismo
 Abre `index.html` en el navegador (doble clic, no necesita servidor). Elige "Modo prueba (tú + bots)" o "Local" (2–6 en un dispositivo).
@@ -27,6 +27,13 @@ Los retratos se piden a Fandom en vivo: sin internet o con subdominio erróneo v
 - Las 35 cartas sin etiquetas ahora tienen etiquetas INFERIDAS (`tagsInferred:true`, tabla editable en `tools/infer_tags.py`); 8 quedan sin tags por criterio.
 - Motor: SPEED_TIER en F4 (+1 = iniciativa, +2 = Blitz), telepatía vs Subaru (en ficha y del rival), ARENA_SNOW, Majo Taisen.
 - UI: animación de reparto de cartas, ajustes móviles, `tools/check_portraits.html`, `README.md`, `.nojekyll`, tests v3 en `tools/test_engine.js`.
+
+## Hecho (rebranding + 5 cambios)
+- Rebranding a Crossverse.lab en todo el proyecto (sin referencias personales; globals `Crossverse*`, claves `crossverse_*`).
+- Fondos: `background.js` + `assets/backgrounds/` (dos capas, crossfade 60 s, saturate 35 % / brightness .45 / blur 2px + viñeta #0D1117).
+- Cartas estilo Persona solo en la ruleta (`pcard` en app.js, `.pc-*` en style.css); tablero y revelado intactos.
+- Revancha: `rematch()` en room.js + botón del anfitrión en online.js; presencia (`players/*/on`) y progreso marcado por ronda (`players/*/r`, `meta/round`). Reglas nuevas en database.rules.json.
+- Motor: Slot-Gating (`abilitySlot`, `actSlots`, `actHas` en engine.js): técnicas, magias, elementos y sus costes solo se activan en Habilidades (o Arma/Objeto si la carta tiene stat WPN). Rasgos pasivos (cuerpo, psicología, estética, tier de velocidad) siguen aplicando en cualquier casilla.
 
 ## Pendiente
 1. Conectar Firebase real (README.md) y probar con 2–3 dispositivos; ajustar reglas si la consola marca algo.

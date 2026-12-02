@@ -45,7 +45,23 @@ const CHK=(n,ok)=>console.log((ok?"OK  ":"FAIL")+" "+n);
 const codes=r=>[...r.eventsA,...r.eventsB].map(e=>e.code);
 let rr=E.duel(S({...base,velocidad:"Tracer"}),S(base),sc("ARENA_PLAIN","TIME_OF_DAY_NIGHT")); CHK("Tracer TIER_5 vs TIER_1 → BLITZ",codes(rr).includes("BLITZ"));
 rr=E.duel(S({...base,velocidad:"Feixiao"}),S({...base,velocidad:"Katsuki Bakugo"}),sc("ARENA_PLAIN","TIME_OF_DAY_NIGHT")); CHK("Feixiao T3 > Bakugo T2 → iniciativa",codes(rr).includes("TIER")&&!codes(rr).includes("BLITZ"));
-rr=E.duel(S({...base,habilidades:"Subaru",mentalidad:"Kafka"}),S(base),sc("ARENA_PLAIN","TIME_OF_DAY_NIGHT")); CHK("Subaru + telepatía en ficha",codes(rr).includes("SUBARU_SATELLA"));
+rr=E.duel(S({...base,iq:"Subaru",habilidades:"Kafka"}),S(base),sc("ARENA_PLAIN","TIME_OF_DAY_NIGHT")); CHK("Subaru + telepatía activa (Kafka en Habilidades)",codes(rr).includes("SUBARU_SATELLA"));
 rr=E.duel(S({...base,fuerza:"Bakugo",velocidad:"Hagakure"}),S({...base,fuerza:"Simo",velocidad:"Lyudmila"}),sc("ARENA_SNOW","TIME_OF_DAY_DAY")); CHK("ARENA_SNOW: frío vs especialistas",codes(rr).includes("SNOW_COLD")&&codes(rr).includes("SNOW_SPEC"));
 CHK("466 cartas / 23 universos",DB.length===466&&new Set(DB.map(c=>c.universe)).size===23);
 CHK("sin tagsPending",!DB.some(c=>c.tagsPending));
+
+// Tests v4: Slot-Gating (habilidades activas solo en Habilidades / Arma)
+const PL=sc("ARENA_PLAIN","TIME_OF_DAY_NIGHT"), plain=S(base);
+const cd=(x,y)=>codes(E.duel(x,y,PL));
+CHK("Aizawa en Velocidad NO ejecuta Erasure",!cd(S({...base,velocidad:"Eraser Head"}),plain).includes("ERASURE"));
+CHK("Aizawa en Habilidades SÍ ejecuta Erasure",cd(S({...base,habilidades:"Eraser Head"}),plain).includes("ERASURE"));
+CHK("Aizawa en Arma (equipo propio) SÍ ejecuta Erasure",cd(S({...base,arma:"Eraser Head"}),plain).includes("ERASURE"));
+CHK("Aizawa en IQ NO ejecuta Erasure",!cd(S({...base,iq:"Eraser Head"}),plain).includes("ERASURE"));
+CHK("Deku en IQ sin cura: sin SELF_DESTRUCT (no usa One For All)",!codes(E.duel(S({...base,iq:"Izuku Midoriya",durabilidad:"Mina Ashido"}),plain,PL)).includes("SELF_DESTRUCT"));
+CHK("Deku en Habilidades sin cura: SELF_DESTRUCT",codes(E.duel(S({...base,habilidades:"Izuku Midoriya",durabilidad:"Mina Ashido"}),plain,PL)).includes("SELF_DESTRUCT"));
+CHK("Tracer en Velocidad conserva TIER_5 (BLITZ) pero sin bucle temporal",(()=>{const c=cd(S({...base,velocidad:"Tracer"}),plain);return c.includes("BLITZ")&&!c.includes("LOOP");})());
+CHK("Asta en Fuerza NO aplica antimagia al rival",!cd(S({...base,fuerza:"Asta"}),plain).includes("ANTIMAGIC"));
+CHK("Asta en Habilidades SÍ aplica antimagia",cd(S({...base,habilidades:"Asta"}),plain).includes("ANTIMAGIC"));
+CHK("Sombra en IQ NO ejecuta PEM contra cyborgs",!cd(S({...base,iq:"Sombra"}),S({...base,fuerza:"Genji"})).includes("EMP"));
+CHK("Sombra en Habilidades SÍ ejecuta PEM",cd(S({...base,habilidades:"Sombra"}),S({...base,fuerza:"Genji"})).includes("EMP"));
+CHK("Rasgo pasivo conserva efecto fuera de Habilidades (Genji cyborg en Fuerza apagado por PEM)",cd(S({...base,habilidades:"Sombra"}),S({...base,fuerza:"Genji"})).includes("EMP"));

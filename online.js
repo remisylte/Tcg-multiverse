@@ -1,13 +1,13 @@
-/* SYLTR_OS // online.js — Bloque 3: flujo de sala online (lobby por enlace, sorteo, draft, revelado, votos).
- * Usa SyltrRoom (room.js) para datos y SyltrUI (app.js) para helpers de render. Todo se pinta desde el estado de la sala. */
+/* Crossverse.lab // online.js — Bloque 3: flujo de sala online (lobby por enlace, sorteo, draft, revelado, votos).
+ * Usa CrossverseRoom (room.js) para datos y CrossverseUI (app.js) para helpers de render. Todo se pinta desde el estado de la sala. */
 (function () {
   "use strict";
-  const R = window.SyltrRoom, U = window.SyltrUI, E = window.SyltrEngine, DB = ROSTER_DATA, SLOTS = E.SLOTS;
+  const R = window.CrossverseRoom, U = window.CrossverseUI, E = window.CrossverseEngine, DB = ROSTER_DATA, SLOTS = E.SLOTS;
   const { esc, img, cleanName, byId, evHtml } = U;
-  const O = { meta: null, players: {}, scenario: null, mySheet: {}, sheets: {}, votes: {}, hand: [], denied: new Set(), sel: null, msg: "", busy: false };
+  const O = { meta: null, players: {}, scenario: null, mySheet: {}, sheets: {}, votes: {}, hand: [], denied: new Set(), sel: null, msg: "", busy: false, round: null, banner: "", rematching: false };
   let active = false, joinedUi = false;
 
-  const reset = () => Object.assign(O, { meta: null, players: {}, scenario: null, mySheet: {}, sheets: {}, votes: {}, hand: [], denied: new Set(), sel: null, msg: "", busy: false });
+  const reset = () => Object.assign(O, { meta: null, players: {}, scenario: null, mySheet: {}, sheets: {}, votes: {}, hand: [], denied: new Set(), sel: null, msg: "", busy: false, round: null, banner: "", rematching: false });
   const link = () => location.origin === "null" || location.protocol === "file:" ? `${location.href.split("?")[0]}?r=${R.code}` : `${location.origin}${location.pathname}?r=${R.code}`;
   const isHost = () => O.meta && O.meta.host === R.uid;
   const order = () => (O.meta && O.meta.order) || [];
@@ -27,14 +27,14 @@
   function entryScreen(code, msg) {
     panel(`<section class="panel hero"><h2>Sala online</h2>
       <p>Crea una sala y comparte el enlace, o entra con un código. De 2 a 6 jugadores, cada uno en su dispositivo.</p>
-      <div class="row" style="justify-content:center"><input id="o-name" placeholder="Tu nombre" maxlength="18" value="${esc(localStorage.getItem("syltr_name") || "")}"></div>
+      <div class="row" style="justify-content:center"><input id="o-name" placeholder="Tu nombre" maxlength="18" value="${esc(localStorage.getItem("crossverse_name") || "")}"></div>
       <div class="row" style="justify-content:center"><button class="big" data-o="create">+ CREAR SALA</button></div>
       <div class="row" style="justify-content:center"><input id="o-code" placeholder="CÓDIGO" maxlength="5" style="text-transform:uppercase;width:120px;text-align:center" value="${esc(code)}">
         <button class="alt" data-o="probe">ENTRAR</button></div>
       ${msg ? `<p class="note" style="color:var(--bad)">${esc(msg)}</p>` : ""}
       <button class="alt" data-o="exit">← Volver</button></section>`);
   }
-  const nameVal = () => { const n = (document.getElementById("o-name")?.value || "").trim() || "Jugador"; localStorage.setItem("syltr_name", n); return n; };
+  const nameVal = () => { const n = (document.getElementById("o-name")?.value || "").trim() || "Jugador"; localStorage.setItem("crossverse_name", n); return n; };
 
   async function create() {
     try { await R.create(nameVal()); history.replaceState(null, "", "?r=" + R.code); attach(); }
@@ -50,7 +50,7 @@
       // joinable: pedir nombre si no lo dimos aún
       const typed = document.getElementById("o-name");
       if (!typed) return panel(`<section class="panel hero"><h2>Sala ${esc(R.code)}</h2><p>Escribe tu nombre para entrar.</p>
-        <div class="row" style="justify-content:center"><input id="o-name" placeholder="Tu nombre" maxlength="18" value="${esc(localStorage.getItem("syltr_name") || "")}"></div>
+        <div class="row" style="justify-content:center"><input id="o-name" placeholder="Tu nombre" maxlength="18" value="${esc(localStorage.getItem("crossverse_name") || "")}"></div>
         <button class="big" data-o="joinGo">ENTRAR</button></section>`);
       await joinGo();
     } catch (e) { entryScreen(c, "Error de conexión: " + e.message); }
@@ -60,29 +60,39 @@
   function attach() {
     reset(); joinedUi = true;
     R.watch({
-      meta: v => { O.meta = v; if (v) hostAuto(); view(); },
+      meta: v => { O.meta = v; if (v) { syncRound(v); hostAuto(); } view(); },
       players: v => { O.players = v || {}; hostAuto(); view(); },
       scenario: v => { O.scenario = v; view(); },
       votes: v => { O.votes = v || {}; view(); },
       mySheet: v => { O.mySheet = v || {}; if (O.meta && O.meta.status === "draft" && !O.hand.length && filled() < SLOTS.length) O.hand = draw(); view(); }
     });
+    R.presence();
   }
+  /** Revancha: cuando el anfitrión sube el número de ronda, cada cliente limpia su estado local (mano, selección, fichas ajenas). */
+  function syncRound(m) { const r = m.round || 0; if (O.round === null) { O.round = r; return; } if (r !== O.round) { O.round = r; newRound(); } }
+  function newRound() { O.hand = []; O.denied = new Set(); O.sel = null; O.msg = ""; O.mySheet = {}; O.sheets = {}; O.votes = {}; O.busy = false; watchedSheets = false; R.unwatchSheets(); O.banner = "1"; }
 
   /* ───────────── host: transiciones automáticas ───────────── */
   function hostAuto() {
     if (!isHost() || !O.meta || O.meta.status !== "draft") return;
-    const ids = order(); if (ids.length && ids.every(u => O.players[u] && O.players[u].n >= SLOTS.length)) R.setStatus("reveal");
+    const ids = order().filter(u => !(O.players[u] && O.players[u].on === false));   // no espera a quien se desconectó
+    const rd = O.meta.round || 0;   // solo cuenta el progreso de la ronda actual (evita contar fichas de la partida anterior)
+    if (ids.length && ids.every(u => O.players[u] && (O.players[u].r || 0) === rd && O.players[u].n >= SLOTS.length)) R.setStatus("reveal");
   }
 
   /* ───────────── vista por estado ───────────── */
   function view() {
     if (!active || !joinedUi || !O.meta) return;
     U.hud(O.scenario && O.meta.status !== "lobby" ? O.scenario : null);
+    const st = O.meta.status;
+    if (st === "resetting") return panel(`<section class="panel hero"><h2>Preparando nueva partida…</h2><p>El anfitrión está reiniciando la sala.</p></section>`);
+    if (["draft", "reveal", "done"].includes(st) && order().length && !order().includes(R.uid))
+      return panel(`<section class="panel hero"><h2>Partida en curso</h2><p>Entraste con la ronda ya iniciada. Podrás jugar en la siguiente partida de esta sala.</p><button class="alt" data-o="exit">Salir de la sala</button></section>`);
     ({ lobby: lobbyView, scenario: scenarioView, draft: draftView, reveal: revealView, done: revealView }[O.meta.status] || lobbyView)();
   }
   function playerList() {
     const ids = Object.keys(O.players);
-    return `<div class="names" style="max-width:640px;margin:10px auto">${ids.map(u => `<div class="chip ${u === O.meta.host ? "c" : ""}">${u === O.meta.host ? "★ " : ""}${esc(nameOf(u))}${u === R.uid ? " (tú)" : ""}</div>`).join("")}</div>`;
+    return `<div class="names" style="max-width:640px;margin:10px auto">${ids.map(u => `<div class="chip ${u === O.meta.host ? "c" : ""}">${u === O.meta.host ? "★ " : ""}${esc(nameOf(u))}${u === R.uid ? " (tú)" : ""}${O.players[u].on === false ? " · desconectado" : ""}</div>`).join("")}</div>`;
   }
   function lobbyView() {
     const n = Object.keys(O.players).length;
@@ -113,28 +123,29 @@
     if (!O.hand.length) O.hand = draw();
     const fresh = O.fresh; O.fresh = false;
     const hand = O.hand.map(id => { const c = byId[id];
-      return `<div class="card ${O.sel === id ? "sel" : ""}" ${O.busy ? "" : `data-o="card" data-id="${id}"`}>${img(c)}<div class="nm">${esc(cleanName(c))}</div><div class="un">${esc(c.universe)}</div></div>`; }).join("");
+      return U.pcard(c, O.sel === id, O.busy ? "" : `data-o="card" data-id="${id}"`); }).join("");
+    const banner = O.banner && O.scenario ? `<p class="note" style="color:var(--cyan)">⟲ Nueva partida · ${esc(O.scenario.arenaLabel)} · ${O.scenario.timeLabel === "Día" ? "☀ Día" : "☾ Noche"}</p>` : "";
     const board = SLOTS.map(s => { const cid = O.mySheet[s.key];
       if (cid) { const c = byId[cid]; return `<div class="slot filled"><div class="lb">${s.label}</div>${img(c)}<div>${esc(cleanName(c))}</div></div>`; }
       return `<div class="slot empty ${O.sel ? "ready" : ""}" ${O.sel && !O.busy ? `data-o="place" data-slot="${s.key}"` : ""}><div class="lb">${s.label}</div><div class="note">${O.sel ? "colocar aquí" : "vacía"}</div></div>`; }).join("");
     panel(`<section class="panel"><h2>${esc(nameOf(R.uid))} · casilla ${f + 1}/10</h2>
         <div class="row"><span class="note">Elige una carta y luego una casilla vacía. Lo bloqueado no se puede cambiar.</span>
         <button class="alt" data-o="reroll" ${me.rr ? "disabled" : ""} style="margin-left:auto">↻ Reroll ${me.rr ? "(usado)" : "(1)"}</button></div>
-        <div class="hand ${fresh ? "deal" : ""} ${O.busy ? "busy" : ""}">${hand}</div>${O.msg ? `<p class="note">${esc(O.msg)}</p>` : ""}</section>
+        ${banner}<div class="hand ${fresh ? "deal" : ""} ${O.busy ? "busy" : ""}">${hand}</div>${O.msg ? `<p class="note">${esc(O.msg)}</p>` : ""}</section>
       <section class="panel"><h2>Tu ficha</h2><div class="board">${board}</div></section>
       <section class="panel"><h2>Sala</h2>${progress()}</section>`);
     O.msg = "";
   }
   function progress() {
-    return `<div class="row">${order().map(u => `<span class="chip ${((O.players[u] || {}).n || 0) >= SLOTS.length ? "c" : ""}">${esc(nameOf(u))} · ${(O.players[u] || {}).n || 0}/10</span>`).join("")}</div>
+    return `<div class="row">${order().map(u => `<span class="chip ${((O.players[u] || {}).n || 0) >= SLOTS.length ? "c" : ""}">${esc(nameOf(u))} · ${((O.players[u] || {}).r || 0) === (O.meta.round || 0) ? (O.players[u] || {}).n || 0 : 0}/10${(O.players[u] || {}).on === false ? " · desconectado" : ""}</span>`).join("")}</div>
       ${isHost() ? `<div class="row"><button class="alt" data-o="forceReveal">Revelar ya (aunque falte alguien)</button></div>` : ""}`;
   }
   async function place(slot) {
-    if (O.busy || !O.sel) return; O.busy = true; const id = O.sel; O.sel = null; view();
+    if (O.busy || !O.sel) return; O.busy = true; O.banner = ""; const id = O.sel; O.sel = null; view();
     try {
       if (!(await R.lockCard(id))) { O.denied.add(id); O.hand = draw(); }   // otro jugador la tenía: mano nueva, sin aviso
       else {
-        await R.setSlot(slot, id); O.mySheet[slot] = id; await R.setProgress(filled());
+        await R.setSlot(slot, id); O.mySheet[slot] = id; await R.setProgress(filled(), O.round || 0);
         O.hand = filled() < SLOTS.length ? draw() : [];
       }
     } catch (e) { O.msg = "Error de conexión: " + e.message; }
@@ -176,13 +187,18 @@
     };
     const stand = fin ? `<div class="panel"><h2>Clasificación</h2><table class="stand"><tr><th>#</th><th>Jugador</th><th>Victorias</th><th>Puntos</th></tr>${
       fin.standings.map((s, i) => `<tr><td>${i + 1}</td><td>${esc(s.name)}</td><td>${s.wins}</td><td>${s.pts}</td></tr>`).join("")}</table>
-      <div class="row"><button class="big" data-o="exit">↺ SALIR / NUEVA PARTIDA</button></div></div>` : "";
+      <div class="row">${isHost()
+        ? `<button class="big" data-o="rematch" ${onlineIds().length < 2 ? "disabled" : ""}>↻ NUEVA PARTIDA (MISMA SALA)</button>`
+        : `<span class="note">Esperando a que el anfitrión inicie una nueva partida…</span>`}
+        <button class="alt" data-o="exit">Salir de la sala</button></div></div>` : "";
     const sy = window.scrollY;
     panel(`${stand}<section class="panel"><h2>Revelado · ${esc(sc.arenaLabel)} · ${sc.timeLabel}</h2><div class="sheetgrid">${players.map(table).join("")}</div></section>
       <section class="panel"><h2>Duelos (Árbitro Contextual F0→F5)</h2>${duels.map(duelHtml).join("")}
       ${done ? "" : isHost() ? `<button class="big" data-o="close">CERRAR VOTACIÓN Y VER RESULTADO</button>` : `<p class="note">El anfitrión cierra la votación cuando todos hayan votado.</p>`}</section>`);
     window.scrollTo(0, sy);
   }
+
+  const onlineIds = () => Object.keys(O.players).filter(u => O.players[u].on !== false);
 
   /* ───────────── acciones ───────────── */
   function exit() { R.leave(); active = false; joinedUi = false; watchedSheets = false; reset(); history.replaceState(null, "", location.pathname); U.hud(null); U.lobby(); }
@@ -194,13 +210,18 @@
     beginDraft: () => R.setStatus("draft"),
     forceReveal: () => R.setStatus("reveal"),
     close: () => R.setStatus("done"),
+    rematch: async () => {                       // solo anfitrión: reinicia fichas/manos/bloqueos/votos/rerolls y sortea escenario nuevo
+      if (!isHost() || O.rematching) return; const ids = onlineIds(); if (ids.length < 2) return;
+      O.rematching = true;
+      try { await R.rematch(ids, E.rollScenario(), (O.meta.round || 0) + 1); } catch (e) { O.msg = "No se pudo reiniciar: " + e.message; } finally { O.rematching = false; }
+    },
     card: d => { O.sel = O.sel === +d.id ? null : +d.id; view(); },
     place: d => place(d.slot), reroll,
     vote: d => R.vote(d.k, d.s)
   };
   U.$app.addEventListener("click", e => { const t = e.target.closest("[data-o]"); if (t && A[t.dataset.o]) A[t.dataset.o](t.dataset); });
 
-  window.SyltrOnline = { enter };
+  window.CrossverseOnline = { enter };
   const url = new URLSearchParams(location.search).get("r");
   if (url) enter(url);
 })();

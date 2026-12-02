@@ -1,5 +1,5 @@
 import pdfplumber, re, json, sys
-PDF="/mnt/user-data/uploads/Códice_Maestro_SYLTR_OS_-_22_Universos__459_Personajes___Sorteo_de_Escenario_y_Motor_Emergente__1_.pdf"
+PDF="/mnt/user-data/uploads/Códice_Maestro_Crossverse.lab_-_22_Universos__459_Personajes___Sorteo_de_Escenario_y_Motor_Emergente__1_.pdf"
 rows=[]; 
 with pdfplumber.open(PDF) as pdf:
     for pi,page in enumerate(pdf.pages, start=1):

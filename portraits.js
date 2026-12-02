@@ -1,4 +1,4 @@
-// SYLTR_OS // Retratos automáticos. Orden: PORTRAIT_MAP (fijo) → caché local → AniList (rostros) → Fandom → iniciales.
+// Crossverse.lab // Retratos automáticos. Orden: PORTRAIT_MAP (fijo) → caché local → AniList (rostros) → Fandom → iniciales.
 // Para fijar TODAS las imágenes de una vez: abre tools/build_portraits.html con internet y descarga portraits_map.js.
 const PORTRAIT_OVERRIDES = {};   // opcional: { idCarta: "https://..." } para corregir una imagen a mano
 const WIKI_BY_UNIVERSE = {
@@ -25,7 +25,7 @@ const NAME_ALIAS = { // nombres del Códice en español → como se escriben en 
   "Poseidón": "Poseidon", "Buda": "Buddha", "Jack el Destripador": "Jack the Ripper", "Catalina la Grande": "Catherine the Great",
   "Master Tengen": "Tengen", "Lady Nagant": "Nagant", "Hitogami": "Hitogami"
 };
-const PORTRAIT_CACHE_KEY = "syltr_portraits_v2";
+const PORTRAIT_CACHE_KEY = "crossverse_portraits_v2";
 const _mem = (() => { try { return JSON.parse(localStorage.getItem(PORTRAIT_CACHE_KEY) || "{}"); } catch { return {}; } })();
 const _save = () => { try { localStorage.setItem(PORTRAIT_CACHE_KEY, JSON.stringify(_mem)); } catch {} };
 const _inflight = {}, _failed = new Set();

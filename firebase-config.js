@@ -1,4 +1,4 @@
-// SYLTR_OS // Configuración pública del proyecto Firebase "tcganimeverse".
+// Crossverse.lab // Configuración pública del proyecto Firebase "tcganimeverse".
 // Estos datos son públicos por diseño; la seguridad la dan las reglas de database.rules.json.
 window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyDDee_pDvqsnqb5-hK4uUZtpxgdkaLSPbc",

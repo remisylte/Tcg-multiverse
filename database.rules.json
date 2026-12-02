@@ -7,7 +7,12 @@
         "meta": {
           ".read": "auth != null",
           ".write": "auth != null && (data.exists() ? data.child('host').val() === auth.uid : newData.child('host').val() === auth.uid)",
-          "status": { ".validate": "newData.isString() && newData.val().matches(/^(lobby|scenario|draft|reveal|done)$/)" }
+          "status": {
+            ".validate": "newData.isString() && newData.val().matches(/^(lobby|scenario|draft|reveal|done|resetting)$/)"
+          },
+          "round": {
+            ".validate": "newData.isNumber()"
+          }
         },
         "scenario": {
           ".read": "auth != null",
@@ -16,15 +21,18 @@
         "players": {
           ".read": "auth != null",
           "$uid": {
-            ".write": "auth != null && auth.uid === $uid && (data.exists() || root.child('rooms/'+$room+'/meta/status').val() === 'lobby')",
-            "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 18" }
+            ".write": "auth != null && ((auth.uid === $uid && (data.exists() || root.child('rooms/'+$room+'/meta/status').val() === 'lobby')) || (data.exists() && root.child('rooms/'+$room+'/meta/host').val() === auth.uid))",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 18"
+            }
           }
         },
         "locked": {
           "$card": {
             ".read": false,
             ".write": "auth != null && !data.exists() && newData.val() === auth.uid && root.child('rooms/'+$room+'/meta/status').val() === 'draft' && root.child('rooms/'+$room+'/players/'+auth.uid).exists()"
-          }
+          },
+          ".write": "auth != null && !newData.exists() && root.child('rooms/'+$room+'/meta/host').val() === auth.uid"
         },
         "sheets": {
           "$uid": {
@@ -33,7 +41,8 @@
               ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('rooms/'+$room+'/meta/status').val() === 'draft'",
               ".validate": "$slot.matches(/^(fuerza|velocidad|habilidades|iq|durabilidad|arma|voluntad|debilidad|estetica|mentalidad)$/) && newData.isNumber() && root.child('rooms/'+$room+'/locked/'+newData.val()).val() === auth.uid"
             }
-          }
+          },
+          ".write": "auth != null && !newData.exists() && root.child('rooms/'+$room+'/meta/host').val() === auth.uid"
         },
         "votes": {
           ".read": "auth != null",
@@ -42,7 +51,8 @@
               ".write": "auth != null && auth.uid === $uid && root.child('rooms/'+$room+'/meta/status').val() === 'reveal'",
               ".validate": "$duel.matches(/^[0-9]+-[0-9]+$/) && (newData.val() === 'A' || newData.val() === 'B')"
             }
-          }
+          },
+          ".write": "auth != null && !newData.exists() && root.child('rooms/'+$room+'/meta/host').val() === auth.uid"
         }
       }
     }

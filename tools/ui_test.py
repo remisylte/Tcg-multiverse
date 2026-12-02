@@ -6,7 +6,7 @@ with sync_playwright() as p:
     pg=b.new_page(viewport={"width":1200,"height":900})
     pg.on("pageerror",lambda e:errs.append(str(e)))
     pg.on("console",lambda m: errs.append("console:"+m.text) if m.type=="error" and "ERR_" not in m.text and "Failed to load" not in m.text else None)
-    pg.goto("file:///mnt/user-data/outputs/syltr_os/index.html")
+    pg.goto("file:///mnt/user-data/outputs/crossverse_lab/index.html")
     pg.check('input[value="solo"]'); pg.wait_for_timeout(200)
     pg.fill("[data-name]","Tester")
     pg.select_option("#bots","2")

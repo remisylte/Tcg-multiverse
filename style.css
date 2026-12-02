@@ -5,8 +5,9 @@
   font-family: "Consolas", "SFMono-Regular", Menlo, monospace;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--text); min-height: 100%; }
-body { display: flex; flex-direction: column; min-height: 100vh;
+html { background: var(--bg); min-height: 100%; }
+html, body { margin: 0; }
+body { color: var(--text); min-height: 100%; background-color: transparent; display: flex; flex-direction: column; min-height: 100vh;
   background-image: linear-gradient(rgba(0,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,255,255,.03) 1px, transparent 1px);
   background-size: 32px 32px; }
 .hud { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 18px;
@@ -21,6 +22,8 @@ main { flex: 1; max-width: 1180px; width: 100%; margin: 0 auto; padding: 18px; }
 .panel h2 { margin: 0 0 12px; font-size: 15px; letter-spacing: 2px; color: var(--cyan); text-transform: uppercase; }
 .panel h3 { margin: 14px 0 8px; font-size: 13px; color: var(--purple); letter-spacing: 1px; }
 .hero { text-align: center; padding: 30px 10px; }
+.hero h1 span { color: var(--purple); }
+.tagline { color: var(--purple); letter-spacing: 3px; font-size: 12px; text-transform: uppercase; margin: 0 0 14px; }
 .hero h1 { font-size: 34px; margin: 0 0 6px; color: var(--cyan); letter-spacing: 4px; text-shadow: 0 0 16px rgba(0,255,255,.45); }
 .hero p { color: var(--dim); margin: 0 auto 18px; max-width: 520px; }
 
@@ -89,7 +92,7 @@ td.req { color: var(--dim); font-size: 11px; }
 
 /* ── pulido: reparto de cartas, sala, móvil ── */
 @keyframes deal { from { opacity: 0; transform: translateY(-14px) rotate(-3deg) scale(.94); } to { opacity: 1; transform: none; } }
-.hand.deal .card { animation: deal .38s ease-out both; }
+.hand.deal .card { animation: deal .38s ease-out backwards; }
 .hand.deal .card:nth-child(2) { animation-delay: .09s; } .hand.deal .card:nth-child(3) { animation-delay: .18s; }
 .busy { opacity: .6; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .hand.deal .card, .slot.empty.ready { animation: none; } }
@@ -102,3 +105,35 @@ td.req { color: var(--dim); font-size: 11px; }
   td.req { display: none; } /* en móvil se oculta el texto largo del Códice; se ve el personaje */
   button.big { width: 100%; }
 }
+
+/* ── fondos rotativos (dos capas con crossfade) ── */
+#bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: var(--bg); pointer-events: none; }
+.bg-layer { position: absolute; inset: -12px; background-size: cover; background-position: center; opacity: 0;
+  transition: opacity 2.5s ease-in-out; filter: saturate(35%) brightness(0.45) blur(2px); will-change: opacity; }
+.bg-layer.on { opacity: 1; }
+.bg-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(13,17,23,0) 25%, rgba(13,17,23,.6) 65%, #0D1117 100%); }
+@media (prefers-reduced-motion: reduce) { .bg-layer { transition: none; } }
+
+/* ── Ruleta: cartas estilo Persona (solo la mano de 3; el tablero y el revelado no cambian) ── */
+.hand { grid-template-columns: repeat(3, minmax(0, 210px)); gap: 18px; }
+.card.pcard { padding: 0; background: none; border: none; border-radius: 0; box-shadow: none; aspect-ratio: 5 / 7; position: relative;
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,.6)); transition: transform .18s ease, filter .18s ease; }
+.card.pcard:hover { transform: translateY(-6px) rotate(-.7deg); border: none; filter: drop-shadow(0 0 8px rgba(163,112,247,.75)); }
+.card.pcard.sel { transform: translateY(-10px); box-shadow: none; border: none;
+  filter: drop-shadow(0 0 3px #00FFFF) drop-shadow(0 0 12px rgba(0,255,255,.7)); }
+.pc-in { position: absolute; inset: 0; background: #05080d; overflow: hidden; isolation: isolate;
+  clip-path: polygon(0 5%, 10% 0, 100% 0, 100% 93%, 90% 100%, 0 100%); }
+.card.pcard .pc-in img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; aspect-ratio: auto; margin: 0;
+  object-fit: cover; object-position: center 20%; border-radius: 0; background: #05080d; }
+.pc-in::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(5,8,13,.55) 0%, rgba(5,8,13,0) 22%, rgba(5,8,13,0) 62%, rgba(5,8,13,.55) 100%); }
+.pc-tab { position: absolute; top: 0; left: 0; z-index: 3; max-width: 98%; padding: 5px 20px 5px 10px; background: var(--purple); color: #0D1117;
+  font-size: 9px; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+.pc-band { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 30px 12px 11px; isolation: isolate; }
+.pc-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #f4fbff; clip-path: polygon(0 32%, 100% 0, 100% 100%, 0 100%); }
+.pc-band::after { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--cyan); clip-path: polygon(0 24%, 100% -8%, 100% 14%, 0 42%); }
+.pc-name { position: relative; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-align: left;
+  color: #0D1117; font-weight: 800; font-size: clamp(12px, 1.35vw, 16px); letter-spacing: .6px; text-transform: uppercase; line-height: 1.12; }
+@media (max-width: 760px) { .hand { gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); } .pc-tab { font-size: 8px; padding: 4px 16px 4px 8px; letter-spacing: 1px; }
+  .pc-band { padding: 24px 7px 8px; } .pc-name { font-size: 10px; } }

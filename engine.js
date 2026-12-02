@@ -1,6 +1,6 @@
-/* SYLTR_OS // engine.js — Motor Emergente F0→F5 (sin dependencias, funciona en navegador y Node)
+/* Crossverse.lab // engine.js — Motor Emergente F0→F5 (sin dependencias, funciona en navegador y Node)
  * Entrada: ROSTER_DATA (data/characters.js). Salida: veredicto del Árbitro Contextual + log de eventos.
- * Uso:  const sheet = SyltrEngine.buildSheet({fuerza: charObj, ...});  SyltrEngine.duel(sheetA, sheetB, scenario)
+ * Uso:  const sheet = CrossverseEngine.buildSheet({fuerza: charObj, ...});  CrossverseEngine.duel(sheetA, sheetB, scenario)
  */
 (function (root) {
   "use strict";
@@ -83,6 +83,14 @@
   };
   const slotsOf = (sh, keys) => Object.keys(sh.chars).filter(s => keys.some(k => matches(sh.chars[s], k)));
   const has = (sh, keys) => slotsOf(sh, keys).length > 0;
+  /* ── Slot-Gating: las habilidades activas (técnicas, magias, elementos, dones y sus costes) solo se ejecutan si el
+   *    personaje está en la casilla Habilidades, o en Arma/Objeto cuando trae equipo propio (stat WPN en su carta).
+   *    En cualquier otra casilla aporta solo el stat/tier de esa casilla y sus rasgos pasivos (cuerpo, psicología, estética). */
+  const abilitySlot = (sh, s) => s === "habilidades" || (s === "arma" && !!sh.chars[s] && (sh.chars[s].stats || []).includes("WPN"));
+  const actSlots = (sh, keys) => slotsOf(sh, keys).filter(s => abilitySlot(sh, s));
+  const actHas = (sh, keys) => actSlots(sh, keys).length > 0;
+  const charmSlots = sh => slotsOf(sh, L.charmers).filter(s => abilitySlot(sh, s) || (s === "estetica" && (sh.chars[s].dims?.aesthetic === "IDOL_GLAMOUR")));
+  const barrierSlots = sh => [...actSlots(sh, L.barrier), ...slotsOf(sh, ["darkness"]).filter(s => s === "durabilidad")]; // Darkness: tanque pasivo
   const hasTag = (sh, dim, tag) => Object.values(sh.chars).some(c => (c.dims?.[dim] || []).includes(tag));
 
   /* ───────────── F0: sorteo de escenario ───────────── */
@@ -123,26 +131,26 @@
 
   function elementsOf(sh) {
     const e = new Set();
-    ["fire", "ice", "lightning", "water", "wind", "sound"].forEach(k => { if (has(sh, L[k])) e.add(k); });
+    ["fire", "ice", "lightning", "water", "wind", "sound"].forEach(k => { if (actHas(sh, L[k])) e.add(k); });
     if (USE_LEGACY_CONCEPT_TAGS) ["FIRE", "ICE", "LIGHTNING", "WATER", "WIND", "SOUND"].forEach(t => { if (hasTag(sh, "concepts", t)) e.add(t.toLowerCase()); });
     return e;
   }
 
   /* ───────────── F0: escenario y hora ───────────── */
   function phase0(sh, sc) {
-    const sun = slotsOf(sh, L.sunLethal), cover = has(sh, L.shadowCover);
+    const sun = slotsOf(sh, L.sunLethal), cover = actHas(sh, L.shadowCover);
     if (sc.time === "TIME_OF_DAY_DAY") {
       sun.forEach(s => { nerf(sh, s, cover ? 0.7 : 0.4); ev(sh, "F0", "FAIL", "SUN", `${nm(sh, s)} en Día abierto${cover ? " (con sombra de apoyo)" : " sin sombra"}: penalización solar crítica.`); });
     } else if (sun.length) { sh.mult *= 1.05; ev(sh, "F0", "VENTAJA", "NIGHT", "Noche: los demonios operan en su franja natural."); }
-    const fr = slotsOf(sh, L.devilFruit), dia = slotsOf(sh, ["diana"]), fl = slotsOf(sh, L.flyers);
+    const fr = slotsOf(sh, L.devilFruit), dia = actSlots(sh, ["diana"]), fl = slotsOf(sh, L.flyers);
     switch (sc.arena) {
       case "ARENA_SEA":
         fr.forEach(s => { nerf(sh, s, 0.5); ev(sh, "F0", "FAIL", "SEA_FRUIT", `${nm(sh, s)} (Fruta del Diablo) sobre agua abierta: penalizado de entrada.`); });
         dia.forEach(s => { nerf(sh, s, 0.4); ev(sh, "F0", "FAIL", "SEA_LAND", "Diana sin contacto terrestre en arena acuática."); });
         fl.forEach(s => buff(sh, s, 1.1));
-        slotsOf(sh, ["mary read"]).forEach(s => { buff(sh, s, 1.3); ev(sh, "F0", "VENTAJA", "SEA_MARY", "Mary Read domina el mar abierto."); }); break;
+        actSlots(sh, ["mary read"]).forEach(s => { buff(sh, s, 1.3); ev(sh, "F0", "VENTAJA", "SEA_MARY", "Mary Read domina el mar abierto."); }); break;
       case "ARENA_FOREST":
-        slotsOf(sh, ["hasuichi"]).forEach(s => { buff(sh, s, 1.3); ev(sh, "F0", "VENTAJA", "FOREST", "Hasuichi destaca en Bosque Abierto."); }); break;
+        actSlots(sh, ["hasuichi"]).forEach(s => { buff(sh, s, 1.3); ev(sh, "F0", "VENTAJA", "FOREST", "Hasuichi destaca en Bosque Abierto."); }); break;
       case "ARENA_PLAIN":
         buff(sh, "velocidad", 1.08);
         slotsOf(sh, L.stealth).forEach(s => { nerf(sh, s, 0.7); ev(sh, "F0", "FAIL", "PLAIN_STEALTH", `${nm(sh, s)} sin cobertura natural en planicie.`); }); break;
@@ -151,14 +159,14 @@
       case "ARENA_SNOW": { // usa las etiquetas del Códice: COLD_VULNERABLE / SNOW_SPECIALIST
         const tagged = t => Object.keys(sh.chars).filter(s => (sh.chars[s].dims?.costs || []).includes(t));
         const spec = tagged("SNOW_SPECIALIST");
-        tagged("COLD_VULNERABLE").forEach(s => { if (spec.length || has(sh, L.fire)) return; nerf(sh, s, 0.6); ev(sh, "F0", "FAIL", "SNOW_COLD", `${nm(sh, s)} sufre hipotermia/frío extremo en el páramo nevado.`); });
+        tagged("COLD_VULNERABLE").forEach(s => { if (spec.length || actHas(sh, L.fire)) return; nerf(sh, s, 0.6); ev(sh, "F0", "FAIL", "SNOW_COLD", `${nm(sh, s)} sufre hipotermia/frío extremo en el páramo nevado.`); });
         spec.forEach(s => { buff(sh, s, 1.25); ev(sh, "F0", "VENTAJA", "SNOW_SPEC", `${nm(sh, s)} (especialista de nieve) domina el páramo nevado.`); });
-        slotsOf(sh, ["reze"]).forEach(s => { nerf(sh, s, 0.7); ev(sh, "F0", "FAIL", "SNOW_REZE", "Reze: el aguanieve humedece sus detonaciones."); }); break;
+        actSlots(sh, ["reze"]).forEach(s => { nerf(sh, s, 0.7); ev(sh, "F0", "FAIL", "SNOW_REZE", "Reze: el aguanieve humedece sus detonaciones."); }); break;
       }
       case "ARENA_FOG_COAST": {
-        const al = slotsOf(sh, ["albie"]);
+        const al = actSlots(sh, ["albie"]);
         if (al.length) {
-          const disp = has(sh, L.wind) || has(sh, L.fire);
+          const disp = actHas(sh, L.wind) || actHas(sh, L.fire);
           if (disp) ev(sh, "F0", "FAIL", "FOG_SELF", "Viento/fuego propio disipa la niebla de Albie.");
           else { buff(sh, al[0], 1.3); ev(sh, "F0", "VENTAJA", "FOG", "Albie domina la Costa con Niebla."); }
         } break;
@@ -183,15 +191,15 @@
       else sh.flags.tsundereLeak = true;
     }
     // Autodaño / drenaje: Rebobinado, Durabilidad o batería de maná lo curan
-    const rewind = has(sh, L.timeRewind), regen = has(sh, L.regen) || (c.durabilidad && slotFit(c.durabilidad, "durabilidad") === 1 && !has(sh, ["=mei"]));
-    sl(L.selfBreak).forEach(s => {
+    const rewind = actHas(sh, L.timeRewind), regen = has(sh, L.regen) || (c.durabilidad && slotFit(c.durabilidad, "durabilidad") === 1 && !has(sh, ["=mei"]));
+    actSlots(sh, L.selfBreak).forEach(s => {
       const mana = ["megumin"].some(k => matches(c[s], k)) || false;
-      const cured = rewind || (mana ? has(sh, L.manaBattery) : regen);
+      const cured = rewind || (mana ? actHas(sh, L.manaBattery) : regen);
       if (cured) E("SINERGIA", "SELF_CURED", `${nm(sh, s)}: ${rewind ? "Rebobinado Temporal" : mana ? "batería de maná" : "Durabilidad/regeneración"} anula su coste (huesos rotos/parálisis/Overclock).`);
       else { sh.mult *= 0.88; E("FAIL", "SELF_DESTRUCT", `${nm(sh, s)} se rompe a sí mismo: sin Durabilidad ni Rebobinado.`); }
     });
-    sl(L.manaHungry).filter(s => !matches(c[s], "megumin")).forEach(s => {
-      if (has(sh, L.manaBattery)) E("SINERGIA", "MANA_BATT", `${nm(sh, s)} recarga con batería de maná: munición mágica infinita.`);
+    actSlots(sh, L.manaHungry).filter(s => !matches(c[s], "megumin")).forEach(s => {
+      if (actHas(sh, L.manaBattery)) E("SINERGIA", "MANA_BATT", `${nm(sh, s)} recarga con batería de maná: munición mágica infinita.`);
       else { nerf(sh, s, 0.75); E("FAIL", "MANA_DRAIN", `${nm(sh, s)} entra en modo ahorro sin batería de maná.`); }
     });
     // Perdidos / bajo IQ / genio cobarde
@@ -202,14 +210,14 @@
     sl(L.lowIQ).filter(s => s === "iq" || s === "mentalidad").forEach(s => { nerf(sh, "iq", 0.25); E("FAIL", "LOW_IQ", `${nm(sh, s)} sabotea los planes de la ficha.`); });
     if (c.iq && slotFit(c.iq, "iq") === 1 && has(sh, L.cowardGenius)) { nerf(sh, "iq", 0.5); E("FAIL", "GENIUS_COWARD", "Genio cobarde: llora y huye pese a saber cómo ganar."); }
     // Antimagia / Restricción
-    sl([...L.antimagic, ...L.zeroEnergy]).forEach(s => {
+    [...actSlots(sh, L.antimagic), ...sl(L.zeroEnergy)].forEach(s => {   // Asta: solo si su antimagia está activa; Toji/Maki: rasgo pasivo
       const abl = c.habilidades;
       if (abl && abl !== c[s] && (matches(c[s], "asta") || abl.universe === "Jujutsu Kaisen")) { nerf(sh, "habilidades", 0.3); E("FAIL", "ANTIMAGIC_SELF", `${nm(sh, s)} apaga la técnica/magia de ${nm(sh, "habilidades")} dentro de la propia ficha.`); }
     });
     // Orgullo, pacifismo, dolor
     if (has(sh, ["poseidon", "zeus"]) && has(sh, L.stealth)) { sh.mult *= 0.93; E("FAIL", "PRIDE_STEALTH", "Orgullo Divino: se niega a ocultarse o retirarse."); }
     if (has(sh, ["masha"])) { sh.mult *= 0.95; sh.flags.noFinisher = true; E("FAIL", "MATERNAL", "Masha desarma hostilidad pero frena el remate letal."); }
-    if (has(sh, ["qin shi huang"]) && (has(sh, L.selfBreak) || !c.durabilidad)) { sh.mult *= 0.9; E("FAIL", "SYMPATHETIC_PAIN", "Qin siente el daño que inflige: sin aguante se expone."); }
+    if (has(sh, ["qin shi huang"]) && (actHas(sh, L.selfBreak) || !c.durabilidad)) { sh.mult *= 0.9; E("FAIL", "SYMPATHETIC_PAIN", "Qin siente el daño que inflige: sin aguante se expone."); }
     // Ayano sin líder, Chisaki fobia, Grace, Masachika
     sl(["ayano"]).forEach(s => {
       const leader = (c.iq && c.iq !== c[s] && slotFit(c.iq, "iq") === 1) || (c.mentalidad && c.mentalidad !== c[s] && slotFit(c.mentalidad, "mentalidad") === 1 && (c.mentalidad.stats || []).includes("IQ"));
@@ -225,15 +233,16 @@
     // Elementos y materiales propios incompatibles
     const e = elementsOf(sh);
     const selfFire = e.has("fire") || e.has("ice");
-    sl(["hasuichi", "kamui woods"]).forEach(s => { if (selfFire) { nerf(sh, s, 0.4); E("FAIL", "SELF_ELEMENT", `${nm(sh, s)}: fuego/hielo propio quema o congela su madera/flora.`); } });
-    sl(["hawks"]).forEach(s => { if (e.has("fire")) { nerf(sh, s, 0.5); E("FAIL", "SELF_FIRE", "Fuego propio quema las plumas de Hawks."); } });
+    actSlots(sh, ["hasuichi", "kamui woods"]).forEach(s => { if (selfFire) { nerf(sh, s, 0.4); E("FAIL", "SELF_ELEMENT", `${nm(sh, s)}: fuego/hielo propio quema o congela su madera/flora.`); } });
+    actSlots(sh, ["hawks"]).forEach(s => { if (e.has("fire")) { nerf(sh, s, 0.5); E("FAIL", "SELF_FIRE", "Fuego propio quema las plumas de Hawks."); } });
     if (e.has("water")) sl([...L.devilFruit, "reze"]).forEach(s => { if (!L.water.some(k => matches(c[s], k))) { nerf(sh, s, 0.6); E("FAIL", "SELF_WATER", `${nm(sh, s)}: el agua propia lo sabotea (Fruta del Diablo / chispas).`); } });
-    if (has(sh, L.emp) && has(sh, L.techBody)) sl(L.techBody).forEach(s => { if (!has(sh, ["mon3tr"])) { nerf(sh, s, 0.5); E("FAIL", "SELF_EMP", `Self-EMP: ${nm(sh, slotsOf(sh, L.emp)[0])} apaga a ${nm(sh, s)} dentro de la ficha.`); } });
+    if (actHas(sh, L.emp) && has(sh, L.techBody)) sl(L.techBody).forEach(s => { if (!has(sh, ["mon3tr"])) { nerf(sh, s, 0.5); E("FAIL", "SELF_EMP", `Self-EMP: ${nm(sh, actSlots(sh, L.emp)[0])} apaga a ${nm(sh, s)} dentro de la ficha.`); } });
     // Subaru
+    const subaruActive = actHas(sh, ["subaru"]);
     sl(["subaru"]).forEach(() => {
-      if (has(sh, L.telepathy)) { sh.mult *= 0.8; E("FAIL", "SUBARU_SATELLA", `Telepatía (${nm(sh, slotsOf(sh, L.telepathy)[0])}) activa la Mano de Satella: aplasta el corazón de Subaru.`); }
+      if (actHas(sh, L.telepathy)) { sh.mult *= 0.8; E("FAIL", "SUBARU_SATELLA", `Telepatía (${nm(sh, actSlots(sh, L.telepathy)[0])}) activa la Mano de Satella: aplasta el corazón de Subaru.`); }
       else if (has(sh, L.cowardGenius) || (c.mentalidad && (c.mentalidad.dims?.psyche || []).includes("COWARD_PANIC"))) { sh.mult *= 0.85; E("FAIL", "SUBARU_COLLAPSE", "Subaru con mentalidad cobarde colapsa."); }
-      else if (c.iq && slotFit(c.iq, "iq") === 1 && c.voluntad && slotFit(c.voluntad, "voluntad") === 1) { sh.mult *= 1.15; E("SINERGIA", "SUBARU_LOOP", "Bucle perfecto: memorizas y ganas el duelo tras morir."); }
+      else if (subaruActive && c.iq && slotFit(c.iq, "iq") === 1 && c.voluntad && slotFit(c.voluntad, "voluntad") === 1) { sh.mult *= 1.15; E("SINERGIA", "SUBARU_LOOP", "Bucle perfecto: memorizas y ganas el duelo tras morir."); }
     });
     // Debilidad: la casilla carga con los fallos del personaje elegido
     if (c.debilidad && !sh.events.some(x => x.code === "ALYA_STOIC")) {
@@ -249,46 +258,46 @@
   /* ───────────── F2–F5: choque contra el rival (X ataca a Y, se llama en ambos sentidos) ───────────── */
   function phasePair(X, Y, sc) {
     // F2 — Guerra psicológica / Encanto bidireccional
-    if (has(X, L.charmers)) {
+    if (charmSlots(X).length) {
       const ym = Y.chars.mentalidad, ydb = Y.chars.debilidad;
       const stoic = ym && (L.stoic.some(k => matches(ym, k)) || (ym.dims?.psyche || []).some(t => ["STOIC_IMMUNE", "APATHETIC_VOID"].includes(t)));
       const simps = slotsOf(Y, L.simp);
-      if (stoic) ev(Y, "F2", "SUPRESIÓN", "STOIC", `${nm(Y, "mentalidad")} es inmune al Encanto de ${nm(X, slotsOf(X, L.charmers)[0])}.`);
-      else if (simps.length) { Y.mult *= 1 - Math.min(0.28, 0.1 * simps.length + (ydb && simps.includes("debilidad") ? 0.05 : 0)); ev(Y, "F2", "FAIL", "CHARM", `${simps.map(s => nm(Y, s)).join(", ")} cae(n) encantado(s) por ${nm(X, slotsOf(X, L.charmers)[0])}.`); }
+      if (stoic) ev(Y, "F2", "SUPRESIÓN", "STOIC", `${nm(Y, "mentalidad")} es inmune al Encanto de ${nm(X, charmSlots(X)[0])}.`);
+      else if (simps.length) { Y.mult *= 1 - Math.min(0.28, 0.1 * simps.length + (ydb && simps.includes("debilidad") ? 0.05 : 0)); ev(Y, "F2", "FAIL", "CHARM", `${simps.map(s => nm(Y, s)).join(", ")} cae(n) encantado(s) por ${nm(X, charmSlots(X)[0])}.`); }
     }
-    if (has(Y, ["subaru"]) && has(X, L.telepathy) && !has(Y, L.telepathy)) { Y.mult *= 0.85; ev(Y, "F2", "FAIL", "SATELLA_RIVAL", `Telepatía rival (${nm(X, slotsOf(X, L.telepathy)[0])}): la Mano de Satella aplasta a Subaru.`); }
+    if (has(Y, ["subaru"]) && actHas(X, L.telepathy) && !actHas(Y, L.telepathy)) { Y.mult *= 0.85; ev(Y, "F2", "FAIL", "SATELLA_RIVAL", `Telepatía rival (${nm(X, actSlots(X, L.telepathy)[0])}): la Mano de Satella aplasta a Subaru.`); }
     if (Y.flags.tsundereLeak && has(X, L.translators)) { Y.mult *= 0.8; ev(Y, "F2", "FAIL", "LEAK", `${nm(X, slotsOf(X, L.translators)[0])} entiende el ruso: Alya se paraliza de vergüenza.`); }
     // F3 — Hackeo / Antimagia / Robo
-    if (has(X, L.emp)) slotsOf(Y, L.techBody).forEach(s => { if (!has(Y, ["mon3tr"])) { nerf(Y, s, 0.4); ev(Y, "F3", "FAIL", "EMP", `${nm(Y, s)} apagado por PEM/hackeo.`); } });
-    if (has(X, ["eustass"]) && Y.chars.arma) { nerf(Y, "arma", 0.5); ev(Y, "F3", "FAIL", "MAGNET", "Kid arranca el arma/armadura metálica del rival."); }
-    if (has(X, ["kazuma"]) && Y.chars.arma && slotFit(Y.chars.arma, "arma") === 1) {
-      if (has(X, L.charmers) === false && !(Y.flags.charmsKazuma)) { X.flat += 0.5 * Y.power.arma; nerf(Y, "arma", 0.3); ev(Y, "F3", "FAIL", "STEAL", `Kazuma roba ${nm(Y, "arma")} (Steal).`); }
+    if (actHas(X, L.emp)) slotsOf(Y, L.techBody).forEach(s => { if (!has(Y, ["mon3tr"])) { nerf(Y, s, 0.4); ev(Y, "F3", "FAIL", "EMP", `${nm(Y, s)} apagado por PEM/hackeo.`); } });
+    if (actHas(X, ["eustass"]) && Y.chars.arma) { nerf(Y, "arma", 0.5); ev(Y, "F3", "FAIL", "MAGNET", "Kid arranca el arma/armadura metálica del rival."); }
+    if (actHas(X, ["kazuma"]) && Y.chars.arma && slotFit(Y.chars.arma, "arma") === 1) {
+      if (!charmSlots(X).length && !(Y.flags.charmsKazuma)) { X.flat += 0.5 * Y.power.arma; nerf(Y, "arma", 0.3); ev(Y, "F3", "FAIL", "STEAL", `Kazuma roba ${nm(Y, "arma")} (Steal).`); }
     }
-    if (has(X, L.antimagic) && Y.chars.habilidades && !L.concept.some(k => matches(Y.chars.habilidades, k))) { nerf(Y, "habilidades", 0.35); Y.flags.barriersDown = true; ev(Y, "F3", "FAIL", "ANTIMAGIC", "Antimagia: borra la magia y barreras del rival."); }
-    if (has(X, L.erase) && Y.chars.habilidades) { nerf(Y, "habilidades", 0.5); ev(Y, "F3", "FAIL", "ERASURE", "Erasure borra el poder del rival (mientras no parpadee)."); }
-    if (has(X, L.antiHeal)) slotsOf(Y, L.regen).forEach(s => { nerf(Y, "durabilidad", 0.6); Y.flags.noRes = true; ev(Y, "F3", "FAIL", "ANTIHEAL", `Anticuración anula la regeneración de ${nm(Y, s)}.`); });
-    if (has(X, L.soul)) slotsOf(Y, L.regen).forEach(s => { nerf(Y, "durabilidad", 0.7); ev(Y, "F3", "FAIL", "SOUL", `Daño al alma esquiva la inmortalidad de ${nm(Y, s)}.`); });
+    if (actHas(X, L.antimagic) && Y.chars.habilidades && !L.concept.some(k => matches(Y.chars.habilidades, k))) { nerf(Y, "habilidades", 0.35); Y.flags.barriersDown = true; ev(Y, "F3", "FAIL", "ANTIMAGIC", "Antimagia: borra la magia y barreras del rival."); }
+    if (actHas(X, L.erase) && Y.chars.habilidades) { nerf(Y, "habilidades", 0.5); ev(Y, "F3", "FAIL", "ERASURE", "Erasure borra el poder del rival (mientras no parpadee)."); }
+    if (actHas(X, L.antiHeal)) slotsOf(Y, L.regen).forEach(s => { nerf(Y, "durabilidad", 0.6); Y.flags.noRes = true; ev(Y, "F3", "FAIL", "ANTIHEAL", `Anticuración anula la regeneración de ${nm(Y, s)}.`); });
+    if (actHas(X, L.soul)) slotsOf(Y, L.regen).forEach(s => { nerf(Y, "durabilidad", 0.7); ev(Y, "F3", "FAIL", "SOUL", `Daño al alma esquiva la inmortalidad de ${nm(Y, s)}.`); });
     // F4 — Choque elemental, barreras, inmunidades
     const ex = elementsOf(X); let more = 0;
     Object.entries(WEAK).forEach(([k, els]) => slotsOf(Y, [k]).forEach(s => { const hit = els.filter(el => ex.has(el)); if (hit.length && more < 2) { more++; X.mult *= 1.12; ev(X, "F4", "1MORE", "ONEMORE", `¡1 MORE! ${hit[0].toUpperCase()} contra ${nm(Y, s)}.`); } }));
     if (ex.has("water")) slotsOf(Y, L.devilFruit).forEach(s => { nerf(Y, s, 0.35); ev(Y, "F4", "1MORE", "WATER_FRUIT", `El agua anula a ${nm(Y, s)} (Fruta del Diablo).`); });
-    if (has(X, L.holy)) slotsOf(Y, L.undead).forEach(s => { nerf(Y, s, 0.4); ev(Y, "F4", "1MORE", "HOLY", `Magia sagrada purifica a ${nm(Y, s)}.`); });
+    if (actHas(X, L.holy)) slotsOf(Y, L.undead).forEach(s => { nerf(Y, s, 0.4); ev(Y, "F4", "1MORE", "HOLY", `Magia sagrada purifica a ${nm(Y, s)}.`); });
     const ey = elementsOf(Y);
     if (ex.has("lightning") && has(Y, ["luffy"])) { X.mult *= 0.88; ev(X, "F4", "FAIL", "RUBBER", "La electricidad es inútil contra el cuerpo de goma de Luffy."); }
-    if (has(Y, L.barrier) && !Y.flags.barriersDown) {
-      if (has(X, L.concept)) { X.mult *= 1.06; ev(X, "F4", "VENTAJA", "BREAK", "Ruptura conceptual: Daño Verdadero/cortes/edición atraviesan la barrera."); }
-      else { X.mult *= 0.9; ev(X, "F4", "FAIL", "BARRIER", `La barrera de ${nm(Y, slotsOf(Y, L.barrier)[0])} frena tu ofensiva.`); }
+    if (barrierSlots(Y).length && !Y.flags.barriersDown) {
+      if (actHas(X, L.concept)) { X.mult *= 1.06; ev(X, "F4", "VENTAJA", "BREAK", "Ruptura conceptual: Daño Verdadero/cortes/edición atraviesan la barrera."); }
+      else { X.mult *= 0.9; ev(X, "F4", "FAIL", "BARRIER", `La barrera de ${nm(Y, barrierSlots(Y)[0])} frena tu ofensiva.`); }
     }
     // Rekkyou Sensen
-    slotsOf(Y, ["diana"]).forEach(s => { if (has(X, L.flyers) || has(X, ["uraraka"])) { nerf(Y, s, 0.4); ev(Y, "F4", "FAIL", "NO_GROUND", "Diana pierde control sin contacto terrestre."); } });
+    actSlots(Y, ["diana"]).forEach(s => { if (has(X, L.flyers) || has(X, ["uraraka"])) { nerf(Y, s, 0.4); ev(Y, "F4", "FAIL", "NO_GROUND", "Diana pierde control sin contacto terrestre."); } });
     slotsOf(Y, ["luong", "namir"]).forEach(s => { if (ex.has("sound")) { nerf(Y, s, 0.4); ev(Y, "F4", "FAIL", "VIBRATION", `Vibraciones quiebran la defensa de ${nm(Y, s)}.`); } });
-    if (has(X, ["narshidurghu"]) && !has(Y, L.chaos)) { X.mult *= 1.05; ev(X, "F4", "VENTAJA", "EFFICIENT", "Narshidurghu predice y ahorra energía (sin caos que sature su vista)."); }
+    if (actHas(X, ["narshidurghu"]) && !actHas(Y, L.chaos)) { X.mult *= 1.05; ev(X, "F4", "VENTAJA", "EFFICIENT", "Narshidurghu predice y ahorra energía (sin caos que sature su vista)."); }
     if (has(X, ["mikhail"])) { X.mult *= 1.05; ev(X, "F4", "VENTAJA", "PREDATOR", "Instinto depredador: presión física sostenida."); }
-    slotsOf(X, ["akaza"]).forEach(s => { if (has(Y, L.ranged) || has(Y, ["nonoa"])) { nerf(X, s, 0.8); ev(X, "F4", "FAIL", "COMPASS", "Akaza pierde la Brújula contra rival a distancia/apático."); } });
+    actSlots(X, ["akaza"]).forEach(s => { if (has(Y, L.ranged) || has(Y, ["nonoa"])) { nerf(X, s, 0.8); ev(X, "F4", "FAIL", "COMPASS", "Akaza pierde la Brújula contra rival a distancia/apático."); } });
     // F5 — Resurrección / bucles
-    if (has(X, L.resurrect) && !Y.flags.noRes && !has(Y, L.antiHeal)) { X.mult *= 1.1; ev(X, "F5", "SINERGIA", "RES", `${nm(X, slotsOf(X, L.resurrect)[0])}: segunda vida (resurrección).`); }
-    else if (has(X, L.resurrect) && (Y.flags.noRes || has(Y, L.antiHeal))) ev(X, "F5", "FAIL", "RES_CUT", "Anticuración corta la resurrección.");
-    if (has(X, L.timeRewind) && !X.events.some(e => e.code === "SELF_CURED")) { X.mult *= 1.04; ev(X, "F5", "SINERGIA", "LOOP", "Rebobinado Temporal: bucle de recuperación."); }
+    if (actHas(X, L.resurrect) && !Y.flags.noRes && !actHas(Y, L.antiHeal)) { X.mult *= 1.1; ev(X, "F5", "SINERGIA", "RES", `${nm(X, actSlots(X, L.resurrect)[0])}: segunda vida (resurrección).`); }
+    else if (actHas(X, L.resurrect) && (Y.flags.noRes || actHas(Y, L.antiHeal))) ev(X, "F5", "FAIL", "RES_CUT", "Anticuración corta la resurrección.");
+    if (actHas(X, L.timeRewind) && !X.events.some(e => e.code === "SELF_CURED")) { X.mult *= 1.04; ev(X, "F5", "SINERGIA", "LOOP", "Rebobinado Temporal: bucle de recuperación."); }
   }
 
   /* ───────────── puntaje y duelo ───────────── */
@@ -364,6 +373,6 @@
     sheetFor(playerId) { const o = {}; Object.entries(this.players[playerId].sheet).forEach(([s, id]) => o[s] = this.db.find(c => c.id === id)); return buildSheet(o); }
   }
 
-  root.SyltrEngine = { SLOTS, ARENAS, L, WEAK, rollScenario, buildSheet, slotFit, duel, resolveFinal, runTournament, RoomDraft, mulberry32, _N: N, _matches: matches };
-  if (typeof module !== "undefined") module.exports = root.SyltrEngine;
+  root.CrossverseEngine = { SLOTS, ARENAS, L, WEAK, rollScenario, buildSheet, slotFit, duel, resolveFinal, runTournament, RoomDraft, mulberry32, _N: N, _matches: matches };
+  if (typeof module !== "undefined") module.exports = root.CrossverseEngine;
 })(typeof window !== "undefined" ? window : globalThis);

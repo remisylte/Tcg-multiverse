@@ -1,4 +1,4 @@
-// SYLTR_OS // POOL REAL: 466 cartas únicas · 23 universos (Códice v2; ver tools/merge_v2.py e infer_tags.py)
+// Crossverse.lab // POOL REAL: 466 cartas únicas · 23 universos (Códice v2; ver tools/merge_v2.py e infer_tags.py)
 const ROSTER_DATA = [
  {
   "id": 1,

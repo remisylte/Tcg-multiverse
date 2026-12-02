@@ -1,10 +1,10 @@
-/* SYLTR_OS // app.js — Bloque 2: interfaz + Modo Local (pase de dispositivo / bots)
- * Depende de: ROSTER_DATA (data/characters.js), SyltrEngine (engine.js), resolvePortrait/fallbackAvatar (portraits.js)
+/* Crossverse.lab // app.js — Bloque 2: interfaz + Modo Local (pase de dispositivo / bots)
+ * Depende de: ROSTER_DATA (data/characters.js), CrossverseEngine (engine.js), resolvePortrait/fallbackAvatar (portraits.js)
  * El Bloque 3 (Firebase) sustituye `Room` por una sala sincronizada; la UI no cambia.
  */
 (function () {
   "use strict";
-  const E = window.SyltrEngine, DB = ROSTER_DATA, SLOTS = E.SLOTS;
+  const E = window.CrossverseEngine, DB = ROSTER_DATA, SLOTS = E.SLOTS;
   const byId = Object.fromEntries(DB.map(c => [c.id, c]));
   const $app = document.getElementById("app"), $hud = document.getElementById("hud-info");
   const esc = s => String(s).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
@@ -40,8 +40,9 @@
     const names = Array.from({ length: humans }, (_, i) => `<input data-name placeholder="Jugador ${i + 1}" maxlength="18">`).join("");
     render(`
       <section class="panel hero">
-        <h1>SYLTR_OS</h1>
-        <p>Arma tu ficha de 10 casillas con personajes de todo el catálogo. Sin pistas: solo retrato, nombre y universo. El Códice habla al revelar.</p>
+        <h1>Crossverse<span>.lab</span></h1>
+        <div class="tagline">Draft Táctico Multiversal · 23 Universos · 466 Cartas</div>
+        <p>Laboratorio táctico competitivo: arma una ficha de 10 casillas eligiendo a ciegas entre 3 cartas —solo retrato, nombre y universo— y deja que el árbitro contextual resuelva el choque en la arena sorteada.</p>
         <div class="row" style="justify-content:center">
           <label><input type="radio" name="mode" value="local" ${mode === "local" ? "checked" : ""} data-chg="mode"> Local (2–6 en un dispositivo)</label>
           <label><input type="radio" name="mode" value="solo" ${mode === "solo" ? "checked" : ""} data-chg="mode"> Modo prueba (tú + bots)</label>
@@ -60,7 +61,7 @@
 
   function startRoom() {
     const mode = document.querySelector('input[name="mode"]:checked').value;
-    if (mode === "online") return window.SyltrOnline.enter();
+    if (mode === "online") return window.CrossverseOnline.enter();
     const typed = [...document.querySelectorAll("[data-name]")].map(i => i.value.trim());
     S.players = typed.map((nm, i) => ({ id: "p" + i, name: nm || `Jugador ${i + 1}`, bot: false }));
     if (mode === "solo") {
@@ -119,7 +120,7 @@
     if (!pl.hand.length && filled < SLOTS.length) S.rd.draw(p.id);
     const sel = S.sel, fresh = S.fresh; S.fresh = false;
     const hand = pl.hand.map((id, i) => { const c = byId[id];
-      return `<div class="card ${sel === id ? "sel" : ""}" data-act="card" data-id="${id}">${img(c)}<div class="nm">${esc(cleanName(c))}</div><div class="un">${esc(c.universe)}</div></div>`; }).join("");
+      return pcard(c, sel === id, `data-act="card" data-id="${id}"`); }).join("");
     const board = SLOTS.map(s => { const cid = pl.sheet[s.key];
       if (cid) { const c = byId[cid]; return `<div class="slot filled"><div class="lb">${s.label}</div>${img(c)}<div>${esc(cleanName(c))}</div></div>`; }
       return `<div class="slot empty ${sel ? "ready" : ""}" ${sel ? `data-act="place" data-slot="${s.key}"` : ""}><div class="lb">${s.label}</div><div class="note">${sel ? "colocar aquí" : "vacía"}</div></div>`; }).join("");
@@ -209,6 +210,8 @@
     lobby(mode, n, +(document.getElementById("bots")?.value || 1));
   });
 
-  window.SyltrUI = { render, hud, esc, img, cleanName, evHtml, byId, lobby: () => lobby(), $app };
+  /** Carta de la ruleta (estilo Persona): solo retrato, universo y nombre — cero pistas de stats/etiquetas. */
+  const pcard = (c, sel, attrs) => `<div class="card pcard ${sel ? "sel" : ""}" ${attrs}><div class="pc-in">${img(c)}<span class="pc-tab">${esc(c.universe)}</span><div class="pc-band"><span class="pc-name">${esc(cleanName(c))}</span></div></div></div>`;
+  window.CrossverseUI = { render, hud, esc, img, pcard, cleanName, evHtml, byId, lobby: () => lobby(), $app };
   lobby();
 })();
